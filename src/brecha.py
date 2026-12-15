@@ -58,7 +58,7 @@ def logit(x, y, w, b=None, it=30):
     w = w / w.mean()
     b = np.zeros(x.shape[1]) if b is None else b.copy()
     r = np.full(x.shape[1], 1e-3)
-    r[0] = 0
+    r[0] = 0  # cresta mínima: actividad y posición en el empleo son colineales; no altera las predicciones
     for _ in range(it):
         p = 1 / (1 + np.exp(-np.clip(x @ b, -30, 30)))
         g = x.T @ (w * (y - p)) - r * b
@@ -156,6 +156,7 @@ def aei(todos):
             g[f"razon_{nom}"] = np.exp(r)
             g[f"puesto_{nom}"] = g[f"razon_{nom}"].rank(ascending=False).astype(int)
         g["n_dep"] = len(g)
+        g["n_con_trabajo"] = int(g["use_case_work_pct"].notna().sum())  # denominador de puesto_trabajo
         res.append(g)
     return pd.concat(res)
 

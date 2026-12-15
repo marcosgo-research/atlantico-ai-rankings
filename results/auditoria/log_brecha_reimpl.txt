@@ -1,0 +1,21 @@
+deft Atlantico = 1.4482 (household SE 1.0569); repo resumen.json says 1.4482
+n 15-64: 98195  employed: 56059  Atlantico: 3676 2012
+uso A done 89s
+deft Atlantico = 1.4482 (household SE 1.0569); repo resumen.json says 1.4482
+n 15-64: 98195  employed: 56059  Atlantico: 3676 2012
+uso B done 89s
+deft Atlantico = 1.4482 (household SE 1.0569); repo resumen.json says 1.4482
+n 15-64: 98195  employed: 56059  Atlantico: 3676 2012
+uso_laboral A done 33s
+deft Atlantico = 1.4482 (household SE 1.0569); repo resumen.json says 1.4482
+n 15-64: 98195  employed: 56059  Atlantico: 3676 2012
+uso_laboral B done 27s
+uso A: max|gap diff| 0.0007 pp; max|exp diff| 0.0010; max|ee diff| 0.0005; ranks equal: True; SD of gaps 4.85
+uso B: max|gap diff| 0.0006 pp; max|exp diff| 0.0006; max|ee diff| 0.0004; ranks equal: True; SD of gaps 4.37
+uso_laboral A: max|gap diff| 0.0007 pp; max|exp diff| 0.0008; max|ee diff| 0.0005; ranks equal: True; SD of gaps 3.19
+uso_laboral B: max|gap diff| 0.0008 pp; max|exp diff| 0.0007; max|ee diff| 0.0005; ranks equal: True; SD of gaps 3.04
+     medida variante  observado  esperado  brecha    ee  ic_inf  ic_sup  puesto  observado_repo  esperado_repo  brecha_repo  ee_repo  puesto_repo  ee_hogar  ee_vivienda  ee_municipio
+        uso        A     23.931    18.252   5.679 1.248   3.232   8.126       3          23.931         18.252        5.679    1.248            3     0.862        0.870         1.710
+        uso        B     23.931    18.471   5.460 1.240   3.030   7.890       3          23.931         18.471        5.460    1.240            3     0.856        0.863         1.646
+uso_laboral        A     18.166    14.390   3.776 1.513   0.811   6.740       2          18.166         14.390        3.776    1.513            2     1.044        1.046         0.846
+uso_laboral        B     18.166    14.476   3.690 1.506   0.737   6.642       2          18.166         14.476        3.690    1.506            2     1.040        1.042         0.830

@@ -1,0 +1,57 @@
+aei_claude_ai_2026-06-26.csv 2026-04-01 Colombia share of global usage (%): 0.92
+aei_claude_ai_2026-06-26.csv 2026-04-01 sum of regional usage_pct: 88.2 regions: 9
+aei_claude_ai_2026-06-26.csv 2026-05-01 Colombia share of global usage (%): 1.03
+aei_claude_ai_2026-06-26.csv 2026-05-01 sum of regional usage_pct: 97.48 regions: 18
+aei_raw_claude_ai_2025-08-04_to_2025-08-11.csv : no Colombian regions
+aei_raw_claude_ai_2025-11-13_to_2025-11-20.csv 2025-11-13 sum of regional usage_pct: 100.0 regions: 24 | regional count / national: 8841.0 / 8841.0
+aei_raw_claude_ai_2026-02-05_to_2026-02-12.csv 2026-02-05 sum of regional usage_pct: 100.0 regions: 22 | regional count / national: 6908.0 / 6908.0
+all Colombian geo_ids seen: ['CO', 'CO-ANT', 'CO-ATL', 'CO-BOL', 'CO-BOY', 'CO-CAL', 'CO-CAQ', 'CO-CAU', 'CO-CES', 'CO-COR', 'CO-CUN', 'CO-DC', 'CO-HUI', 'CO-LAG', 'CO-MAG', 'CO-MET', 'CO-NAR', 'CO-NSA', 'CO-QUI', 'CO-RIS', 'CO-SAN', 'CO-SUC', 'CO-TOL', 'CO-VAC', 'CO-not_classified']
+not_classified share of national usage by period: [{'periodo': '2025-11-13', 'usage_pct': 0.45}, {'periodo': '2026-02-05', 'usage_pct': 0.64}]
+PIB sheet header: ['Código Departamento (DIVIPOLA)', 'DEPARTAMENTOS', '2005', '2006', '2007', '2008'] ... 2025pr
+                                       0           1                                                         2                                                         3
+periodo                       2025-11-13  2026-02-05                                                2026-04-01                                                2026-05-01
+n_regiones                            23          21                                                         9                                                        18
+indice_atl                         0.804       0.871                                                     0.894                                                     0.914
+indice_bogota                        2.4       2.834                                                     2.742                                                     2.705
+indice_atl_sin_bogota              1.103        1.35                                                     1.349                                                     1.365
+puesto_indice                          7           7                                                         5                                                         6
+claude_por_usuario_ia_atl           0.59       0.639                                                     0.656                                                     0.671
+puesto_claude_por_usuario_ia          15           8                                                         6                                                         7
+razon_lpib                         1.346       1.735                                                     1.588                                                     1.558
+razon_lpib_ip90                0.61-2.96   0.69-4.36                                                 0.62-4.09                                                 0.73-3.32
+t_lpib                             0.649       1.037                                                      0.95                                                     1.027
+r2_lpib                             0.61       0.531                                                     0.576                                                     0.498
+pendiente_lpib                      1.33       1.332                                                     1.731                                                     1.088
+razon_lsup                         0.765       0.982                                                     0.786                                                      0.95
+razon_lsup_ip90                0.33-1.76   0.36-2.64                                                 0.27-2.29                                                 0.45-2.00
+t_lsup                            -0.552      -0.031                                                    -0.438                                                     -0.12
+r2_lsup                            0.591       0.492                                                     0.422                                                     0.539
+pendiente_lsup                     1.865       1.942                                                     1.507                                                     1.534
+razon_lsup25                       0.765       0.987                                                     0.784                                                     0.942
+razon_lsup25_ip90              0.32-1.82   0.36-2.74                                                 0.26-2.34                                                 0.44-2.02
+t_lsup25                          -0.531      -0.023                                                    -0.433                                                    -0.138
+r2_lsup25                          0.559       0.461                                                     0.401                                                     0.522
+pendiente_lsup25                   1.953       1.997                                                     1.515                                                     1.607
+ee_usage_pct_atl                   0.217       0.255                                                       NaN                                                       NaN
+n_con_trabajo                         20          19                                                         9                                                        18
+trabajo_atl                       35.156      39.385                                                     45.24                                                     43.57
+puesto_trabajo                        15          19                                                         6                                                         8
+trabajo_nacional                  40.493      50.362                                                     48.53                                                      45.4
+n_atl                              384.0       325.0                                                       NaN                                                       NaN
+ee_trabajo_atl                     2.437        2.71                                                       NaN                                                       NaN
+ic95_trabajo_atl               30.4-39.9   34.1-44.7                                                       NaN                                                       NaN
+z_atl_vs_nacional                  -2.19       -4.05                                                       NaN                                                       NaN
+coursework_atl                    38.281      24.615                                                     30.44                                                     29.95
+coursework_nacional               36.297      18.833                                                     26.63                                                     30.08
+puesto_trabajo_ic90                 8-17       15-19                                                       NaN                                                       NaN
+nota                                 NaN         NaN  sin conteos publicados: no hay error muestral calculable  sin conteos publicados: no hay error muestral calculable
+Claude share / ENTIC AI-user share, Caribbean departments:
+ periodo  2025-11-13  2026-02-05  2026-04-01  2026-05-01
+geo_id                                                 
+CO-ATL         0.59        0.64        0.66        0.67
+CO-BOL         0.62        0.45        0.47        0.54
+CO-CES         0.66        0.28         NaN         NaN
+CO-COR         0.40        0.38         NaN         NaN
+CO-LAG         0.39         NaN         NaN         NaN
+CO-MAG         1.19        0.80         NaN        1.04
+CO-SUC         0.34        0.22         NaN         NaN

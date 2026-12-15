@@ -1,0 +1,14 @@
+poblacion,especificacion,observado,esperado,brecha,ee
+15-64,A (spec),23.931,18.252,5.679,1.248
+15-64,+ estrato tarifa,23.931,17.563,6.368,1.254
+15-64,+ etnia,23.931,18.313,5.618,1.25
+15-64,+ tamano hogar,23.931,17.683,6.248,1.245
+15-64,+ estrato + etnia + tamano,23.931,17.207,6.724,1.253
+15-64,+ computador en hogar (mediador),23.931,17.554,6.376,1.23
+15-64,+ internet en hogar (mediador),23.931,17.646,6.285,1.214
+15-64,+ todo lo anterior + usa internet,23.931,16.96,6.97,1.221
+25-64 (fuera de edad escolar tipica),A (spec),18.42,14.099,4.322,1.324
+15-64 sin estudiantes (activ != 3),A (spec),18.375,14.437,3.938,1.259
+15-24,A (spec),41.855,32.312,9.543,2.879
+Atlantico: Barranquilla,A (spec),31.589,22.88,8.709,1.895
+Atlantico: resto,A (spec),17.339,14.269,3.07,1.605

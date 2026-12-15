@@ -1,0 +1,6 @@
+modelo,observado,esperado,brecha,ee
+logit spec (A),23.931,18.252,5.679,1.248
+logit + 6 interacciones,23.931,18.293,5.638,1.267
+MCO lineal (LPM),23.931,18.27,5.661,
+gradient boosting (edad continua),23.931,18.269,5.661,
+reponderacion DFL (propension),23.931,18.224,5.707,

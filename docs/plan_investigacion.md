@@ -134,3 +134,23 @@ no dice si la IA ya usada se convierte en ventas, horas o ingreso.
 
 Cautela: en Neiva (1,4 %) y Tunja (11,5 %) el uso es tan inferior al esperado (22,9 % y 31,7 %) que
 puede haber diferencias de aplicación de la encuesta entre departamentos, y eso afectaría a cualquier puesto.
+
+**2026-12-15, auditoría independiente** (`results/auditoria/INFORME_AUDITORIA.md`). Reescrita desde cero, la
+brecha sale idéntica. Lo que cambia en la lectura:
+
+- *Uso general, se sostiene con cautela.* +5,7 puntos, positiva con todos los modelos, grupos de
+  referencia y controles probados. El intervalo solo cubre el error muestral. Puesto 3, con rango
+  plausible de 2 a 6. Entre departamentos hay diferencias de este tamaño que pueden ser de medición; no
+  hay datos de encuestador para comprobarlo.
+- *Uso laboral, se retira la lectura.* La pregunta junta estudio y trabajo, y los +3,8 puntos son casi
+  todos arrastre del uso general. Entre ocupados que usan IA, la emplean para esas tareas el 75,6 %, frente
+  al 79,0 % esperado (−3,5 ± 3,7): sin diferencia clara. **H3 no se puede decidir con ENTIC.**
+- *Claude frente al PIB, se retira.* Con 9 a 23 regiones, el intervalo de predicción incluye 1 en todos los
+  periodos. Tampoco se puede decir que esté por debajo de lo que predice la educación.
+- *Claude, índice menor que 1.* Se debe a Bogotá, que concentra entre el 39 y el 46 % del uso.
+- *Quién explica la brecha* (exploratorio). Barranquilla +8,7 puntos, resto del departamento +3,1. De 15
+  a 24 años +9,5; de 25 a 64, +4,3. Sin quienes se dedican a estudiar, +3,9. Los estudiantes pesan, pero
+  no lo explican todo.
+- *Desviación del plan no avisada:* "ocupados que no estudian" (paso 3) no era posible, porque ENTIC no
+  pregunta asistencia escolar. Se usó la actividad principal.
+- Corregido en `src/brecha.py`: denominador del puesto en uso para trabajo (15 de 20 y 19 de 19).

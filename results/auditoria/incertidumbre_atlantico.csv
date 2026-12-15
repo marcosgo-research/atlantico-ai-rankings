@@ -1,0 +1,15 @@
+medida,metodo,brecha,ee,ic_inf,ic_sup,z
+uso,repo: hogar x 1.448,5.679,1.248,3.232,8.125,4.55
+uso,hogar sin ajuste,5.679,0.862,3.989,7.368,6.588
+uso,hogar x mediana razones 33 dptos,5.679,0.94,3.835,7.522,6.038
+uso,hogar x p90 razones 33 dptos,5.679,1.246,3.237,8.12,4.559
+uso,hogar x 1.448 + error del modelo,5.679,1.32,3.092,8.265,4.303
+uso,"municipio (11 conglomerados, t con 10 gl)",5.679,1.71,1.87,9.488,3.322
+uso,vivienda x 1.448,5.679,1.259,3.211,8.146,4.51
+uso_laboral,repo: hogar x 1.448,3.776,1.512,0.812,6.74,2.497
+uso_laboral,hogar sin ajuste,3.776,1.044,1.729,5.823,3.615
+uso_laboral,hogar x mediana razones 33 dptos,3.776,1.139,1.542,6.009,3.314
+uso_laboral,hogar x p90 razones 33 dptos,3.776,1.509,0.818,6.734,2.502
+uso_laboral,hogar x 1.448 + error del modelo,3.776,1.593,0.654,6.897,2.371
+uso_laboral,"municipio (11 conglomerados, t con 10 gl)",3.776,0.846,1.892,5.66,4.466
+uso_laboral,vivienda x 1.448,3.776,1.515,0.807,6.744,2.493

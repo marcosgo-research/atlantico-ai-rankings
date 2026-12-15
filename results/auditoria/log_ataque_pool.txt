@@ -1,0 +1,17 @@
+     medida                                                               referencia  observado  esperado  brecha   ee  ic_inf  ic_sup
+        uso                                                   todos los demas (spec)      23.93     18.25    5.68 1.25    3.23    8.13
+        uso                                                               sin Bogota      23.93     18.11    5.82 1.25    3.37    8.28
+        uso                                                                sin Huila      23.93     18.46    5.47 1.25    3.02    7.91
+        uso                                  sin los 8 de brecha mas negativa (repo)      23.93     18.75    5.18 1.25    2.74    7.63
+        uso                           sin los 9 dptos de la Amazonia/Orinoquia/islas      23.93     18.25    5.68 1.25    3.23    8.13
+        uso                          solo Caribe (Bol, Ces, Cor, LaG, Mag, Suc, SAI)      23.93     15.64    8.29 1.28    5.77   10.81
+        uso solo dptos con capital > 500 mil hab (Ant, Bog, Val, San, Bol, Cun, Ris)      23.93     18.42    5.51 1.26    3.05    7.97
+        uso                                              solo cabeceras, ambos lados      24.63     18.80    5.83 1.31    3.25    8.40
+uso_laboral                                                   todos los demas (spec)      18.17     14.39    3.78 1.51    0.81    6.74
+uso_laboral                                                               sin Bogota      18.17     14.08    4.08 1.51    1.12    7.05
+uso_laboral                                                                sin Huila      18.17     14.55    3.61 1.51    0.65    6.57
+uso_laboral                                  sin los 8 de brecha mas negativa (repo)      18.17     14.67    3.50 1.51    0.53    6.46
+uso_laboral                           sin los 9 dptos de la Amazonia/Orinoquia/islas      18.17     14.39    3.77 1.51    0.81    6.73
+uso_laboral                          solo Caribe (Bol, Ces, Cor, LaG, Mag, Suc, SAI)      18.17     12.01    6.15 1.55    3.12    9.19
+uso_laboral solo dptos con capital > 500 mil hab (Ant, Bog, Val, San, Bol, Cun, Ris)      18.17     14.64    3.52 1.51    0.55    6.49
+uso_laboral                                              solo cabeceras, ambos lados      18.76     14.87    3.89 1.58    0.79    6.99

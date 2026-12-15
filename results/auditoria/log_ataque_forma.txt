@@ -1,0 +1,7 @@
+DFL effective sample size of reweighted others: 18526
+                           modelo  observado  esperado  brecha   ee
+                   logit spec (A)      23.93     18.25    5.68 1.25
+          logit + 6 interacciones      23.93     18.29    5.64 1.27
+                 MCO lineal (LPM)      23.93     18.27    5.66  NaN
+gradient boosting (edad continua)      23.93     18.27    5.66  NaN
+   reponderacion DFL (propension)      23.93     18.22    5.71  NaN

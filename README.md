@@ -13,5 +13,5 @@ de Barranquilla?
 - `src/brecha.py`: brecha de uso de IA por departamento (resultado principal)
 - `src/robustez.py`: pruebas exploratorias (capitales, 31 actividades, cabeceras, atípicos)
 
-Estado: brecha de uso calculada, pendiente de auditoría. El Atlántico usa IA más de lo esperado, no
+Estado: brecha de uso calculada y auditada (`results/auditoria/`). El Atlántico usa IA más de lo esperado, no
 menos. Falta medir si ese uso llega a la economía (GEIH, contratos públicos).
