@@ -1,0 +1,8 @@
+plataforma,entidad,id_contrato,fecha_firma,valor_cop,termino_no_cubierto,etiqueta_auditoria,nota
+S2,Distrito de Barranquilla,CO1.PCCNTR.4900622,2023-05-30,826000000,OMNICANAL,a?,soporte y actualizacion de la plataforma omnicanal; los contratos de 2021 y 2022 la describen como asistente virtual conversacional ALBA; el texto de 2023 no nombra IA
+S2,Distrito de Barranquilla,CO1.PCCNTR.8043104,2025-07-11,1500000000,ASISTENTE VIRTUAL (termino debil),c (duda a),app movil con modulo de asistente virtual; ya estaba entre los aciertos (repo: c)
+S2,Distrito de Barranquilla,(consulta canales),2025-07-07,10500000000,CANALES VIRTUALES,c?,soporte y actualizacion de canales virtuales de atencion al ciudadano; no consta IA
+S2,Distrito de Barranquilla,CO1.PCCNTR.10054609,2026-10-09,2154058746,ANALITICA,c?,lineas 195 y 123 y soluciones analiticas de BPO; no consta IA
+S2,Distrito de Barranquilla,CO1.PCCNTR.10045757,2026-10-08,1000000000,INTELIGENTE,c,destino turistico inteligente; no es IA
+S2,Gobernacion del Atlantico,(ninguno nuevo),,,SAAS/CHAT/RPA/OCR/BOT,,ningun contrato nuevo de IA; ARIEL ya estaba
+S1,Distrito y Gobernacion,,,,,,"en SECOP I 2023-2026 figuran con NIT 'No Definido' (4 y 5 contratos); sin aciertos"

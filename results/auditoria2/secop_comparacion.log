@@ -1,0 +1,58 @@
+missing repo manual label: 0
+
+== camara_muestra: n=80  agree(aud,manual)=0.950  kappa=0.781  agree(aud,auto)=0.263
+repo manual  a   b  c  d
+audit                   
+a            3   0  0  0
+b            0  68  0  0
+c            0   4  4  0
+d            0   0  0  1
+ aid  anio plataforma aud aud_alt manual                                                      nota
+  91  2026         S1   c              b                   analista de bases de datos del programa
+ 130  2026         S1   c       b      b senalizacion de eventos de marca Master IA sin tema de IA
+ 131  2026         S1   c       b      b    manillas para varias lineas de eventos, IA entre ellas
+ 147  2026         S1   c       b      b  senalizacion de evento de marca Master IA sin tema de IA
+(a) audit: 3  (a) repo: 3  both: 3
+
+== publico: n=75  agree(aud,manual)=0.920  kappa=0.892  agree(aud,auto)=0.640
+repo manual   a   b   c   d
+audit                      
+a            21   0   4   0
+b             0  11   2   0
+c             0   0  20   0
+d             0   0   0  17
+ aid  anio plataforma aud aud_alt manual                                                     nota
+  17  2025         S2   a       c      c        diseno e implantacion tecnica de prototipo con IA
+  18  2025         S2   a       c      c implantacion y configuracion tecnica de prototipo con IA
+  21  2025         S2   b              c            equipos para ambientes de formacion STEM e IA
+  44  2025         S2   a       c      c implantacion y configuracion tecnica de prototipo con IA
+  45  2025         S2   a       c      c        diseno e implantacion tecnica de prototipo con IA
+  51  2025         S2   b       c      c                        diplomado con IA entre tres temas
+(a) audit: 25  (a) repo: 21  both: 21
+
+Public bodies 2023-2026: audit (a) = 15  repo manual (a) = 11  auto (a) = 25
+  audit (a) if doubtful a/c resolved to a: 20 ; if resolved to c: 11
+  audit (a) values sum COP: 790323679.0
+ aid  anio nit_entidad        valor aud aud_alt manual auto                                                     nota
+  16  2024   901034433   39270000.0   a              a    a       apoyo en implantacion de gestion documental con IA
+  17  2025   899999034   16486076.0   a       c      c    a        diseno e implantacion tecnica de prototipo con IA
+  18  2025   899999034   19268683.0   a       c      c    a implantacion y configuracion tecnica de prototipo con IA
+  19  2025   802000339   70999949.0   a              a    a                               chatbot con API de ChatGPT
+  20  2024   890102006    7159232.0   a              a    a                      licencia de plataforma legal con IA
+  22  2025   802001234   11835647.0   a              a    a                 suscripcion a herramienta de IA juridica
+  25  2026   890102006  126000000.0   a              a    a                      SaaS asistente legal con IA (ARIEL)
+  31  2026   901034433  186250000.0   a              a    a               mantenimiento de gestion documental con IA
+  37  2023   899999034   27743333.0   a              a    a               desarrollo de software para sistema con IA
+  42  2024   802000339   34890000.0   a              a    a                      licencias de chat integrado con LLM
+  43  2025   899999034   30240000.0   c       a      c    a        investigador experto que acompana proyecto con IA
+  44  2025   899999034   19268683.0   a       c      c    a implantacion y configuracion tecnica de prototipo con IA
+  45  2025   899999034   16486076.0   a       c      c    a        diseno e implantacion tecnica de prototipo con IA
+  46  2025   899999034   30240000.0   c       a      c    a        investigador experto que acompana proyecto con IA
+  48  2025   890102018 1500000000.0   c       a      c    d   app movil del Distrito con modulo de asistente virtual
+  52  2025   890102006  126000000.0   a              a    d                      SaaS asistente legal con IA (ARIEL)
+  60  2026   890102257  865051460.0   c       a      c    a    monitores interactivos con funciones de IA para aulas
+  61  2026   802001234   27500000.0   a              a    a                 licencias de herramienta juridica con IA
+  62  2026   802001234   61166000.0   a              a    a                licencia y entrenamiento de agentes de IA
+  63  2026   890102018  202300000.0   c       a      c    c                        consultoria que usa IA como medio
+
+Camara sample: audit counts {'b': 68, 'c': 8, 'a': 3, 'd': 1}  repo manual {'b': 72, 'c': 4, 'a': 3, 'd': 1}

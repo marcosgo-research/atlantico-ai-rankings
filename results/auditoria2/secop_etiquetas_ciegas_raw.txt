@@ -1,0 +1,155 @@
+0|c|a|investigador de dominio en proyecto SENA que construye herramienta con IA
+1|a||programacion de la herramienta con IA (SENA)
+2|a||plataforma omnicanal con asistente virtual conversacional (ALBA)
+3|a||lider de desarrollo de software del proyecto con IA
+4|c|a|apoyo tecnico generico en proyecto con IA
+5|c||diseno grafico en proyecto con IA
+6|a||programacion de la herramienta con IA
+7|c|a|apoyo a la investigacion en proyecto con IA
+8|c||diseno pedagogico y escritura en proyecto con IA
+9|a||desarrollo de software de herramienta basada en IA
+10|a||lider de desarrollo de herramienta basada en IA
+11|a|c|lider del proyecto de herramienta basada en IA
+12|c||diseno grafico en proyecto con IA
+13|c||bootcamp de analitica; IA en lista de temas
+14|b||entrenamiento en deep learning y machine learning
+15|c||bootcamp de front end; IA en lista de temas
+16|a||apoyo en implantacion de gestion documental con IA
+17|a|c|diseno e implantacion tecnica de prototipo con IA
+18|a|c|implantacion y configuracion tecnica de prototipo con IA
+19|a||chatbot con API de ChatGPT
+20|a||licencia de plataforma legal con IA
+21|b||equipos para ambientes de formacion STEM e IA
+22|a||suscripcion a herramienta de IA juridica
+23|b||formacion de jovenes en desarrollo con IA generativa
+24|b||instructor en datos para modelos de IA
+25|a||SaaS asistente legal con IA (ARIEL)
+26|d||IA por LA
+27|d||S.I.A.U. sigla
+28|b||formacion docente en herramientas de IA
+29|d||S.I.A.U. sigla
+30|c|b|estrategia psicopedagogica; IA como medio
+31|a||mantenimiento de gestion documental con IA
+32|b||capacitacion en inteligencia de mercados con IA
+33|b||bootcamps en IA
+34|a||soporte y desarrollos de ALBA
+35|a|c|lider del proyecto de herramienta basada en IA
+36|a||plataforma NOC operada por bots con IA
+37|a||desarrollo de software para sistema con IA
+38|c||electricidad en proyecto con IA
+39|c||apoyo en electricidad en proyecto con IA
+40|b|c|perifoneo para promover call center con IA
+41|c||equipo de laboratorio para proyecto con ML
+42|a||licencias de chat integrado con LLM
+43|c|a|investigador experto que acompana proyecto con IA
+44|a|c|implantacion y configuracion tecnica de prototipo con IA
+45|a|c|diseno e implantacion tecnica de prototipo con IA
+46|c|a|investigador experto que acompana proyecto con IA
+47|b||investigacion sobre formacion docente con IA generativa
+48|c|a|app movil del Distrito con modulo de asistente virtual
+49|b||formacion en herramientas de IA
+50|c|b|materiales para proyecto con IA
+51|b|c|diplomado con IA entre tres temas
+52|a||SaaS asistente legal con IA (ARIEL)
+53|c||reactivos para proyecto con ML
+54|c||equipo de laboratorio para proyecto con ML
+55|d||IA por LA
+56|d||IA por LA
+57|d||IA por LA
+58|b||programa de capacitacion en IA
+59|b||capacitacion pedagogica con IA
+60|c|a|monitores interactivos con funciones de IA para aulas
+61|a||licencias de herramienta juridica con IA
+62|a||licencia y entrenamiento de agentes de IA
+63|c|a|consultoria que usa IA como medio
+64|d||IA por LA
+65|d||IA por LA
+66|d||IA por LA
+67|d||IA por LA
+68|d||IA por LA
+69|d||IA por LA
+70|d||IA por LA
+71|d||IA por LA
+72|d||IA por LA
+73|d||IA por LA
+74|d||IA por LA
+75|b||diseno grafico para promover oferta de IA
+76|b||logistica de evento BIZ IA
+77|b||logistica de evento BIZ IA
+78|b||produccion de evento BIZ IA
+79|b||publicidad Master IA
+80|b||logistica de evento BIZ IA
+81|b||logistica de evento BIZ IA
+82|b||logistica de evento BIZ IA
+83|b||logistica de evento BIZ IA
+84|c|b|evento sectorial; IA entre temas
+85|b||campana de inscripcion a evento de IA
+86|b||contenido Master IA
+87|b||curso de IA
+88|b||publicidad Master IA
+89|b||clase de marketing con herramientas de IA
+90|b||logistica de evento BIZ IA
+91|c||analista de bases de datos del programa
+92|b||presentacion para eventos de IA
+93|b||contenido Master IA
+94|b||formacion en IA a la medida
+95|b||logistica de evento BIZ IA
+96|b||conferencia de IA
+97|b||diseno de campana de IA
+98|b||contenido Master IA
+99|c|a|sistema digital inteligente para orquestar el programa
+100|b||logistica de evento BIZ IA
+101|b||logistica de evento BIZ IA
+102|b||logistica de evento BIZ IA
+103|b||logistica de evento BIZ IA
+104|b||curso ISO 42001
+105|b||formacion en IA
+106|b||curso de IA
+107|b||logistica de evento de IA
+108|b||formacion en IA
+109|b||publicidad Master IA
+110|b||logistica de evento de IA
+111|b||impresos de evento de IA
+112|b||publicidad Master IA
+113|b||publicidad linea de IA
+114|b||logistica de evento BIZ IA
+115|b||activacion Master IA
+116|b||contenido Master IA
+117|b||articulos promocionales IA-LAB
+118|b||logistica de evento BIZ IA
+119|a||servicio de linea con IA que clasifica llamadas
+120|b||logistica de evento de IA
+121|b||logistica de evento BIZ IA
+122|b||presentacion de evento BIZ IA
+123|c||curso de marketing digital; IA entre modulos
+124|b||logistica de evento BIZ IA
+125|b||logistica de evento BIZ IA
+126|b||contenido Master IA
+127|b||contenido Master IA
+128|b||conferencista de evento de IA
+129|b||logistica de evento BIZ IA
+130|c|b|senalizacion de eventos de marca Master IA sin tema de IA
+131|c|b|manillas para varias lineas de eventos, IA entre ellas
+132|b||taller de IA
+133|b||logistica de evento BIZ IA
+134|b||formacion en IA
+135|b||logistica de evento BIZ IA
+136|b||impresos de programa de IA
+137|b||conferencia de IA
+138|b||logistica de evento BIZ IA
+139|b||logistica de evento BIZ IA
+140|b||logistica de evento BIZ IA
+141|a||soporte del chatbot GABI
+142|b||contenido Master IA
+143|a||desarrollo de bot con IA de linea antiextorsion
+144|b||promotores en evento BIZ IA
+145|b||logistica de evento BIZ IA
+146|b||impresos de programa de IA
+147|c|b|senalizacion de evento de marca Master IA sin tema de IA
+148|c|b|foro de tecnologia en serie IA y tecnologia
+149|b||llamadas para evento BIZ IA
+150|d||patrocinio de congreso sin mencion de IA
+151|b||publicidad Master IA
+152|b||publicidad Master IA
+153|b||taller de IA
+154|b||curso de IA

@@ -1,5 +1,9 @@
 # Contratación pública de IA por departamento: el Atlántico frente al resto (SECOP, 2023–2026)
 
+> **Corregido por auditoría (2026-12-15).** El puesto 13 compara etiquetas de distinto rigor; con criterio
+> uniforme es cerca del 9 (5 a 20), con 11 a unos 17 contratos. El Distrito siguió pagando en 2023 la plataforma
+> de ALBA. Ver `results/auditoria2/INFORME_AUDITORIA2.md`.
+
 Protocolo y cambios: `docs/datos_secop.md`. Código: `src/secop/`. Cifras: `results/secop/`.
 
 ## Respuesta corta
@@ -12,7 +16,7 @@ departamentos, sale 1,73 por 10.000 y puesto 5 (2–9), pero la lectura manual m
 infla al Atlántico (25 automáticos frente a 11 reales).
 
 La Cámara de Comercio de Barranquilla, que no es entidad pública, sí destaca: en 2025 y 2026 registró en
-SECOP I 342 contratos relacionados con IA, casi todos de formación, eventos y promoción de sus programas
+SECOP I 343 contratos relacionados con IA, casi todos de formación, eventos y promoción de sus programas
 Máster IA y BIZ IA. La cifra de 77 contratos de IA que circula no coincide con ningún conteo del registro.
 
 ## Datos

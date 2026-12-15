@@ -1,0 +1,156 @@
+aid,conjunto,plataforma,id_contrato,anio,nit_entidad,valor,aud,aud_alt,manual,auto,nota
+0,publico,S2,k2280ae5a34c35d,2021,899999034,15569166.0,c,a,c,c,investigador de dominio en proyecto SENA que construye herramienta con IA
+1,publico,S2,ke688e88fd6d74c,2021,899999034,7839999.0,a,,a,c,programacion de la herramienta con IA (SENA)
+2,publico,S2,kc894f15f66238f,2021,890102018,619773345.0,a,,a,d,plataforma omnicanal con asistente virtual conversacional (ALBA)
+3,publico,S2,k4824dff6fe2a23,2021,899999034,30800000.0,a,,a,c,lider de desarrollo de software del proyecto con IA
+4,publico,S2,k231ec4e1861f1e,2021,899999034,21500000.0,c,a,c,c,apoyo tecnico generico en proyecto con IA
+5,publico,S2,kc0289b432719cd,2021,899999034,14466666.0,c,,c,c,diseno grafico en proyecto con IA
+6,publico,S2,k86d2027e61004b,2021,899999034,6346667.0,a,,a,c,programacion de la herramienta con IA
+7,publico,S2,k2f7ddd7415e1e9,2021,899999034,7849999.0,c,a,c,c,apoyo a la investigacion en proyecto con IA
+8,publico,S2,k6736a5351f8b43,2022,899999034,28024500.0,c,,c,c,diseno pedagogico y escritura en proyecto con IA
+9,publico,S2,k3717186ffeb65e,2022,899999034,28024500.0,a,,a,c,desarrollo de software de herramienta basada en IA
+10,publico,S2,k99085cc79509c3,2022,899999034,21500000.0,a,,a,c,lider de desarrollo de herramienta basada en IA
+11,publico,S2,ka5b9bd3f731b52,2022,899999034,28024500.0,a,c,a,c,lider del proyecto de herramienta basada en IA
+12,publico,S2,k29bbcd33ae5184,2022,899999034,15933333.0,c,,c,c,diseno grafico en proyecto con IA
+13,publico,S2,k07cdf84c97bcea,2022,899999034,87500000.0,c,,c,c,bootcamp de analitica; IA en lista de temas
+14,publico,S2,kbef1564e5a45ee,2022,802011065,21450000.0,b,,b,a,entrenamiento en deep learning y machine learning
+15,publico,S2,kee62e1a97c0558,2022,899999034,87500000.0,c,,c,c,bootcamp de front end; IA en lista de temas
+16,publico,S2,k3e3c2f580c20ff,2024,901034433,39270000.0,a,,a,a,apoyo en implantacion de gestion documental con IA
+17,publico,S2,kcf1ae1766bcc5f,2025,899999034,16486076.0,a,c,c,a,diseno e implantacion tecnica de prototipo con IA
+18,publico,S2,k83bfc7f45dddd9,2025,899999034,19268683.0,a,c,c,a,implantacion y configuracion tecnica de prototipo con IA
+19,publico,S2,k6a7819c2a84479,2025,802000339,70999949.0,a,,a,a,chatbot con API de ChatGPT
+20,publico,S2,k2f2a629d63e5ea,2024,890102006,7159232.0,a,,a,a,licencia de plataforma legal con IA
+21,publico,S2,k88c27747ba2ba8,2025,899999034,129907992.0,b,,c,a,equipos para ambientes de formacion STEM e IA
+22,publico,S2,kf34d89b67f1ec8,2025,802001234,11835647.0,a,,a,a,suscripcion a herramienta de IA juridica
+23,publico,S2,kc15517d276ee4a,2024,890102006,330000000.0,b,,b,a,formacion de jovenes en desarrollo con IA generativa
+24,publico,S2,k2a71cee9d82426,2026,899999034,49427886.0,b,,b,a,instructor en datos para modelos de IA
+25,publico,S2,kcc1ed19fd8d132,2026,890102006,126000000.0,a,,a,a,SaaS asistente legal con IA (ARIEL)
+26,publico,S2,k321902555ff851,2026,890102006,46800000.0,d,,d,d,IA por LA
+27,publico,S2,ka4d1447e2a42fe,2026,802009806,875000.0,d,,d,d,S.I.A.U. sigla
+28,publico,S2,kee1235e076f6c2,2025,802011065,20240000.0,b,,b,b,formacion docente en herramientas de IA
+29,publico,S2,k9e972d09a27610,2026,802009806,875000.0,d,,d,d,S.I.A.U. sigla
+30,publico,S2,k3b112d30ec4e74,2026,890102018,3285714286.0,c,b,c,b,estrategia psicopedagogica; IA como medio
+31,publico,S2,k4cd69c8c9f878f,2026,901034433,186250000.0,a,,a,a,mantenimiento de gestion documental con IA
+32,publico,S2,k822477c1b6704d,2026,899999034,16721000.0,b,,b,b,capacitacion en inteligencia de mercados con IA
+33,publico,S2,k04cf20f97e2e3b,2021,899999034,60000000.0,b,,b,c,bootcamps en IA
+34,publico,S2,k6a798df770963e,2022,890102018,826299996.0,a,,a,d,soporte y desarrollos de ALBA
+35,publico,S2,k3b2b6014234574,2022,899999034,11031867.0,a,c,a,c,lider del proyecto de herramienta basada en IA
+36,publico,S2,kf503c88d7ea775,2022,802011065,35214880.0,a,,a,a,plataforma NOC operada por bots con IA
+37,publico,S2,kcdfdea361dbd29,2023,899999034,27743333.0,a,,a,a,desarrollo de software para sistema con IA
+38,publico,S2,kcaeefe1b3bd61b,2023,899999034,25010000.0,c,,c,a,electricidad en proyecto con IA
+39,publico,S2,k2a6078ba18fa2b,2023,899999034,9430000.0,c,,c,a,apoyo en electricidad en proyecto con IA
+40,publico,S2,k1483cf3601f28a,2023,802013023,80000000.0,b,c,b,b,perifoneo para promover call center con IA
+41,publico,S2,k061b1f132e19ff,2024,890102257,197731590.0,c,,c,a,equipo de laboratorio para proyecto con ML
+42,publico,S2,k5ed2dc88694a5d,2024,802000339,34890000.0,a,,a,a,licencias de chat integrado con LLM
+43,publico,S2,k2cec38b3bedc7e,2025,899999034,30240000.0,c,a,c,a,investigador experto que acompana proyecto con IA
+44,publico,S2,k5a49349c9916b1,2025,899999034,19268683.0,a,c,c,a,implantacion y configuracion tecnica de prototipo con IA
+45,publico,S2,kcb7abf25f51668,2025,899999034,16486076.0,a,c,c,a,diseno e implantacion tecnica de prototipo con IA
+46,publico,S2,kc29502fa2aff37,2025,899999034,30240000.0,c,a,c,a,investigador experto que acompana proyecto con IA
+47,publico,S2,k8d6c6ec2f99321,2025,890102257,540000000.0,b,,b,b,investigacion sobre formacion docente con IA generativa
+48,publico,S2,k03fe90b715e9c0,2025,890102018,1500000000.0,c,a,c,d,app movil del Distrito con modulo de asistente virtual
+49,publico,S2,k64ffc825dcd750,2025,800022773,100000000.0,b,,b,b,formacion en herramientas de IA
+50,publico,S2,k6c281ade5aff22,2025,899999034,4153576.0,c,b,c,c,materiales para proyecto con IA
+51,publico,S2,k69a5df0a7c335e,2025,802024911,53550000.0,b,c,c,b,diplomado con IA entre tres temas
+52,publico,S2,k7c2e5f91f73acc,2025,890102006,126000000.0,a,,a,d,SaaS asistente legal con IA (ARIEL)
+53,publico,S2,kfc4aecf996a9aa,2025,890102257,18319393.0,c,,c,a,reactivos para proyecto con ML
+54,publico,S2,k9c725691408354,2025,890102257,49943389.0,c,,c,a,equipo de laboratorio para proyecto con ML
+55,publico,S2,k86382cebd3edd0,2026,890102006,29600000.0,d,,d,d,IA por LA
+56,publico,S2,ke86a78dca8ef9c,2026,890102006,34400000.0,d,,d,d,IA por LA
+57,publico,S2,k739c65963ce5af,2026,890102006,32000000.0,d,,d,d,IA por LA
+58,publico,S2,kf3f3402167aac2,2026,890102018,2000000000.0,b,,b,c,programa de capacitacion en IA
+59,publico,S2,kc83470c9f0a2c9,2026,890115982,40000000.0,b,,b,c,capacitacion pedagogica con IA
+60,publico,S2,k854891852bbb8a,2026,890102257,865051460.0,c,a,c,a,monitores interactivos con funciones de IA para aulas
+61,publico,S2,kc703a00a8221b9,2026,802001234,27500000.0,a,,a,a,licencias de herramienta juridica con IA
+62,publico,S2,ke5f1bfeee4cf51,2026,802001234,61166000.0,a,,a,a,licencia y entrenamiento de agentes de IA
+63,publico,S2,k8acf9fd852991e,2026,890102018,202300000.0,c,a,c,c,consultoria que usa IA como medio
+64,publico,S1,kc1c9e5d066afb5,2024,800094466,4500000.0,d,,d,d,IA por LA
+65,publico,S1,k37b6b41f081861,2024,800094466,4500000.0,d,,d,d,IA por LA
+66,publico,S1,k4f50da24d4dd19,2024,800094466,4500000.0,d,,d,d,IA por LA
+67,publico,S1,k5ff4ffa0ac8bc1,2024,800094466,4500000.0,d,,d,d,IA por LA
+68,publico,S1,kfbf291259d46b9,2024,800094466,4500000.0,d,,d,d,IA por LA
+69,publico,S1,k68ad4c1f0a661d,2024,800094466,4500000.0,d,,d,d,IA por LA
+70,publico,S1,kc10be490147496,2024,800094466,1500000.0,d,,d,d,IA por LA
+71,publico,S1,k5fff4569331442,2026,800069901,25000000.0,d,,d,d,IA por LA
+72,publico,S1,k344e5f3f41722c,2026,800069901,10165000.0,d,,d,d,IA por LA
+73,publico,S1,k5722a8eed443a3,2026,800069901,12500000.0,d,,d,d,IA por LA
+74,publico,S1,kc0e46e0299e939,2026,800069901,10700000.0,d,,d,d,IA por LA
+75,camara_muestra,S1,kcc3a7e9025a6bb,2026,890102010,4000000.0,b,,b,a,diseno grafico para promover oferta de IA
+76,camara_muestra,S1,k95a2d9c6c807ff,2026,890102010,1725500.0,b,,b,d,logistica de evento BIZ IA
+77,camara_muestra,S1,k9cc9ce738d6d38,2025,890102010,4760000.0,b,,b,d,logistica de evento BIZ IA
+78,camara_muestra,S1,k17a12e91828261,2026,890102010,46915750.0,b,,b,d,produccion de evento BIZ IA
+79,camara_muestra,S1,k16cb5622d87b55,2026,890102010,4898880.0,b,,b,d,publicidad Master IA
+80,camara_muestra,S1,kdd3fc4a1d036e3,2026,890102010,2653700.0,b,,b,d,logistica de evento BIZ IA
+81,camara_muestra,S1,k44f6a49e115111,2025,890102010,1630300.0,b,,b,b,logistica de evento BIZ IA
+82,camara_muestra,S1,k7ae796425d6268,2026,890102010,7211400.0,b,,b,d,logistica de evento BIZ IA
+83,camara_muestra,S1,k3897d3bf6afccf,2026,890102010,4363333.0,b,,b,d,logistica de evento BIZ IA
+84,camara_muestra,S1,k366819a5d391dd,2025,890102010,5944050.0,c,b,c,c,evento sectorial; IA entre temas
+85,camara_muestra,S1,k00b36cec3dfe0a,2026,890102010,2811446.0,b,,b,d,campana de inscripcion a evento de IA
+86,camara_muestra,S1,k1ce559e37560ec,2026,890102010,500000.0,b,,b,d,contenido Master IA
+87,camara_muestra,S1,kf75adb20bf0c59,2026,890102010,11700000.0,b,,b,b,curso de IA
+88,camara_muestra,S1,k7b8b8cd0b71a49,2026,890102010,4819500.0,b,,b,d,publicidad Master IA
+89,camara_muestra,S1,ka73551b50326c5,2026,890102010,1785000.0,b,,b,b,clase de marketing con herramientas de IA
+90,camara_muestra,S1,k8e4473f74a0c54,2026,890102010,9639000.0,b,,b,d,logistica de evento BIZ IA
+91,camara_muestra,S1,k732fcba473d685,2026,890102010,10000000.0,c,,b,d,analista de bases de datos del programa
+92,camara_muestra,S1,ke1433ca4aa6250,2025,890102010,152080000.0,b,,b,a,presentacion para eventos de IA
+93,camara_muestra,S1,kdef8cc8a2c1091,2026,890102010,1000000.0,b,,b,d,contenido Master IA
+94,camara_muestra,S1,k4f3f9c2803e4af,2025,890102010,9520000.0,b,,b,b,formacion en IA a la medida
+95,camara_muestra,S1,kff8245712f9220,2025,890102010,38271000.0,b,,b,d,logistica de evento BIZ IA
+96,camara_muestra,S1,k9098f4a9f83e28,2025,890102010,9520000.0,b,,b,b,conferencia de IA
+97,camara_muestra,S1,k56d27d0ed4b18c,2025,890102010,3500000.0,b,,b,b,diseno de campana de IA
+98,camara_muestra,S1,k101dc60f8fb380,2026,890102010,500000.0,b,,b,d,contenido Master IA
+99,camara_muestra,S1,kb6f168fe0199de,2026,890102010,20230000.0,c,a,c,d,sistema digital inteligente para orquestar el programa
+100,camara_muestra,S1,kb02ddbde2fcf9a,2026,890102010,3928785.0,b,,b,d,logistica de evento BIZ IA
+101,camara_muestra,S1,kb17678a566cb01,2025,890102010,2975000.0,b,,b,a,logistica de evento BIZ IA
+102,camara_muestra,S1,k752a8b2be5edac,2025,890102010,25512200.0,b,,b,c,logistica de evento BIZ IA
+103,camara_muestra,S1,k20d0b0ada10401,2026,890102010,3928785.0,b,,b,d,logistica de evento BIZ IA
+104,camara_muestra,S1,kd7380711ba6c84,2026,890102010,11662000.0,b,,b,b,curso ISO 42001
+105,camara_muestra,S1,k960ff503135e2d,2025,890102010,20150000.0,b,,b,b,formacion en IA
+106,camara_muestra,S1,k4de5b0e62a7151,2026,890102010,15794596.0,b,,b,b,curso de IA
+107,camara_muestra,S1,k99b6a4320c2110,2025,890102010,4998000.0,b,,b,a,logistica de evento de IA
+108,camara_muestra,S1,k05b25c9c2e08d3,2026,890102010,63800000.0,b,,b,b,formacion en IA
+109,camara_muestra,S1,kde0335f72b6d5d,2026,890102010,5460000.0,b,,b,d,publicidad Master IA
+110,camara_muestra,S1,k8527bd57f3fac9,2025,890102010,2879800.0,b,,b,a,logistica de evento de IA
+111,camara_muestra,S1,k78dcbd34e011b8,2025,890102010,708526.0,b,,b,c,impresos de evento de IA
+112,camara_muestra,S1,kdd8045fd16e924,2026,890102010,6545000.0,b,,b,d,publicidad Master IA
+113,camara_muestra,S1,k0729bd4cb60072,2025,890102010,15208200.0,b,,b,b,publicidad linea de IA
+114,camara_muestra,S1,k4d573dd821e8da,2025,890102010,1630300.0,b,,b,b,logistica de evento BIZ IA
+115,camara_muestra,S1,k6b779df1226da7,2026,890102010,1865918.0,b,,b,d,activacion Master IA
+116,camara_muestra,S1,kacf6536676db51,2026,890102010,300000.0,b,,b,d,contenido Master IA
+117,camara_muestra,S1,kf023c754593832,2025,890102010,1963857.0,b,,b,c,articulos promocionales IA-LAB
+118,camara_muestra,S1,k2fc69bdb347448,2025,890102010,37317800.0,b,,b,c,logistica de evento BIZ IA
+119,camara_muestra,S1,ka3b3adc5f63819,2026,890102010,5831000.0,a,,a,c,servicio de linea con IA que clasifica llamadas
+120,camara_muestra,S1,k452bab70c340c1,2025,890102010,3570000.0,b,,b,a,logistica de evento de IA
+121,camara_muestra,S1,kfab5215fa30d1b,2026,890102010,4486300.0,b,,b,d,logistica de evento BIZ IA
+122,camara_muestra,S1,k146338d86195d4,2025,890102010,6500000.0,b,,b,d,presentacion de evento BIZ IA
+123,camara_muestra,S1,k3f333a67cf6684,2026,890102010,5820000.0,c,,c,a,curso de marketing digital; IA entre modulos
+124,camara_muestra,S1,k7c274ec25d9e81,2025,890102010,6140400.0,b,,b,a,logistica de evento BIZ IA
+125,camara_muestra,S1,kbf4fd5a512ffe3,2026,890102010,4403000.0,b,,b,a,logistica de evento BIZ IA
+126,camara_muestra,S1,k0e24928b79a569,2026,890102010,357000.0,b,,b,d,contenido Master IA
+127,camara_muestra,S1,k9fbcb4fa61b4e9,2026,890102010,2750000.0,b,,b,d,contenido Master IA
+128,camara_muestra,S1,k33f37ba4e88ae2,2025,890102010,20725656.0,b,,b,b,conferencista de evento de IA
+129,camara_muestra,S1,k90095872945101,2025,890102010,425801.0,b,,b,b,logistica de evento BIZ IA
+130,camara_muestra,S1,k89a770fdc8b0cf,2026,890102010,214200.0,c,b,b,d,senalizacion de eventos de marca Master IA sin tema de IA
+131,camara_muestra,S1,k7dfa510bc6b13f,2026,890102010,27822200.0,c,b,b,d,"manillas para varias lineas de eventos, IA entre ellas"
+132,camara_muestra,S1,kb8473c1318a1ec,2025,890102010,4843000.0,b,,b,b,taller de IA
+133,camara_muestra,S1,k8d6f7423141a0e,2026,890102010,2189600.0,b,,b,d,logistica de evento BIZ IA
+134,camara_muestra,S1,k367696d12b25b3,2026,890102010,11424000.0,b,,b,b,formacion en IA
+135,camara_muestra,S1,k3de4d95061ee5e,2026,890102010,8568000.0,b,,b,d,logistica de evento BIZ IA
+136,camara_muestra,S1,k4249134a90e59a,2025,890102010,297500.0,b,,b,c,impresos de programa de IA
+137,camara_muestra,S1,kce07de9159db00,2026,890102010,1071000.0,b,,b,a,conferencia de IA
+138,camara_muestra,S1,k2c9ad5857dd592,2026,890102010,34834342.0,b,,b,a,logistica de evento BIZ IA
+139,camara_muestra,S1,kdbfbcbfa648362,2026,890102010,29084600.0,b,,b,d,logistica de evento BIZ IA
+140,camara_muestra,S1,k536e0d1d22978c,2026,890102010,2040000.0,b,,b,c,logistica de evento BIZ IA
+141,camara_muestra,S1,k3b5335e1df2e48,2025,890102010,28560000.0,a,,a,a,soporte del chatbot GABI
+142,camara_muestra,S1,kdd8ef64ceb3e81,2026,890102010,4522000.0,b,,b,d,contenido Master IA
+143,camara_muestra,S1,k1feedce7e51be8,2025,890102010,12000000.0,a,,a,a,desarrollo de bot con IA de linea antiextorsion
+144,camara_muestra,S1,k0ddcac1abb0bd2,2025,890102010,357000.0,b,,b,a,promotores en evento BIZ IA
+145,camara_muestra,S1,k497d98c8ef5c35,2026,890102010,1309000.0,b,,b,c,logistica de evento BIZ IA
+146,camara_muestra,S1,ke6631b80a47504,2025,890102010,267750.0,b,,b,c,impresos de programa de IA
+147,camara_muestra,S1,kca3258ac04566b,2026,890102010,190400.0,c,b,b,d,senalizacion de evento de marca Master IA sin tema de IA
+148,camara_muestra,S1,k175f040e7c8e80,2026,890102010,83163233.0,c,b,c,d,foro de tecnologia en serie IA y tecnologia
+149,camara_muestra,S1,k38f2d8ebdc6ccb,2025,890102010,3284400.0,b,,b,d,llamadas para evento BIZ IA
+150,camara_muestra,S1,k7ac0b32f2b88f1,2026,890102010,6000000.0,d,,d,d,patrocinio de congreso sin mencion de IA
+151,camara_muestra,S1,kbe98e8a191b0d7,2026,890102010,7053963.0,b,,b,d,publicidad Master IA
+152,camara_muestra,S1,k24b46cba9de33b,2026,890102010,1190000.0,b,,b,d,publicidad Master IA
+153,camara_muestra,S1,k66269d39e348e1,2026,890102010,16660000.0,b,,b,a,taller de IA
+154,camara_muestra,S1,k097c3c39eec334,2026,890102010,18921000.0,b,,b,b,curso de IA

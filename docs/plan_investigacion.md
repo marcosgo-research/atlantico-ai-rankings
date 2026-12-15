@@ -193,3 +193,18 @@ automático daba el puesto 5, pero cuenta 25 donde la lectura halla 11. Sin cont
 servicios personales ni entidades nacionales sube al puesto 2 (rango 1 a 10): el puesto depende del denominador.
 La Cámara de Comercio va aparte: en 2025 y 2026, 321 contratos de formación y promoción (7.393 millones de
 pesos) frente a 11 de compra o desarrollo (642 millones). La cifra de "77 contratos" no se confirma.
+
+**2026-12-15, segunda auditoría: empleo y contratos** (`results/auditoria2/INFORME_AUDITORIA2.md`). Corrige lo
+escrito arriba:
+
+- *H4 se reproduce y se sostiene:* −0,020 (−0,12 a +0,08). Pero el efecto mínimo detectable real en empleo es
+  de **unos 14 puntos logarítmicos, no 10**: la dispersión entre ciudades en cuatro años (0,042) fue mayor que
+  la del año usado al planear (0,027). En horas sigue en unos 4.
+- *Deriva tardía, sin demostrar:* el efecto por año baja de forma continua (+0,011; 0,000; −0,022; −0,085). Ni la
+  pendiente (p = 0,22) ni 2026 (p = 0,30) se distinguen del ruido. Conviene repetirlo con más datos.
+- *Contratos, el puesto 13 era la lectura más desfavorable:* el Atlántico y la muestra de las demás se
+  etiquetaron con distinto rigor. Con criterio uniforme el puesto es **cerca del 9 de 33 (5 a 20)**, y los
+  contratos, entre 11 y unos 17 según cómo se resuelvan las dudas. No se distingue con claridad de la mediana.
+- *Distrito:* ningún contrato de 2023 a 2026 nombra la IA como objeto, pero en 2023 siguió pagando la
+  plataforma que aloja a ALBA (826 millones de pesos, CO1.PCCNTR.4900622). No se puede decir "no compró IA".
+- *Cámara de Comercio:* se confirma, con 300 a 321 contratos de formación según el criterio.

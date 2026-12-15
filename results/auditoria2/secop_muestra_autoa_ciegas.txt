@@ -1,0 +1,65 @@
+0|a|c|convenio de investigacion en analitica e IA
+1|c|b|equipos varios con tarjetas de vision artificial
+2|a||persona integra IA en monitoreo
+3|a||persona desarrolla chatbots
+4|a||plataforma basada en IA
+5|a||persona despliega soluciones de ML
+6|a|c|persona aplica ML en estadistica
+7|a||licencia de chatbot y call center
+8|c|a|persona lidera ciclo de datos; ML una tarea
+9|a|c|servicios varios, dos de herramienta de IA
+10|d||IA por LA
+11|a||persona administra chatbot
+12|a|c|persona apoya plataforma y su chatbot
+13|c|b|cursos varios; IA uno de ellos
+14|c|a|apoyo generico a proyecto SENA con IA
+15|c||supervision de contratos e iniciativas de IA
+16|c||experto Tecnoparque con lineas de IA
+17|c|a|seguimiento a plataforma y chatbot
+18|a||persona implementa modelos con IA
+19|a||persona implementa ML
+20|a||compra de chatbot
+21|a|c|licencias de diseno e IA
+22|a||persona desarrolla software de prototipo con IA
+23|a||soluciones de IA para ministerio
+24|a||persona desarrolla componente de IA
+25|a||desarrollo de plataforma con IA
+26|c|a|apoyo a oficina internacional; soluciones de IA
+27|a||herramientas de IA para la entidad
+28|a|c|persona modela datos con IA
+29|a||persona desarrolla soluciones con IA
+30|a||persona etiqueta datos para modelos de IA
+31|a||persona entrena modelos de IA
+32|c|a|persona valida informacion y revisa uso de LLM
+33|c||requerimientos de sistemas
+34|a||persona disena modelos de IA
+35|c|b|capacitacion con IA entre temas
+36|a||chatbot con IA generativa
+37|a|c|financiacion de programa con aplicaciones de IA
+38|a|c|proyectos de analitica e IA
+39|a||persona desarrolla soluciones con IA
+40|c|a|persona gestiona iniciativas de IA
+41|a|c|persona apoya NLP
+42|a|c|persona implementa soluciones con IA entre otras
+43|a||persona implementa ML
+44|a|c|apoyo en bases de datos para IA
+45|a|c|investigador lidera dimension NLP
+46|c||pilotos de analitica
+47|a||persona aplica aprendizaje automatico
+48|c|a|apoyo generico a proyecto con IA
+49|a||soporte de chatbot
+50|a||suscripcion de ciberseguridad con IA
+51|a||licencias Copilot
+52|c|a|apoyo generico a proyecto SENA con IA
+53|a||plataforma con IA
+54|c|b|gafas 3D para proyecto con IA
+55|a||implantar IA en observatorio
+56|a|c|persona apoya NLP
+57|a|c|persona alimenta chatbot
+58|a||persona implementa modelos de IA y LLM
+59|a|c|persona apoya implantacion de herramientas de IA
+60|a||call center con automatizacion por IA
+61|a||plataforma de seguridad con IA
+62|c||apoyo a iniciativas de transformacion digital e IA
+63|a||integrar capacidades de IA en plataforma
+64|a||persona desarrolla soluciones de IA

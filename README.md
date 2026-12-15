@@ -17,5 +17,6 @@ de Barranquilla?
 - `src/huella.py`: cambio en las ocupaciones expuestas de Barranquilla (H4)
 - `src/secop/`, `docs/datos_secop.md`: contratos públicos de IA
 
-Estado: brecha de uso auditada. El Atlántico usa IA más de lo esperado, no menos. Empleo y contratos
-públicos calculados, pendientes de auditoría: no se detecta huella en el empleo y el sector público compra poco.
+Estado: todo auditado (`results/auditoria/`, `results/auditoria2/`). El Atlántico usa IA más de lo esperado, no
+menos. No se detecta huella en el empleo, aunque solo se verían efectos de unos 14 puntos. El sector público compra
+poca IA y queda hacia la mitad de la tabla. Sigue el plan de escritura.

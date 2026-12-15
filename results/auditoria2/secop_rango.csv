@@ -1,0 +1,16 @@
+precision_otros,atl_k,atl_tasa,puesto,puesto_lo,puesto_hi,mediana_otros,n
+"muestra, etiquetas del repo (51/65 auto-a son a)",11,0.7616093497933268,13,7,23,0.511320116472521,33
+"muestra, etiquetas del repo (51/65 auto-a son a)",13,0.9000837770284773,12,6,20,0.511320116472521,33
+"muestra, etiquetas del repo (51/65 auto-a son a)",15,1.0385582042636277,9,5,18,0.511320116472521,33
+"muestra, etiquetas del repo (51/65 auto-a son a)",17,1.177032631498778,7,4,15,0.511320116472521,33
+"muestra, etiquetas del repo (51/65 auto-a son a)",20,1.3847442723515033,7,3,13,0.511320116472521,33
+muestra releida por la auditoria (47/65),11,0.7616093497933268,12,7,22,0.4898691008741628,33
+muestra releida por la auditoria (47/65),13,0.9000837770284773,11,6,20,0.4898691008741628,33
+muestra releida por la auditoria (47/65),15,1.0385582042636277,9,5,17,0.4898691008741628,33
+muestra releida por la auditoria (47/65),17,1.177032631498778,7,4,15,0.4898691008741628,33
+muestra releida por la auditoria (47/65),20,1.3847442723515033,7,3,12,0.4898691008741628,33
+"muestra, regla de duda estricta (32/65)",11,0.7616093497933268,9,5,20,0.4094277923803197,33
+"muestra, regla de duda estricta (32/65)",13,0.9000837770284773,8,4,17,0.4094277923803197,33
+"muestra, regla de duda estricta (32/65)",15,1.0385582042636277,7,3,14,0.4094277923803197,33
+"muestra, regla de duda estricta (32/65)",17,1.177032631498778,6,2,12,0.4094277923803197,33
+"muestra, regla de duda estricta (32/65)",20,1.3847442723515033,6,2,10,0.4094277923803197,33
