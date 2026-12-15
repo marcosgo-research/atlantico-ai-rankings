@@ -22,3 +22,21 @@ ese uso llega a la economía.
 
 **Por leer antes de analizar:** Garcia-Suaza et al. (2024) y LaboUR, Universidad del Rosario (2026), sobre
 Colombia; OIT, documento 121 (2024), sobre América Latina.
+
+## Tras la reformulación: ¿quién ha mostrado ya que un puesto departamental no es fiable?
+
+| Trabajo | Qué establece | Dónde se detiene |
+|---|---|---|
+| [Shirani-Mehr et al., 2018](https://doi.org/10.1080/01621459.2018.1448823) (leídos resumen e introducción) | En encuestas electorales estatales de EE. UU., el error medio es cerca del doble del que implican los márgenes publicados, y una parte es común a todas | Elecciones, donde se conoce el resultado verdadero. Aquí no existe ese dato |
+| [Barrington-Leigh, 2025](https://www.alphaxiv.org/abs/2509.06867) (leídos resumen e introducción) | Los puestos de felicidad entre países cambian según la encuesta y la pregunta | Es el diseño más parecido; países, no regiones, y bienestar, no tecnología |
+| [Fuje, Etang y Root, 2022](https://doi.org/10.1596/1813-9450-10242) (leído el resumen) | En una encuesta de hogares de Sudán, el efecto de diseño por encuestador es de 7 en promedio y llega a 16 | Tiene identificador de encuestador. Las encuestas del DANE no lo publican |
+| [Crane et al., Reserva Federal, 2025](https://doi.org/10.17016/2380-7172.3724) (leídas las partes sobre encuestas) | En EE. UU. las encuestas a empresas dan entre 5 y 40 % de uso de IA, en parte por cómo se mide | Nivel país; no compara regiones |
+| [Goldstein y Spiegelhalter, 1996](https://doi.org/10.2307/2983325) y [Goldstein, 2014](https://doi.org/10.1146/annurev-statistics-022513-115615) (localizados; **falta leerlos**) | Estadística de las tablas de clasificación de instituciones | Educación y salud |
+| [Mogstad et al., 2020](https://doi.org/10.3386/w26883) (localizado; **falta leerlo**) | Inferencia para puestos | Según el título, movilidad entre barrios y logro entre países |
+
+**Lo que dice el propio DANE.** El boletín de la ENTIC 2024 nombra al Atlántico entre los cuatro primeros en uso de IA (23,8 %). La
+metodología de la ENTIC afirma que la ECV "cuenta con preguntas comparables a las incluidas en la ENTIC Hogares". Se buscó y no se
+encontró que la Alcaldía o la Gobernación hayan usado ese cuarto puesto: **no escribir que lo presumen**.
+
+**Qué queda como aporte.** Que los puestos son frágiles y que el margen publicado se queda corto ya se sabe. No se encontró ningún
+trabajo que lo mida para los indicadores digitales departamentales del DANE. Es una búsqueda limitada, no prueba de que no exista.

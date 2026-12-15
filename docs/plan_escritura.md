@@ -1,9 +1,9 @@
 # Plan de escritura (v1, 2026-12-15; confirmado por el autor el 2026-12-15)
 
-- **Intención.** Que nadie decida ni presuma con un puesto departamental de uso de IA que otra encuesta oficial contradice, y
+- **Intención.** Que nadie decida con un puesto departamental de uso de IA que otra encuesta oficial contradice, y
   decir qué haría falta para medirlo bien.
-- **Lector.** Quien lleva la política digital en la Alcaldía de Barranquilla o la Gobernación y tiene en la mano el "cuarto
-  puesto en uso de IA" del DANE. Segundo lector: economista regional que usa estas encuestas.
+- **Lector.** Quien lleva la política digital en la Alcaldía de Barranquilla o la Gobernación y puede leer en el
+  boletín del DANE que el Atlántico es el cuarto en uso de IA. No hay constancia de que lo hayan usado. Segundo lector: economista regional que usa estas encuestas.
 - **Lo que ya sabe.** La cifra del DANE y su margen. No sabe que otra encuesta del mismo DANE da lo contrario.
 - **Afirmación central.** Con los datos oficiales disponibles no se puede saber si el Atlántico usa la IA más o menos de lo
   que le corresponde, porque los puestos departamentales cambian de una encuesta a otra mucho más de lo que admite su margen.
