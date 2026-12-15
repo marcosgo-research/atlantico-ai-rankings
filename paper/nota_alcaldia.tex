@@ -1,0 +1,87 @@
+\documentclass[11pt]{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec} % Latin Modern por defecto
+\fi
+\usepackage[spanish,es-tabla,es-noshorthands]{babel}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{5pt}\setlength{\parindent}{0pt}
+\pagestyle{plain}
+
+\begin{document}
+{\Large\bfseries ¿Va el Atlántico adelante o atrás en inteligencia artificial?}
+
+\medskip
+{\large Todavía no se puede saber, y conviene no decidir con el puesto que aparece en una sola encuesta.}
+
+\medskip
+{\small Marcos Elías Gómez Osorio, investigador independiente, Barranquilla. Diciembre de 2026. Resumen en lenguaje llano del
+artículo ``Tercero o vigésimo cuarto''.}
+
+\section*{Lo que pasa}
+
+El DANE publicó en 2025 que el 23,8\,\% de los usuarios de internet del Atlántico había usado inteligencia artificial (IA), la
+cuarta cifra más alta del país. Otra encuesta del DANE, de 2025, también lo preguntó. Al comparar al departamento con personas de la
+misma edad, educación, ingreso y tipo de empleo en el resto del país, las dos dan respuestas contrarias:
+
+\begin{center}
+\begin{tabular}{lcccc}
+\toprule
+Encuesta del DANE & Usa IA & Se esperaba & Diferencia & Puesto \\
+\midrule
+ENTIC Hogares 2024 & 23,9\,\% & 18,3\,\% & 5,7 puntos más & 3 de 33 \\
+Calidad de Vida 2025 & 6,8\,\% & 9,5\,\% & 2,7 puntos menos & 24 de 33 \\
+\bottomrule
+\end{tabular}
+
+{\small Personas de 15 a 64 años.}
+\end{center}
+
+\section*{Por qué pasa}
+
+No es un problema solo del Atlántico ni solo de la IA. Se revisaron nueve actividades en internet durante cinco años de la misma
+encuesta. En ventas por internet, el Atlántico pasó del puesto 27 al 1 y después al 7. En trabajo en línea pasó del 2 al 30 en un año.
+
+\begin{center}
+\includegraphics[width=.86\linewidth]{figs/puestos_atlantico.pdf}
+
+{\small Puesto del Atlántico entre 33 (32 departamentos y Bogotá), Encuesta de Calidad de Vida.}
+\end{center}
+
+Esos saltos son unas tres veces mayores que lo que explica el margen de error por entrevistar a una muestra. La mayor parte parece
+venir de cómo se aplica o se responde la encuesta, porque dos encuestas hechas casi en los mismos meses de 2024 tampoco coinciden. Los
+datos públicos no permiten saber la causa exacta.
+
+\section*{Lo que sí y lo que no se puede decir}
+
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item \textbf{No se puede decir} que el Atlántico sea líder en uso de IA, ni que esté rezagado.
+\item \textbf{No se puede decir} que la IA haya cambiado el empleo en Barranquilla, ni que no lo haya hecho. No se ve una diferencia
+con otras 22 ciudades, pero la prueba solo detectaría cambios grandes, de alrededor del 14\,\%.
+\item \textbf{Sí se puede decir} que las entidades públicas del departamento compran poca IA: entre 11 y unos 17 contratos de 2023 a
+2026. En proporción a lo que contratan, están hacia la mitad de la tabla nacional o algo por encima.
+\end{itemize}
+
+\section*{Qué se recomienda}
+
+\begin{enumerate}\setlength{\itemsep}{2pt}
+\item \textbf{No fijar metas ni presupuestos con el puesto de una sola encuesta.} Primero hay que comprobar si otra encuesta coincide.
+\item \textbf{Leer el margen de error con más cautela.} En estas preguntas, multiplicarlo por tres o cuatro es más realista.
+\item \textbf{Pedir al DANE} la misma pregunta de IA en sus dos encuestas, y datos anónimos sobre quién entrevistó, cuándo y quién
+respondió.
+\item \textbf{Medir lo que falta: los negocios.} No se encontró un dato público y representativo de cuántas empresas del Atlántico usan
+IA ni para qué. Unas pocas preguntas en una encuesta que ya visita negocios ayudarían a saberlo.
+\end{enumerate}
+
+{\small Las recomendaciones se derivan del análisis y no se han puesto a prueba. Los datos son públicos; el método, los límites y las
+hipótesis descartadas están en el artículo completo.}
+\end{document}

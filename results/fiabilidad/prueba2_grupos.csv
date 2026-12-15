@@ -1,0 +1,9 @@
+definicion,medida,n_pares,valor,lo,hi
+principal,identicos,17.0,9.4759,7.0774,11.6493
+principal,cambiados,19.0,7.7413,6.1609,9.008
+principal,cambiados/identicos,,0.817,0.6338,1.0781
+principal,cambiados-identicos,,-1.7346,-4.0666,0.5968
+amplia,identicos,9.0,11.3356,7.3047,15.437
+amplia,cambiados,27.0,7.6354,6.2222,8.7279
+amplia,cambiados/identicos,,0.6736,0.4886,1.0251
+amplia,cambiados-identicos,,-3.7002,-7.6671,0.1708

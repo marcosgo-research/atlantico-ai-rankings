@@ -1,0 +1,250 @@
+filas: 4125 | ítems: 25 | años: [np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024), np.int64(2025)]
+Comprobación con la auditoría 3: 1485 filas; |dif brecha| máx 0.0001; |dif ee| máx 0.0002
+             grupo           item  nacional_medio  sd_estable  sd_anual  sd_anual_lo  sd_anual_hi  ee_medio  kappa  kappa_lo  kappa_hi  fiab_una_ronda  Q_mediana  prop_Q_sobre_p95
+           digital           info           41.18        6.13      5.99         5.03         6.90      1.82   3.29      2.75      3.84            0.49      35.56              1.00
+           digital         correo           46.11        5.04      3.91         3.17         4.69      1.29   3.04      2.58      3.46            0.60      36.35              0.94
+           digital           nube           11.39        1.69      2.78         2.24         3.35      0.78   3.57      3.00      4.18            0.25      46.14              1.00
+           digital buscar_trabajo            6.68        1.19      1.53         1.13         1.94      0.52   2.93      2.30      3.52            0.35      22.65              0.82
+           digital       tramites            9.27        1.59      1.97         1.56         2.41      0.67   2.96      2.45      3.40            0.37      30.54              0.91
+           digital       trabajar           10.16        1.18      2.24         1.69         2.82      0.65   3.43      2.80      4.03            0.20      33.99              0.97
+           digital          video           33.53        6.90      6.78         5.71         7.99      1.79   3.78      3.12      4.52            0.49      52.25              0.94
+           digital         vender            4.36        0.78      1.15         0.89         1.45      0.44   2.61      2.11      3.08            0.29      23.50              0.88
+           digital          banca           22.81        2.52      4.08         3.44         4.67      1.08   3.79      3.21      4.38            0.26      56.09              0.97
+digital secundario        comprar           16.65        2.35      2.58         1.94         3.28      0.86   3.00      2.35      3.63            0.43      32.26              0.91
+digital secundario      educacion           20.82        1.74      3.07         2.57         3.57      1.07   2.86      2.20      3.52            0.22      39.04              0.91
+digital secundario          redes           77.43        9.76      3.91         3.18         4.74      1.30   3.01      2.42      3.63            0.85      30.71              0.91
+digital secundario      descargas           18.60        2.73      4.47         3.71         5.33      1.32   3.38      2.79      4.00            0.26      54.33              0.97
+digital secundario         medios           17.83        3.65      3.74         3.10         4.36      1.13   3.30      2.79      3.80            0.47      35.49              0.97
+           control       educ_sup           26.62        2.62      0.88         0.57         1.15      1.16   0.76      0.50      0.96            0.76       5.14              0.24
+           control         nevera           88.66       13.39      1.74         1.32         2.15      1.50   1.16      0.85      1.52            0.97       8.89              0.48
+           control       lavadora           69.53       12.60      2.60         2.21         2.97      1.50   1.73      1.47      1.99            0.95      14.40              0.73
+           control         estufa           91.36       13.79      1.33         0.88         1.76      1.47   0.90      0.59      1.23            0.98       5.96              0.33
+           control     aire_acond            4.98        7.58      2.29         1.04         3.62      0.95   2.42      1.26      3.33            0.90      20.08              0.70
+           control          carro           15.01        4.31      0.71         0.27         1.01      0.90   0.78      0.31      1.07            0.93       4.31              0.21
+           control      acueducto           89.39       17.70      2.43         0.68         3.66      2.38   1.02      0.30      1.64            0.96       5.67              0.24
+           control alcantarillado           75.91       14.36     -0.14        -1.22         1.42      2.26  -0.06     -0.55      0.60            0.98       3.00              0.09
+           control    piso_tierra            5.36       11.33      1.05         0.43         1.51      1.38   0.76      0.33      1.05            0.98       7.32              0.36
+           control    apartamento           37.38        8.34      2.58         1.15         3.71      2.14   1.21      0.55      1.68            0.86       3.16              0.27
+       calibracion          mujer           52.47        1.94     -0.37        -0.56         0.26      0.86  -0.43     -0.66      0.30            0.84       2.48              0.03
+kappa mediano digital (9): 3.29 (bootstrap 95 %: 2.91 a 3.60)
+kappa mediano control (10): 0.96 (bootstrap 95 %: 0.73 a 1.18)
+kappa mediano digital secundario (5): 3.01 (bootstrap 95 %: 2.68 a 3.55)
+kappa digital − control: 2.33 (1.89 a 2.72)
+Regla del control negativo: kappa_c = 0.96, mediana Q/gl = 1.45 -> limpio
+          item  sd_anual  ee_medio  kappa  sd_anual_sobre_control  kappa_sobre_control
+          info      5.99      1.82   3.29                    5.73                 2.27
+        correo      3.91      1.29   3.04                    3.71                 2.08
+          nube      2.78      0.78   3.57                    2.68                 2.48
+buscar_trabajo      1.53      0.52   2.93                    1.44                 2.00
+      tramites      1.97      0.67   2.96                    1.86                 2.02
+      trabajar      2.24      0.65   3.43                    2.15                 2.37
+         video      6.78      1.79   3.78                    6.55                 2.64
+        vender      1.15      0.44   2.61                    1.07                 1.75
+         banca      4.08      1.08   3.79                    3.94                 2.64
+
+Prueba 2 (varianza no muestral del cambio / varianza muestral, pares de años):
+   lag 1: exceso/muestral 8.56 (6.86 a 9.98)
+   lag 2: exceso/muestral 11.63 (8.99 a 13.78)
+   lag 3: exceso/muestral 12.17 (10.09 a 13.67)
+   lag 4: exceso/muestral 13.20 (9.72 a 15.84)
+          item  anio1  anio2 identico  razon  razon_lo  razon_hi  spearman
+          info   2021   2022     True  10.76      5.96     16.41      0.60
+          info   2022   2023    False   7.07      2.72     12.31      0.58
+          info   2023   2024     True   7.75      3.89     12.40      0.54
+          info   2024   2025    False   9.75      5.02     15.42      0.54
+        correo   2021   2022     True  10.10      5.98     14.74      0.49
+        correo   2022   2023    False   7.21      3.88     10.56      0.73
+        correo   2023   2024     True   9.71      1.90     20.81      0.57
+        correo   2024   2025    False   9.02      4.88     13.49      0.50
+          nube   2021   2022     True  12.48      4.49     22.99      0.47
+          nube   2022   2023    False   7.79      5.27      9.85      0.44
+          nube   2023   2024     True  11.51      5.52     18.31      0.37
+          nube   2024   2025    False  10.01      4.28     17.81      0.22
+buscar_trabajo   2021   2022     True   6.16      2.98      9.54      0.57
+buscar_trabajo   2022   2023    False   4.07      2.02      6.51      0.47
+buscar_trabajo   2023   2024     True  10.97      4.41     18.52      0.25
+buscar_trabajo   2024   2025    False   5.67      2.76      8.91      0.39
+      tramites   2021   2022     True   3.77      1.28      6.45      0.52
+      tramites   2022   2023    False   6.70      2.44     11.27      0.43
+      tramites   2023   2024     True  13.14      4.57     22.01      0.20
+      tramites   2024   2025    False   6.64      2.99     11.17      0.36
+      trabajar   2021   2022    False  11.03      5.85     15.63      0.30
+      trabajar   2022   2023    False   6.04      1.77     11.73      0.36
+      trabajar   2023   2024     True   7.57      3.04     13.05      0.39
+      trabajar   2024   2025    False   9.17      3.02     16.28      0.40
+         video   2021   2022     True   7.93      3.59     13.09      0.59
+         video   2022   2023    False   7.79      3.69     12.52      0.59
+         video   2023   2024     True  15.66      7.87     25.11      0.37
+         video   2024   2025    False  11.11      5.70     16.88      0.57
+        vender   2021   2022     True   2.48      0.93      4.05      0.60
+        vender   2022   2023    False   4.58      1.50      7.11      0.35
+        vender   2023   2024     True   5.14      2.21      7.84      0.40
+        vender   2024   2025    False   3.90      2.07      5.54      0.58
+         banca   2021   2022     True   5.38      3.57      7.00      0.18
+         banca   2022   2023    False   8.94      4.19     13.73      0.51
+         banca   2023   2024     True  20.56      9.44     31.75      0.26
+         banca   2024   2025    False  10.60      5.32     16.65      0.44
+definicion              medida  n_pares  valor    lo    hi
+ principal           identicos     17.0   9.48  7.08 11.65
+ principal           cambiados     19.0   7.74  6.16  9.01
+ principal cambiados/identicos      NaN   0.82  0.63  1.08
+ principal cambiados-identicos      NaN  -1.73 -4.07  0.60
+    amplia           identicos      9.0  11.34  7.30 15.44
+    amplia           cambiados     27.0   7.64  6.22  8.73
+    amplia cambiados/identicos      NaN   0.67  0.49  1.03
+    amplia cambiados-identicos      NaN  -3.70 -7.67  0.17
+           lag  exceso_sobre_muestral    lo    hi
+             1                   8.56  6.86  9.98
+             2                  11.63  8.99 13.78
+             3                  12.17 10.09 13.67
+             4                  13.20  9.72 15.84
+pendiente/lag1                   0.17  0.07  0.27
+   lag 1: exceso/muestral 0.83 (0.37 a 1.20)
+   lag 2: exceso/muestral 1.41 (0.69 a 2.03)
+   lag 3: exceso/muestral 2.27 (1.15 a 3.31)
+   lag 4: exceso/muestral 3.00 (1.28 a 4.73)
+controles, pares seguidos, razón mediana: 0.56
+autocorrelación media de los residuos entre años seguidos (con 5 años, sin componente anual sería ≈ −0,25): [-0.12 -0.23 -0.05  0.02 -0.07 -0.   -0.01  0.13  0.03] media -0.03
+controles en la firma de campo: ['nevera', 'lavadora', 'estufa', 'aire_acond', 'carro', 'acueducto', 'piso_tierra', 'apartamento']
+       conjunto item_i item_j  corr_bruta  corr_anual     lo    hi
+digital-digital  media              0.320       0.333  0.224 0.465
+control-control  media              0.036       0.051 -0.024 0.137
+digital-control  media              0.069       0.092  0.020 0.172
+          item  2021  2022  2023  2024   2025
+          info 10.34 14.79 -5.97 -8.47 -10.68
+        correo  4.51 -2.88  0.71 -1.37  -0.97
+          nube -0.15 -2.48  1.42  2.53  -1.32
+buscar_trabajo -0.20 -0.99 -0.70  3.03  -1.14
+      tramites  0.62  0.22 -2.25  1.55  -0.13
+      trabajar -1.02 -1.57  1.98  4.61  -4.00
+         video -4.77 -5.29 -7.74 10.34   7.45
+        vender -2.02 -1.71 -0.23  2.64   1.32
+         banca -5.19 -4.57 -4.80 10.19   4.36
+      educ_sup  0.02 -0.31  2.32 -1.71  -0.32
+        nevera  1.28  1.69 -1.18 -2.05   0.26
+      lavadora  3.75 -0.10  1.06 -6.35   1.64
+        estufa -0.31  0.54 -0.15 -0.47   0.39
+    aire_acond -1.56 -4.33  0.86  1.44   3.59
+         carro -0.19  0.29  0.50  0.21  -0.81
+     acueducto  1.00 -0.30 -1.55 -0.66   1.51
+alcantarillado  2.78 -1.35  1.42 -2.65  -0.20
+   piso_tierra -0.22  0.58 -0.17  0.05  -0.25
+   apartamento  0.16 -1.48  0.82  0.59  -0.09
+
+Rondas para P(tercio correcto) media ≥ 0,8:
+ tipo            condicional  incondicional
+item                                      
+banca                   NaN           25.0
+buscar_trabajo         18.0           16.0
+correo                  7.0            7.0
+info                   11.0           10.0
+mediana 9               NaN           26.0
+nube                   26.0           26.0
+trabajar                NaN           34.0
+tramites                NaN           15.0
+vender                 24.0           22.0
+video                  14.0           10.0
+ R  p_media  prop_deps_p80
+ 1    0.489          0.000
+ 2    0.543          0.000
+ 3    0.584          0.000
+ 4    0.614          0.000
+ 5    0.637          0.000
+ 6    0.655          0.000
+ 7    0.674          0.000
+ 8    0.686          0.000
+ 9    0.704          0.000
+10    0.710          0.000
+11    0.722          0.000
+12    0.730          0.000
+13    0.736          0.000
+14    0.745          0.000
+15    0.752          0.000
+16    0.757          0.000
+17    0.763          0.000
+18    0.770          0.000
+19    0.774          0.000
+20    0.779          0.000
+21    0.782          0.000
+22    0.787          0.091
+23    0.789          0.061
+24    0.794          0.152
+25    0.797          0.364
+26    0.803          0.545
+27    0.802          0.667
+28    0.807          0.818
+29    0.809          0.909
+30    0.811          0.939
+31    0.815          0.970
+32    0.816          1.000
+33    0.819          1.000
+34    0.822          1.000
+35    0.823          1.000
+36    0.825          1.000
+37    0.828          1.000
+38    0.831          1.000
+39    0.832          1.000
+40    0.832          1.000
+
+IA ECV 2025 (auditoría 3), columnas: ['dep', 'nombre', 'n', 'observado', 'esperado', 'brecha', 'ee_diseno', 'ee_hogar', 'exacto', 'puesto']
+kappa mediano (9 digitales) = 3.29; ee medio IA 2025 = 0.68; tau IA = 2.72
+  fuente item                           supuesto  brecha  ee_muestral  sd_no_muestral  ee_realista    lo   hi  factor
+ECV 2025   ia        kappa mediano × ee medio IA   -2.75          0.7            2.23         2.34 -7.33 1.83    3.33
+ECV 2025   ia sqrt(parte anual mediana) × tau IA   -2.75          0.7            2.14         2.25 -7.16 1.67    3.22
+factor realista/muestral del Atlántico, mediana por ítem: {'banca': 3.81, 'buscar_trabajo': 2.95, 'correo': 2.85, 'info': 3.27, 'nube': 3.24, 'trabajar': 2.87, 'tramites': 2.67, 'vender': 2.62, 'video': 4.24}
+     anio           item  brecha  puesto  puesto_muestral_lo  puesto_muestral_hi  puesto_estable_lo  puesto_estable_hi
+     2021           info     0.2      14                 6.0                17.0                2.0               28.0
+     2022           info     5.1       5                 2.0                11.0                1.0               26.0
+     2023           info   -14.6      31                28.0                32.0               10.0               33.0
+     2024           info   -19.1      33                27.0                33.0               12.0               33.0
+     2025           info   -20.4      33                30.0                33.0               16.0               33.0
+     2021         correo     1.5       5                 4.0                10.0                2.0               25.0
+     2022         correo    -5.6      18                14.0                27.0                5.0               32.0
+     2023         correo    -3.5      13                 8.0                20.0                3.0               29.0
+     2024         correo    -4.1      16                11.0                21.0                4.0               31.0
+     2025         correo    -4.8      16                12.0                21.0                4.0               29.0
+     2021           nube    -3.5      27                19.0                31.0                3.0               33.0
+     2022           nube    -6.1      33                32.0                33.0                5.0               33.0
+     2023           nube    -2.8      19                11.0                28.0                2.0               32.0
+     2024           nube    -1.5      12                 5.0                24.0                2.0               32.0
+     2025           nube    -4.8      28                20.0                32.0                5.0               33.0
+     2021 buscar_trabajo    -0.9      12                 7.0                24.0                2.0               32.0
+     2022 buscar_trabajo    -2.0      14                10.0                31.0                3.0               33.0
+     2023 buscar_trabajo    -1.2      20                11.0                27.0                2.0               32.0
+     2024 buscar_trabajo     2.0       4                 2.0                 7.0                1.0               25.0
+     2025 buscar_trabajo    -1.8      20                15.0                29.0                3.0               33.0
+     2021       tramites    -0.8      16                 8.0                29.0                2.0               33.0
+     2022       tramites    -2.1      20                 8.0                30.0                3.0               33.0
+     2023       tramites    -4.4      32                23.0                32.0                6.0               33.0
+     2024       tramites    -0.0      14                 7.0                19.0                2.0               31.0
+     2025       tramites    -2.1      20                13.0                29.0                3.0               33.0
+     2021       trabajar    -2.3      17                11.0                26.0                2.0               32.0
+     2022       trabajar    -2.2      23                16.0                30.0                2.0               33.0
+     2023       trabajar     2.1       3                 2.0                10.0                1.0               31.0
+     2024       trabajar     3.9       2                 1.0                 5.0                1.0               27.0
+     2025       trabajar    -4.1      30                21.0                33.0                4.0               33.0
+     2021          video    -1.2      15                 8.0                19.0                2.0               31.0
+     2022          video    -1.8      16                 8.0                20.0                2.0               31.0
+     2023          video    -5.3      19                13.0                24.0                3.0               31.0
+     2024          video    14.1       3                 1.0                 5.0                1.0               18.0
+     2025          video    13.1       4                 2.0                10.0                1.0               22.0
+     2021         vender    -1.0      27                19.0                32.0                3.0               33.0
+     2022         vender    -0.8      22                11.0                32.0                2.0               33.0
+     2023         vender     0.7       6                 3.0                15.0                1.0               31.0
+     2024         vender     3.4       1                 1.0                 4.0                1.0               23.0
+     2025         vender     2.2       7                 2.0                11.0                1.0               27.0
+     2021          banca    -1.2      13                 6.0                22.0                2.0               32.0
+     2022          banca    -1.5       9                 5.0                22.0                1.0               32.0
+     2023          banca    -2.5      12                 8.0                21.0                2.0               32.0
+     2024          banca    13.5       1                 1.0                 1.0                1.0               18.0
+     2025          banca     7.3       3                 2.0                 7.0                1.0               26.0
+     2025             ia    -2.7      24                17.0                30.0                4.0               33.0
+2021-2025           info    -4.7      25                 NaN                 NaN               16.0               32.0
+2021-2025         correo     0.8      14                 NaN                 NaN                6.0               23.0
+2021-2025           nube    -1.4      30                 NaN                 NaN               11.0               33.0
+2021-2025 buscar_trabajo     0.1      12                 NaN                 NaN                4.0               28.0
+2021-2025       tramites    -0.7      23                 NaN                 NaN                7.0               32.0
+2021-2025       trabajar     0.4      10                 NaN                 NaN                3.0               28.0
+2021-2025          video     5.7       3                 NaN                 NaN                2.0               19.0
+2021-2025         vender     0.7       4                 NaN                 NaN                1.0               20.0
+2021-2025          banca     3.3       4                 NaN                 NaN                1.0               15.0

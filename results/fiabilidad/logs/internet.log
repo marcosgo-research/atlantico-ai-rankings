@@ -1,0 +1,13 @@
+                                             item  corr_con_internet
+                                             info              0.311
+                                           correo              0.202
+                                             nube              0.151
+                                   buscar_trabajo              0.068
+                                         tramites              0.206
+                                         trabajar              0.061
+                                            video              0.250
+                                           vender              0.031
+                                            banca              0.186
+                        media entre las 9 (bruta)              0.320
+media entre las 9 (sin el componente de internet)              0.304
+Atlántico, brecha de uso de internet por año: {2021: np.float64(-4.62), 2022: np.float64(-5.58), 2023: np.float64(-2.26), 2024: np.float64(0.59), 2025: np.float64(1.77)}

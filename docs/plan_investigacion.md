@@ -325,3 +325,8 @@ aprobó la reformulación. Tres pruebas sobre las brechas departamentales:
 
 *Lectura:* si (1) es mucho mayor que el error conjunto y (3) sale limpio, domina la medición. Si (3) también falla, el error
 muestral está subestimado y hay que corregir la afirmación central. Si (1) es pequeño, parte del cambio es real.
+
+**2026-12-15, resultado de 10.1: domina la medición** (`results/fiabilidad/INFORME_FIABILIDAD.md`; cifras clave recalculadas aparte).
+Mismo año, dos encuestas: varianza no muestral de 19,8 veces la muestral y correlación corregida de 0,13. Mismo cuestionario: 9,5 frente
+a 7,7 veces cuando cambió. Control negativo: kappa mediano de 0,96 frente a 3,29. Error realista de una ronda: 3,4 veces el muestral.
+No identificado: quién causa el error, si el orden de la ENTIC se repetiría en otra ronda y qué parte menor es cambio real.

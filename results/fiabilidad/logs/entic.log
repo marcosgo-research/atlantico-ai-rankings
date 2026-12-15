@@ -1,0 +1,38 @@
+internautas 5+ (microdatos): 39,023,409 | anexo: 39.023.408
+proporciones reproducidas: |dif| máx 0.05 puntos; 100.0% con |dif| ≤ 0,1
+factor de diseño por departamento: mediana 1.129 rango 0.881 - 1.345 | Atlántico 1.284 | IA Atlántico (razón propia) 1.448
+  ENTIC correo          18-64 listo
+  ENTIC nube            18-64 listo
+  ENTIC comprar         18-64 listo
+  ENTIC vender          18-64 listo
+  ENTIC banca           18-64 listo
+  ENTIC educacion       18-64 listo
+  ENTIC buscar_trabajo  18-64 listo
+  ENTIC tramites        18-64 listo
+  ENTIC trabajar        18-64 listo
+  ENTIC opinar          18-64 listo
+  ENTIC subir           18-64 listo
+  ENTIC info            18-64 listo
+  ENTIC info_arm        18-64 listo
+  ENTIC video_arm       18-64 listo
+  ENTIC redes_arm       18-64 listo
+  ENTIC ia              18-64 listo
+  ENTIC ia              15-64 listo
+          item edades  observado  esperado  brecha   ee  puesto
+        correo  18-64      60.80     64.23   -3.43 1.32      16
+          nube  18-64      24.24     35.39  -11.15 1.26      28
+       comprar  18-64      25.07     29.63   -4.56 1.26      24
+        vender  18-64       3.53      7.37   -3.84 0.54      31
+         banca  18-64      35.93     40.84   -4.91 1.32      21
+     educacion  18-64      32.01     33.97   -1.97 1.55      20
+buscar_trabajo  18-64      14.59     20.32   -5.73 1.21      29
+      tramites  18-64      15.33     17.94   -2.61 1.02      23
+      trabajar  18-64      20.73     23.08   -2.35 1.16      17
+        opinar  18-64       3.42      8.38   -4.96 0.58      32
+         subir  18-64      21.10     19.43    1.68 1.63      12
+          info  18-64      23.39     30.95   -7.56 1.55      23
+      info_arm  18-64      55.37     52.97    2.39 1.75      10
+     video_arm  18-64      62.99     58.19    4.80 1.65      11
+     redes_arm  18-64      86.69     87.31   -0.62 1.03      20
+            ia  18-64      22.39     17.18    5.21 1.11       3
+            ia  15-64      23.93     18.25    5.68 1.11       3

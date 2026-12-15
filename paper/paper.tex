@@ -1,0 +1,332 @@
+\documentclass[11pt]{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec} % Latin Modern por defecto
+\fi
+\usepackage[english,spanish,es-tabla,es-noshorthands]{babel}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+
+\title{Tercero o vigésimo cuarto: por qué una sola encuesta no permite saber si el Atlántico va adelante o atrás en
+inteligencia artificial}
+\author{Marcos Elías Gómez Osorio\\
+\small Investigador independiente, Barranquilla, Colombia\\
+\small Ingeniería de Sistemas\\
+\small \texttt{marcoseliasgom@gmail.com}}
+\date{Diciembre de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Dos encuestas del DANE preguntan por el uso de herramientas de inteligencia artificial (IA) y dan respuestas
+opuestas sobre el Atlántico. Descontadas la edad, el sexo, la educación, la zona, la actividad, la posición en el empleo y el
+ingreso del hogar, el departamento está 5,7 puntos por encima de lo esperado en la ENTIC Hogares 2024 (puesto 3 de 33) y 2,7
+puntos por debajo en la Encuesta Nacional de Calidad de Vida (ECV) 2025 (puesto 24). En ambos casos el intervalo muestral
+excluye el cero. Para saber si el caso es una rareza se comparan nueve actividades en internet en cinco rondas de la ECV
+(2021 a 2025). La parte de las brechas departamentales que cambia de una ronda a otra y no es error muestral equivale a unas
+3,3 veces ese error. En características que casi no cambian, procesadas con el mismo código, equivale a cerca de 1. La ENTIC
+y la ECV de 2024, recogidas en parte en los mismos meses, apenas coinciden en qué departamentos superan lo esperado
+(correlación corregida por error muestral de 0,13). El intervalo realista de un departamento en una ronda es unas 3,4 veces el
+muestral y, si la IA se comporta como las demás actividades, incluye el cero en las dos encuestas. Con los datos oficiales
+disponibles no se puede afirmar que el Atlántico tenga ventaja ni rezago en uso de IA.
+\end{abstract}
+
+\begin{otherlanguage}{english}
+\begin{abstract}
+\noindent Two surveys by Colombia's statistics office ask about the use of artificial intelligence (AI) tools and give
+opposite answers for the department of Atlántico. Adjusting for demographics, education, employment and household income, the
+department is 5.7 percentage points above expectation in one (2024, 3rd of 33) and 2.7 points below in the other (2025, 24th).
+Sampling intervals exclude zero in both. Across nine online activities in five rounds of the second survey (2021--2025), the
+part of departmental gaps that changes between rounds beyond sampling error is about 3.3 times that error; for characteristics
+that barely change it is about 1. In 2024, with overlapping fieldwork, the two surveys barely agree on which departments exceed
+expectation (disattenuated correlation 0.13). A realistic interval for one department in one round is about 3.4 times the
+sampling one. Available official data do not support a claim that Atlántico leads or lags in AI use.
+\end{abstract}
+\end{otherlanguage}
+
+\noindent\textbf{Palabras clave:} inteligencia artificial, brecha digital, error no muestral, estadísticas oficiales,
+Atlántico, Colombia.\\
+\textbf{Códigos JEL:} C83, O33, R11.
+
+\section{Dos encuestas, dos respuestas}
+
+En agosto de 2025 el DANE publicó que el 23,8\,\% de los usuarios de internet del Atlántico había usado herramientas de IA,
+frente al 18,0\,\% del país. El boletín nombra al departamento entre los cuatro con mayor proporción, detrás de Bogotá,
+Santander y Quindío \citep{daneentic2024}. Otra encuesta del mismo instituto, la ECV 2025, incluyó después una pregunta sobre
+lo mismo. El cuadro de actividades en internet de su anexo no muestra esa respuesta \citep{danetich2025}, pero los microdatos
+permiten calcularla: entre los 15 y los 64 años usó IA el 6,8\,\% de las personas del Atlántico y el 8,5\,\% de las del país.
+
+Los niveles no son comparables, porque las encuestas preguntan de forma distinta. La posición relativa debería serlo. La
+metodología de la ENTIC describe a la ECV como una encuesta con ``preguntas comparables'' y la usa para contrastar resultados
+\citep{danemetentic}. Sin embargo, en la población de 15 a 64 años el Atlántico aparece un tercio por encima de la media
+nacional en una encuesta y un quinto por debajo en la otra.
+
+Este trabajo empezó con otra pregunta: si el Atlántico pone la IA a trabajar en su economía tanto como le correspondería. La
+hipótesis de partida era un rezago. La primera encuesta la contradijo, la segunda contradijo a la primera, y la pregunta pasó a
+ser cuánto vale un puesto departamental calculado con una sola ronda. La respuesta es que vale poco, porque el margen que
+acompaña a esas cifras solo mide el error de haber entrevistado a una muestra, y en estas preguntas hay otra fuente de variación
+unas tres veces mayor.
+
+Que los puestos son inciertos ya se sabe. \citet{almohamad2018} recuerdan que las clasificaciones de instituciones rara vez se
+publican con intervalos para los puestos. Tampoco es nuevo que el margen publicado se quede corto: en encuestas electorales
+estatales de Estados Unidos, \citet{shirani2018} encuentran un error medio cercano al doble del que implican los márgenes. Y
+\citet{barrington2025} muestra que el orden de los países en felicidad cambia según la encuesta y la redacción de la pregunta.
+En la búsqueda hecha para este trabajo, que no fue exhaustiva, no se encontró una medición equivalente para los indicadores
+digitales departamentales de Colombia. Esa es la que se presenta aquí.
+
+\section{Qué se esperaría del Atlántico}
+
+\paragraph{Datos.} Se usan los microdatos públicos de la ENTIC Hogares 2024 (98.195 personas de 15 a 64 años, 3.676 en el
+Atlántico) y de la ECV 2025 (153.239 y 5.541). Para las demás actividades en internet se añaden las rondas de la ECV de 2021 a
+2024. Antes de estimar se reprodujeron cifras publicadas: en la ECV 2025 coinciden las 680 comparadas, y en la ENTIC, las de uso
+de IA por departamento y sexo, salvo redondeo.
+
+\paragraph{Brecha.} Comparar porcentajes brutos mezcla el uso con la composición de la población. Para cada departamento $d$ se
+estima la brecha
+\begin{equation}\label{eq:brecha}
+  g_d=\frac{\sum_{i\in d} w_i\,\bigl(y_i-\hat p_{-d}(x_i)\bigr)}{\sum_{i\in d} w_i},
+\end{equation}
+donde $y_i$ indica si la persona usó IA, $w_i$ es su factor de expansión y $\hat p_{-d}(x_i)$ es la probabilidad que predice un
+modelo logístico ajustado con los otros 32 departamentos. Los predictores $x_i$ son sexo por tramo de cinco años de edad, nivel
+educativo, zona, actividad principal, posición en el empleo e ingreso del hogar. Quien no usa internet cuenta como persona que
+no usó IA. Una brecha positiva indica más uso que el de personas similares en el resto del país.
+
+\paragraph{Error muestral.} En la ECV se calcula con los estratos y conglomerados del diseño. El archivo de la ENTIC no trae los
+segmentos, de modo que el error por hogares se multiplica por la razón entre el margen publicado por el DANE para el Atlántico
+y el que se obtiene por hogares para la misma cifra (1,45).
+
+\paragraph{Reglas fijadas de antemano.} La especificación de la brecha en cada encuesta y el criterio para considerar replicado
+el primer resultado se escribieron antes de calcularlas. El criterio pedía una brecha superior a 2 puntos, un intervalo sin el
+cero y un puesto 11 o mejor. La ECV dio una brecha de signo contrario (Tabla~\ref{tab:ia}).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{El Atlántico cambia de lado según la encuesta.} Uso de IA, personas de 15 a 64 años. Brecha en puntos
+porcentuales. El intervalo realista supone que la IA varía entre rondas como las demás actividades en internet
+(sección~\ref{sec:cinco}).}
+\label{tab:ia}
+\small\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & Observado & Esperado & Brecha & IC 95\,\% muestral & IC 95\,\% realista & Puesto \\
+\midrule
+ENTIC Hogares 2024 & 23,9\,\% & 18,3\,\% & $+5{,}7$ & 3,2 a 8,1 & $-0{,}8$ a 12,1 & 3 de 33 \\
+ECV 2025 & 6,8\,\% & 9,5\,\% & $-2{,}7$ & $-4{,}1$ a $-1{,}4$ & $-7{,}3$ a 1,8 & 24 de 33 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+El cambio de signo no depende del modelo. En la ENTIC la brecha sigue siendo positiva con otras formas funcionales, otros grupos
+de referencia y más controles. En la ECV sigue siendo negativa al añadir la asistencia escolar, al excluir a quienes estudian y
+al incluir el uso de internet entre los predictores. Con los mismos predictores y la misma codificación del ingreso en las dos
+encuestas, las brechas son $+5{,}6$ y $-2{,}8$.
+
+Tampoco es exclusivo del Atlántico. La correlación de rangos entre las brechas de los 33 departamentos en una y otra encuesta es
+de 0,36 (Figura~\ref{fig:dos}). Risaralda pasa del puesto 25 al 1 y Quindío del 1 al 15.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/dos_encuestas.pdf}
+\caption{\textbf{Las dos encuestas no ordenan igual a los departamentos.} Brecha entre uso de IA observado y esperado en 33
+unidades, los 32 departamentos y Bogotá. Las barras son intervalos muestrales del 95\,\%. Si las encuestas coincidieran, los
+puntos seguirían una línea ascendente.}
+\label{fig:dos}
+\end{figure}
+
+\section{Por qué pueden discrepar}
+
+Entre las dos preguntas hay diferencias de formato. La ENTIC lee 31 actividades, pide un sí o un no en cada una, fija los
+últimos doce meses como periodo y dedica a la IA un bloque posterior. La ECV presenta una lista de 21 actividades para marcar
+las que apliquen, sin periodo de referencia. Es plausible que una lista para marcar recoja menos respuestas afirmativas que una
+pregunta directa, y que por eso el país pase de 17,6\,\% a 8,5\,\%. Esa diferencia no explica por sí sola que un departamento
+suba y otro baje.
+
+Quedan tres explicaciones del cambio de orden. La primera es que el uso haya cambiado de verdad entre 2024 y 2025. La segunda es
+que cambiaran los cuestionarios. La tercera es que la forma de aplicar o de responder la encuesta varíe entre departamentos y
+entre rondas. La IA solo se ha preguntado una vez en cada encuesta, así que con ella no se pueden separar. Con otras actividades
+en internet, sí.
+
+\section{Cinco años y nueve actividades}\label{sec:cinco}
+
+Entre 2021 y 2025 la ECV preguntó, con enunciados casi idénticos, por nueve actividades: obtener información, correo, banca,
+trámites, video, buscar trabajo, nube, vender y trabajar en línea. La Figura~\ref{fig:puestos} muestra el puesto del Atlántico
+en cada una. En trabajo en línea exigido por el empleo pasa del 2 al 30 en un año. En ventas va del 27 al 1 y vuelve al 7. La
+inestabilidad es general: en una actividad típica, la mitad de los departamentos recorre unos 16 lugares o más entre su mejor y
+su peor puesto.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/puestos_atlantico.pdf}
+\caption{\textbf{El puesto del Atlántico depende del año que se mire.} Puesto entre 33 según la brecha entre uso observado y
+esperado, personas de 15 a 64 años. El 1 es el mayor uso relativo. En 2021 la opción de trabajo decía solo ``Trabajar''.}
+\label{fig:puestos}
+\end{figure}
+
+Para medir esa variación se descompone la brecha del departamento $d$ en la ronda $t$:
+\begin{equation}\label{eq:desc}
+  g_{dt}=\mu_t+a_d+u_{dt}+e_{dt},
+\end{equation}
+donde $\mu_t$ es el nivel común de la ronda, $a_d$ es la parte estable del departamento, $e_{dt}$ es el error muestral, de
+varianza estimada con el diseño, y $u_{dt}$ es lo que cambia de una ronda a otra sin ser error muestral. Se define $\kappa$ como
+la desviación estándar de $u_{dt}$ dividida por el error muestral medio. Con $\kappa=0$ el margen muestral basta.
+
+En las nueve actividades $\kappa$ está entre 2,6 y 3,8, con mediana de 3,3 (intervalo del 95\,\%: 2,9 a 3,6). El error realista
+de una brecha departamental en una sola ronda es entonces $\sqrt{1+\kappa^2}\approx 3{,}4$ veces el muestral. No todo es ruido:
+obtener información, correo y video tienen además una parte estable de tamaño parecido o mayor que la que cambia.
+
+\section{¿Cambio real o medición?}
+
+La objeción natural es que los departamentos cambian de verdad, o que cambian los cuestionarios. Se fijaron tres pruebas antes de
+calcularlas.
+
+\paragraph{Dos encuestas en la misma época.} La ENTIC 2024 se recogió entre julio y diciembre de 2024 y la ECV 2024 empezó en
+agosto.\footnote{El catálogo del DANE da como cierre de la ECV 2024 el 30 de noviembre de 2025, fecha imposible porque la base se
+produjo en abril de 2025. Se interpreta como noviembre de 2024.} Entre ellas apenas cabe cambio real. En las once actividades que
+ambas preguntan de forma equivalente a personas de 18 a 64 años, la discrepancia entre brechas tiene una varianza no muestral de
+19,8 veces la muestral (13,7 a 22,8). La correlación entre brechas, corregida por el error muestral, es de 0,13 ($-0{,}02$ a
+0,28). Esta discrepancia supera a la de la ECV consigo misma entre 2023 y 2024 (10,7 veces) y entre 2024 y 2025 (8,5 veces).
+
+\paragraph{Mismo cuestionario.} Cuando la pregunta, la lista y las instrucciones son idénticas en dos años seguidos, el exceso de
+variación es de 9,5 veces la varianza muestral (7,1 a 11,7). Cuando algo cambió, es de 7,7 (6,2 a 9,0). Los cambios de
+cuestionario no explican la variación.
+
+\paragraph{Control negativo.} Si el error muestral estuviera mal calculado, también variarían de más las características que casi
+no cambian de un año a otro. Con el mismo código se analizaron diez: educación superior terminada entre los 35 y los 64 años,
+cinco bienes del hogar y cuatro rasgos de la vivienda. Su mediana de $\kappa$ es 0,96 (0,73 a 1,18), frente a 3,3 en internet
+(Figura~\ref{fig:control}). El control no es perfecto: el aire acondicionado (2,4) y la lavadora (1,7) varían más de lo previsto.
+Además, los bienes los informa una persona por hogar, de modo que se parecen menos a una pregunta personal que la educación,
+cuyo valor es 0,8.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/control_negativo.pdf}
+\caption{\textbf{Lo que casi no cambia varía cerca del error muestral; las actividades en internet, unas tres veces más.}
+Cociente $\kappa$ entre la variación anual no muestral y el error muestral de las brechas departamentales, ECV 2021 a 2025. Las
+barras son intervalos del 95\,\% por remuestreo de las 33 unidades. La línea marca el valor 1.}
+\label{fig:control}
+\end{figure}
+
+Las tres pruebas señalan a la medición como causa principal. Una parte menor puede ser cambio real: el exceso de variación pasa
+de 8,6 veces la varianza muestral entre rondas separadas por un año a 13,2 entre las separadas por cuatro. Si todo fuera cambio
+real acumulado, al cabo de cuatro años sería al menos cuatro veces el de uno.
+
+La causa concreta no se puede identificar. Las actividades en internet de un mismo departamento tienden a subir o bajar juntas en
+la misma ronda (correlación de 0,33; 0,22 a 0,47), algo que no ocurre con los bienes del hogar (0,05; $-0{,}02$ a 0,14). Esa
+huella es compatible con diferencias entre equipos de campo o en la forma de leer la lista, pero los archivos públicos no
+incluyen quién entrevistó, en qué fecha ni quién respondió el módulo. En una encuesta de hogares de Sudán que sí identificaba al
+encuestador, el efecto de diseño por encuestador fue de 7 en promedio \citep{fuje2022}.
+
+\section{Qué se puede decir del Atlántico}
+
+Si la IA varía entre rondas como las demás actividades, los dos intervalos realistas incluyen el cero y se solapan entre
+$-0{,}8$ y $+1{,}8$ puntos (Tabla~\ref{tab:ia}). El supuesto no se puede comprobar hasta que haya otra ronda. Un tercer dato, el
+uso de Claude por regiones que publica \citet{aei}, da al Atlántico entre 0,80 y 0,91 de lo que le correspondería por población
+en cuatro periodos, de noviembre de 2025 a mayo de 2026. Frente a lo que predicen el PIB por habitante o la educación, ese uso
+es compatible con lo esperado. Se trata de una sola plataforma, con ubicación aproximada por dirección IP.
+
+El Atlántico puede estar algo por encima o algo por debajo de lo esperado, y ninguna de estas fuentes permite elegir.
+
+\paragraph{¿Se ve en la economía?} Otras dos fuentes públicas tampoco resuelven la pregunta inicial. Con la Gran Encuesta
+Integrada de Hogares y los índices de exposición de la OIT \citep{gmyrek2025}, el empleo en ocupaciones expuestas a la IA,
+relativo al de las no expuestas, cambió en Barranquilla y Soledad $-0{,}020$ puntos logarítmicos frente a la media de otras 22
+ciudades, entre 2021--2022 y 2023--2026 (intervalo del 95\,\%: $-0{,}116$ a 0,077). La prueba solo detectaría diferencias de unos
+0,14, así que no permite decir que la IA no tuvo efecto. En contratación \citep{secop}, las entidades públicas del departamento
+firmaron entre 11 y unos 17 contratos para comprar o desarrollar IA de 2023 a 2026, según cómo se clasifiquen los dudosos. En
+contratos de IA por cada 10.000 firmados quedan hacia el puesto 9 de 33, con un rango de 5 a 20.
+
+\section{Qué haría falta para saberlo}
+
+\paragraph{Para quien usa la cifra.} Un puesto departamental de una sola ronda no debería fundamentar una meta, un presupuesto ni
+una evaluación. Antes de usarlo conviene comprobar si otra encuesta del DANE pregunta lo mismo y si coincide. Cuando solo hay una
+ronda, multiplicar el margen publicado por tres o cuatro da una idea más realista de la incertidumbre. En las actividades
+analizadas, una ronda sitúa a un departamento en su tercio correcto en torno a la mitad de las veces; al azar sería un tercio.
+
+\paragraph{Para quien la produce.} Acumular rondas ayuda despacio. Con los parámetros medianos harían falta unas 26 para acertar el
+tercio de un departamento típico con probabilidad de 0,8. Reducir el error de medición parece más eficaz que esperar. Tres cambios
+permitirían al menos conocer su origen: publicar un identificador anónimo del encuestador, la fecha de la entrevista y quién
+respondió el módulo; usar el mismo enunciado de IA en las dos encuestas; y volver a entrevistar a una submuestra.
+
+\paragraph{Para el Atlántico.} Saber si la IA llega a la economía local exige preguntar por el uso en el trabajo y en los negocios.
+La pregunta de la ENTIC sobre tareas reúne en una sola opción las académicas, profesionales y laborales. No se encontró una
+encuesta pública representativa de empresas con dato de IA para el departamento. Un módulo corto en una encuesta que ya visita
+negocios, como la de micronegocios, ayudaría a llenar ese vacío.
+
+\section{Límites}
+
+Las brechas dependen de los predictores disponibles. Un cambio en la forma de medir el ingreso o la educación entraría en la
+variación anual, aunque los controles, que usan el mismo modelo, acotan ese efecto. Solo se usó una ronda de la ENTIC. Si su orden
+se repitiera en otras, la discrepancia con la ECV sería un efecto estable de cada encuesta y no ruido; para quien lee un puesto, el
+problema sería el mismo. Hay 33 unidades, pocas para intervalos finos. Las rondas de la ECV de 2023 a 2025 visitan casi los mismos
+segmentos, lo que correlaciona sus errores y hace que el exceso de variación de esos años esté, si acaso, subestimado. El cálculo
+de las 26 rondas supone que son independientes, por lo que es una cota inferior. El análisis empezó con otra hipótesis y varias
+lecturas intermedias se descartaron; el Apéndice~\ref{app:registro} las enumera.
+
+\section*{Disponibilidad de datos y código}
+Todos los datos son públicos. El repositorio del artículo contiene el código de descarga y estimación, las tablas de resultados, el
+plan con sus cambios fechados y las revisiones internas. Los microdatos no se redistribuyen; se obtienen del DANE, de Datos Abiertos
+de Colombia y de Anthropic.
+
+\section*{Agradecimientos}
+El trabajo se realizó con OpenResearch~\citep{openresearch}, con asistencia de modelos de lenguaje para la programación, el
+análisis, la revisión y la redacción. Uno de ellos, Claude, es de Anthropic, la empresa que produce uno de los datos citados. El
+autor es responsable del contenido.
+
+\appendix
+\section{Hipótesis y lecturas descartadas}\label{app:registro}
+
+Se enumeran en el orden en que se plantearon. Las fechas y las reglas están en el plan de investigación del repositorio.
+\begin{enumerate}
+\item \textbf{Rezago del Atlántico en uso de IA.} Hipótesis de partida. La ENTIC 2024 la contradice y la ECV 2025 va en su misma
+dirección. No se puede afirmar.
+\item \textbf{Ventaja del Atlántico en uso de IA.} Se obtuvo con la ENTIC y no se replicó en la ECV. No se puede afirmar.
+\item \textbf{Uso de IA poco orientado al trabajo.} Entre los ocupados del Atlántico que usan IA y no estudian, el 66,5\,\% vende
+por internet o trabaja en línea por requisito, frente al 66,4\,\% esperado. Son 115 personas y solo se detectaría una diferencia de
+unos 17 puntos. No se puede decidir.
+\item \textbf{Menor uso de seis herramientas digitales.} Seis actividades salían por debajo de lo esperado en ambas encuestas. La
+coincidencia se buscó después de ver los datos, y 12 departamentos tienen más coincidencias que el Atlántico. Ninguna cumplió la
+regla fijada para confirmarla en rondas anteriores.
+\item \textbf{Poca venta en línea de los micronegocios.} En la encuesta de micronegocios de 2025, Barranquilla y Soledad ocupan el
+último de 24 lugares (0,3\,\% frente a 3,5\,\% esperado). Al contar la dispersión entre ciudades el intervalo incluye el cero, y las
+preguntas de internet parecen aplicarse de forma muy distinta según la ciudad. No se usa como evidencia.
+\end{enumerate}
+
+\begin{thebibliography}{99}
+\bibitem[Al Mohamad et~al.(2018)]{almohamad2018} Al Mohamad, D., Goeman, J.~J. y van Zwet, E.~W. (2018). Simultaneous confidence
+  intervals for ranks with application to ranking institutions. arXiv:1708.02428. \url{https://arxiv.org/abs/1708.02428}
+\bibitem[alphaXiv(2026)]{openresearch} alphaXiv (2026). OpenResearch: The local-first harness and workspace for research agents.
+  \url{https://github.com/alphaXiv/OpenResearch}
+\bibitem[Anthropic(2026)]{aei} Anthropic (2026). Anthropic Economic Index, datos por región, entregas de 2025 y 2026.
+  \url{https://huggingface.co/datasets/Anthropic/EconomicIndex}
+\bibitem[Barrington-Leigh(2025)]{barrington2025} Barrington-Leigh, C.~P. (2025). Are international happiness rankings reliable?
+  arXiv:2509.06867. \url{https://arxiv.org/abs/2509.06867}
+\bibitem[Colombia Compra Eficiente(2026)]{secop} Colombia Compra Eficiente (2026). SECOP II: contratos electrónicos, Datos Abiertos
+  de Colombia. Se complementa con SECOP I. \url{https://www.datos.gov.co/resource/jbjy-vk9h}
+\bibitem[DANE(2025a)]{daneentic2024} DANE (2025a). Encuesta de Tecnologías de la Información y las Comunicaciones en Hogares 2024:
+  boletín técnico, 1 de agosto de 2025. \url{https://www.dane.gov.co/files/operaciones/ENTIC/bol-ENTICHogares-2024.pdf}
+\bibitem[DANE(s.~f.)]{danemetentic} DANE (s.~f.). Metodología general de la ENTIC Hogares, DSO-ENTIC\_H-MET-001.
+  \url{https://www.dane.gov.co/files/operaciones/ENTIC/DSO-MET-ENTICHOGARES.pdf}
+\bibitem[DANE(2026)]{danetich2025} DANE (2026). Indicadores básicos de tenencia y uso de TIC en hogares 2025: anexo.
+  \url{https://www.dane.gov.co/files/operaciones/TICH/anex-TICH-2025.xlsx}
+\bibitem[Fuje et~al.(2022)]{fuje2022} Fuje, H., Etang, A. y Root, C. (2022). Interviewer design effects in household surveys:
+  Evidence from Sudan. Policy Research Working Paper 10242, Banco Mundial. \url{https://doi.org/10.1596/1813-9450-10242}
+\bibitem[Gmyrek et~al.(2025)]{gmyrek2025} Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A.,
+  Nafradi, B., Rosłaniec, K. y Troszyński, M. (2025). Generative AI and jobs: A refined global index of occupational
+  exposure. ILO Working Paper 140, Organización Internacional del Trabajo.
+  \url{https://doi.org/10.54394/hetp0387}
+\bibitem[Shirani-Mehr et~al.(2018)]{shirani2018} Shirani-Mehr, H., Rothschild, D., Goel, S. y Gelman, A. (2018). Disentangling bias
+  and variance in election polls. \emph{Journal of the American Statistical Association}, 113(522), 607--614.
+  \url{https://doi.org/10.1080/01621459.2018.1448823}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,340 @@
+
+######## 2021  (DICCIONARIO_ENCV_2021.xlsx)
+2021 P1084: [DBF_ENCV_592_6] P1084 | 3. ¿Con qué frecuencia utiliza ... Internet (en cualquier lugar y desde cualquier dispositivo)?
+2021 P1083: [DBF_ENCV_592_6] P1083 | 6. ¿Para cuáles de los siguientes servicios o actividades utiliza ... Internet:
+2021 P1083S1: [DBF_ENCV_592_6] P1083S1 | 1 | 1. Obtener información? (Excluir la búsqueda de información con fines de educación y aprendizaje) | NUMBER | 8
+2021 P1083S2: [DBF_ENCV_592_6] P1083S2 | 1 | 2. Enviar o recibir correos electronicos? | NUMBER | 8
+2021 P1083S3: [DBF_ENCV_592_6] P1083S3 | 1 | 3. Redes sociales? | NUMBER | 8
+2021 P1083S4: [DBF_ENCV_592_6] P1083S4 | 1 | 4. Comprar/ordenar productos o servicios? | NUMBER | 8
+2021 P1083S5: [DBF_ENCV_592_6] P1083S5 | 1 | 5. Banca electrónica y otros servicios financieros? | NUMBER | 8
+2021 P1083S6: [DBF_ENCV_592_6] P1083S6 | 1 | 6. Educación y aprendizaje? | NUMBER | 8
+2021 P1083S7: [DBF_ENCV_592_6] P1083S7 | 1 | 7. Trámites con entidades del gobierno (nacional, departamental o municipal)? | NUMBER | 8
+2021 P1083S8: [DBF_ENCV_592_6] P1083S8 | 1 | 8. Descargar software, imágenes, juegos, música o jugar en línea | NUMBER | 8
+2021 P1083S9: [DBF_ENCV_592_6] P1083S9 | 1 | 9. Consulta de medios de comunicación (televisión, radio, periódicos, revistas, medios digitales, etc)? | NUMBER | 8
+2021 P1083S10: [DBF_ENCV_592_6] P1083S10 | 1 | 10. Televisión, videos, películas u otro contenido audiovisual para entretenimiento | NUMBER | 8
+2021 P1083S11: [DBF_ENCV_592_6] P1083S11 | 1 | 15.  Otro | VARCHAR2 | 100
+2021 P1083S12: [DBF_ENCV_592_6] P1083S12 | 1 | 11. Buscar trabajo (inscribirse en una plataforma, aplicación o convocatoria de empleo)? | NUMBER | 8
+2021 P1083S13: [DBF_ENCV_592_6] P1083S13 | 1 | 12. Servicios en la nube (guardar información, editar archivos, etc.)? | NUMBER | 8
+2021 P1083S14: [DBF_ENCV_592_6] P1083S14 | 1 | 13. Vender productos o servicios? | NUMBER | 8
+2021 P1083S15: [DBF_ENCV_592_6] P1083S15 | 1 | 14. Trabajar? | NUMBER | 8
+2021 P1083S16: -- no está --
+2021 P1083S17: -- no está --
+2021 P1083S18: -- no está --
+2021 P1083S19: -- no está --
+2021 P1083S20: -- no está --
+2021 P1083S21: -- no está --
+2021 P1077: [DBF_ENCV_591_3] P1077 | 8. ¿Cuáles de los siguientes bienes o servicios posee este hogar?
+2021 P1077S1: [DBF_ENCV_591_3] P1077S1 | 1. Máquina lavadora de ropa
+2021 P1077S2: [DBF_ENCV_591_3] P1077S2 | 2. Nevera o refrigerador
+2021 P1077S3: [DBF_ENCV_591_3] P1077S3 | 3. Estufa eléctrica o de gas
+2021 P1077S4: [DBF_ENCV_591_3] P1077S4 | 4. Horno eléctrico o de gas
+2021 P1077S5: [DBF_ENCV_591_3] P1077S5 | 5. Horno microondas
+2021 P1077S6: [DBF_ENCV_591_3] P1077S6 | 6. Calentador de agua eléctrico o de gas o ducha eléctrica
+2021 P1077S7: [DBF_ENCV_591_3] P1077S7 | 8. Tv a color convencional (cuadrado o gordo)
+2021 P1077S8: [DBF_ENCV_591_3] P1077S8 | 9. Tv LCD, plasma o LED (delgado o diseño plano)
+2021 P1077S9: [DBF_ENCV_591_3] P1077S9 | 10. Reproductor de video (DVD, Blue-ray, otros)
+2021 P1077S10: [DBF_ENCV_591_3] P1077S10 | 11. Equipo de sonido
+2021 P1077S11: [DBF_ENCV_591_3] P1077S11 | 12. Aire acondicionado
+2021 P1077S12: [DBF_ENCV_591_3] P1077S12 | 13. Ventilador o abanico
+2021 P1077S13: [DBF_ENCV_591_3] P1077S13 | 14. Reproductores digitales de música, video e imagen (MP3, MP4, Ipod)
+2021 P1077S14: [DBF_ENCV_591_3] P1077S14 | 15.Consolas para juegos electrónicos: Play Station, X-box, Wii, PSP, Nintendos, Gameboy, etc.
+2021 P1077S15: [DBF_ENCV_591_3] P1077S15 | 16. Carro particular
+2021 P1077S16: [DBF_ENCV_591_3] P1077S16 | 17. Moto o motoneta
+2021 P1077S17: [DBF_ENCV_591_3] P1077S17 | 18.  Bicicleta
+2021 P1077S18: [DBF_ENCV_591_3] P1077S18 | 19. Casa, apartamento  o finca de recreo
+2021 P1077S19: [DBF_ENCV_591_3] P1077S19 | 20. Servicio de televisión por suscripción cable, satelital, IPTV o  antena parabólica
+2021 P1077S20: [DBF_ENCV_591_3] P1077S20 | 21. Cámara fotográfica digital o de video
+2021 P1077S21: [DBF_ENCV_591_3] P1077S21 | 22. Computador de escritorio
+2021 P1077S22: [DBF_ENCV_591_3] P1077S22 | 23. Computador portátil
+2021 P1077S23: [DBF_ENCV_591_3] P1077S23 | 24. Tableta
+2021 P1077S24: -- no está --
+2021 P1077S25: -- no está --
+2021 P1077S26: -- no está --
+2021 P1077S27: [DBF_ENCV_591_3] P1077S27 | 7. Plancha
+2021 P1077S28: -- no está --
+2021 P1077S29: -- no está --
+2021 P1077S30: -- no está --
+2021 P4005: [DBF_ENCV_590_1] P4005 | 5. Material predominante de las paredes exteriores
+2021 P4015: [DBF_ENCV_590_1] P4015 | 6. Material predominante de los pisos | NUMBER | 8
+2021 P1070: [DBF_ENCV_590_1] P1070 | 4. Tipo de vivienda
+2021 P8520S1: [DBF_ENCV_590_1] P8520S1 | 1. Energía eléctrica | NUMBER | 8
+2021 P8520S1A1: [DBF_ENCV_590_1] P8520S1A1 | Estrato para tarifa | NUMBER | 8
+2021 P8520S5: [DBF_ENCV_590_1] P8520S5 | 2. Acueducto | NUMBER | 8
+2021 P8520S3: [DBF_ENCV_590_1] P8520S3 | 3. Alcantarillado | NUMBER | 8
+2021 P8520S4: [DBF_ENCV_590_1] P8520S4 | 4. Recolección de basuras | NUMBER | 8
+2021 P8587: [DBF_ENCV_592_4] P8587 | 4. ¿Cuál es el nivel educativo más alto alcanzado por ... y el último grado aprobado en ese nivel?
+2021 P6020: [DBF_ENCV_592_1] P6020 | 2. Sexo:
+2021 P5000: [DBF_ENCV_591_1] P5000 | 1. Incluyendo sala y comedor ¿de cuántos cuartos o piezas dispone este hogar?
+2021 P5010: [DBF_ENCV_591_1] P5010 | 2. ¿En cuántos de esos cuartos duermen las personas de este hogar?
+
+######## 2022  (DICCIONARIO_ECV_2022.xlsx)
+2022 P1084: [Hoja2] T_10_P22I2 | P1084
+2022 P1083: [Hoja2] T_10_T_10_1_P1083 | P1083
+2022 P1083S1: -- no está --
+2022 P1083S2: -- no está --
+2022 P1083S3: -- no está --
+2022 P1083S4: -- no está --
+2022 P1083S5: -- no está --
+2022 P1083S6: -- no está --
+2022 P1083S7: -- no está --
+2022 P1083S8: -- no está --
+2022 P1083S9: -- no está --
+2022 P1083S10: -- no está --
+2022 P1083S11: -- no está --
+2022 P1083S12: -- no está --
+2022 P1083S13: -- no está --
+2022 P1083S14: -- no está --
+2022 P1083S15: -- no está --
+2022 P1083S16: -- no está --
+2022 P1083S17: -- no está --
+2022 P1083S18: -- no está --
+2022 P1083S19: -- no está --
+2022 P1083S20: -- no está --
+2022 P1083S21: -- no está --
+2022 P1077: -- no está --
+2022 P1077S1: -- no está --
+2022 P1077S2: -- no está --
+2022 P1077S3: -- no está --
+2022 P1077S4: -- no está --
+2022 P1077S5: -- no está --
+2022 P1077S6: -- no está --
+2022 P1077S7: -- no está --
+2022 P1077S8: -- no está --
+2022 P1077S9: -- no está --
+2022 P1077S10: -- no está --
+2022 P1077S11: -- no está --
+2022 P1077S12: -- no está --
+2022 P1077S13: -- no está --
+2022 P1077S14: -- no está --
+2022 P1077S15: -- no está --
+2022 P1077S16: -- no está --
+2022 P1077S17: -- no está --
+2022 P1077S18: -- no está --
+2022 P1077S19: -- no está --
+2022 P1077S20: -- no está --
+2022 P1077S21: -- no está --
+2022 P1077S22: -- no está --
+2022 P1077S23: -- no está --
+2022 P1077S24: -- no está --
+2022 P1077S25: -- no está --
+2022 P1077S26: -- no está --
+2022 P1077S27: -- no está --
+2022 P1077S28: -- no está --
+2022 P1077S29: -- no está --
+2022 P1077S30: -- no está --
+2022 P4005: -- no está --
+2022 P4015: -- no está --
+2022 P1070: -- no está --
+2022 P8520S1: -- no está --
+2022 P8520S1A1: -- no está --
+2022 P8520S5: -- no está --
+2022 P8520S3: -- no está --
+2022 P8520S4: -- no está --
+2022 P8587: [Hoja2] T_8_T_8_1_P8587 | P8587
+2022 P6020: [Hoja2] T_5_P6020 | P6020
+2022 P5000: -- no está --
+2022 P5010: -- no está --
+
+######## 2023  (Diccionario de datos_ECV 2023.xlsx)
+2023 P1084: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1084 | No | NUMBER | 2. ¿Con qué frecuencia utiliza _____  internet (en cualquier lugar y desde cualquier dispositivo)? | 1. Todos los días de la semana         / 2. Al menos una vez a la semana, pero no cada día         / 3. Al menos una vez al mes, pero no cada semana         / 4. Al menos una vez al año, pero no cada mes         / 5. No utiliza internet
+2023 P1083: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083 | No | NUMBER | 6. ¿Para cuáles de los siguientes servicios o actividades utiliza ... Internet:
+2023 P1083S1: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S1 | No | NUMBER | 1. Obtener información? (Excluir la búsqueda de información con fines de educación y aprendizaje)
+2023 P1083S2: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S2 | No | NUMBER | 2. Enviar o recibir correos electronicos?
+2023 P1083S3: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S3 | No | NUMBER | 3. Redes sociales?
+2023 P1083S4: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S4 | No | NUMBER | 4. Comprar/ordenar productos o servicios?
+2023 P1083S5: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S5 | No | NUMBER | 5. Banca electrónica y otros servicios financieros?
+2023 P1083S6: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S6 | No | NUMBER | 6. Educación y aprendizaje?
+2023 P1083S7: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S7 | No | NUMBER | 7. Trámites con entidades del gobierno (nacional, departamental o municipal)?
+2023 P1083S8: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S8 | No | NUMBER | 8. Descargar software, imágenes, juegos, música o jugar en línea
+2023 P1083S9: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S9 | No | NUMBER | 9. Consulta de medios de comunicación (televisión, radio, periódicos, revistas, medios digitales, etc)?
+2023 P1083S10: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S10 | No | NUMBER | 10. Ver televisión, videos, películas u otro contenido audiovisual para entretenimiento
+2023 P1083S11: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S11 | No | NUMBER | 15.  Otro
+2023 P1083S12: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S12 | No | NUMBER | 11. Buscar trabajo (inscribirse en una plataforma, aplicación o convocatoria de empleo)?
+2023 P1083S13: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S13 | No | NUMBER | 12. Servicios en la nube (guardar información, editar archivos, etc.)?
+2023 P1083S14: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S14 | No | NUMBER | 13. Vender productos o servicios?
+2023 P1083S15: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S15 | No | NUMBER | 14. Trabajar como requisito dentro de su empleo o actividad económica de independiente?
+2023 P1083S16: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S16 | No | NUMBER | 15. Realizar llamadas o video llamadas (telefonía por Internet)?
+2023 P1083S17: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S17 | No | NUMBER | 16. Publicar o intercambiar opiniones sobre las características y calidad de un bien o servicio?
+2023 P1083S18: [DICCIONARIO DE DATOS_ECV] I. Tecnologías De Información Y Comunicación  (Para Personas De 5 Años Y Más) | DBF_ENCV_592_6 | P1083S18 | No | NUMBER | 17. Subir contenido propio a un sitio web para ser compartido (texto, imágenes, videos, música, audios, fotos, software, etc.)?
+2023 P1083S19: -- no está --
+2023 P1083S20: -- no está --
+2023 P1083S21: -- no está --
+2023 P1077: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077 | No | NUMBER | 8. ¿Cuáles de los siguientes bienes o servicios posee este hogar?
+2023 P1077S1: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S1 | No | NUMBER | 1. Máquina lavadora de ropa | 1. Si / 2. No
+2023 P1077S2: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S2 | No | NUMBER | 2. Nevera o refrigerador | 1. Si / 2. No
+2023 P1077S3: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S3 | No | NUMBER | 3. Estufa eléctrica o de gas | 1. Si / 2. No
+2023 P1077S4: -- no está --
+2023 P1077S5: -- no está --
+2023 P1077S6: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S6 | No | NUMBER | 4. Calentador de agua eléctrico o de gas o ducha eléctrica | 1. Si / 2. No
+2023 P1077S7: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S7 | No | NUMBER | 8. Tv a color convencional (cuadrado o gordo) | 1. Si / 2. No
+2023 P1077S8: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S8 | No | NUMBER | 9. Tv LCD, plasma o LED (delgado o diseño plano) | 1. Si / 2. No
+2023 P1077S9: -- no está --
+2023 P1077S10: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S10 | No | NUMBER | 6. Equipo de sonido | 1. Si / 2. No
+2023 P1077S11: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S11 | No | NUMBER | 10. Aire acondicionado | 1. Si / 2. No
+2023 P1077S12: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S12 | No | NUMBER | 11. Ventilador o abanico | 1. Si / 2. No
+2023 P1077S13: -- no está --
+2023 P1077S14: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S14 | No | NUMBER | 12. Consolas para juegos electrónicos: Play Station, X-box, Wii, PSP, Nintendo, Gameboy, etc. | 1. Si / 2. No
+2023 P1077S15: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S15 | No | NUMBER | 13. Carro particular | 1. Si / 2. No
+2023 P1077S16: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S16 | No | NUMBER | 14. Moto | 1. Si / 2. No
+2023 P1077S17: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S17 | No | NUMBER | 15. Bicicleta | 1. Si / 2. No
+2023 P1077S18: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S18 | No | NUMBER | 17. Casa, apartamento  o finca de recreo | 1. Si / 2. No
+2023 P1077S19: -- no está --
+2023 P1077S20: -- no está --
+2023 P1077S21: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S21 | No | NUMBER | 18. Computador de escritorio | 1. Si / 2. No
+2023 P1077S22: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S22 | No | NUMBER | 19. Computador portátil | 1. Si / 2. No
+2023 P1077S23: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S23 | No | NUMBER | 20. Tableta | 1. Si / 2. No
+2023 P1077S24: -- no está --
+2023 P1077S25: -- no está --
+2023 P1077S26: -- no está --
+2023 P1077S27: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S27 | No | NUMBER | 5. Plancha | 1. Si / 2. No
+2023 P1077S28: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S28 | No | NUMBER | 7. Suscripción a plataformas de transmisión de video o música por internet | 1. Si / 2. No
+2023 P1077S29: -- no está --
+2023 P1077S30: [DICCIONARIO DE DATOS_ECV] L. Condiciones De Vida Del Hogar Y Tenencia De Bienes | DBF_ENCV_591_3 | P1077S30 | No | NUMBER | 16. Patineta eléctrica | 1. Si / 2. No
+2023 P4005: [DICCIONARIO DE DATOS_ECV] B. Datos De La Vivienda | DBF_ENCV_590_1 | P4005 | No | NUMBER | 5. Material predominante de las paredes exteriores | 1. Bloque, ladrillo, piedra, madera pulida / 2. Tapia pisada, adobe / 3. Bahareque revocado / 4. Bahareque sin revocar / 5. Madera burda, tabla, tablón / 6. Material prefabricado / 7. Guadua / 8. Caña, esterilla, otro vegetal / 9. Zinc, tela, lona, cartón, latas, desechos, plástico / 10. Sin paredes
+2023 P4015: [DICCIONARIO DE DATOS_ECV] B. Datos De La Vivienda | DBF_ENCV_590_1 | P4015 | No | NUMBER | 6. Material predominante de los pisos | 1. Alfombra o tapete de pared a pared / 2. Madera pulida y lacada, parqué / 3. Mármol / 4. Baldosa, vinilo, tableta, ladrillo, laminado / 5. Madera burda, tabla o tablón, otro vegetal / 6. Cemento, gravilla / 7. Tierra, arena o barro
+2023 P1070: [DICCIONARIO DE DATOS_ECV] B. Datos De La Vivienda | DBF_ENCV_590_1 | P1070 | No | NUMBER | 4. Tipo de vivienda | 1. Casa / 2. Apartamento / 3. Cuarto (s) / 4. Vivienda tradicional indígena / 5. Otro (carpa, contenedor,  vagón, embarcación, cueva, refugio natural, etc.)
+2023 P8520S1: [DICCIONARIO DE DATOS_ECV] B. Datos De La Vivienda | DBF_ENCV_590_1 | P8520S1 | No | NUMBER | 1. Energía eléctrica | 1. Si / 2. No
+2023 P8520S1A1: [DICCIONARIO DE DATOS_ECV] B. Datos De La Vivienda | DBF_ENCV_590_1 | P8520S1A1 | No | NUMBER | Estrato para tarifa
+2023 P8520S5: [DICCIONARIO DE DATOS_ECV] B. Datos De La Vivienda | DBF_ENCV_590_1 | P8520S5 | No | NUMBER | 2. Acueducto | 1. Si / 2. No
+2023 P8520S3: [DICCIONARIO DE DATOS_ECV] B. Datos De La Vivienda | DBF_ENCV_590_1 | P8520S3 | No | NUMBER | 3. Alcantarillado | 1. Si / 2. No
+2023 P8520S4: [DICCIONARIO DE DATOS_ECV] B. Datos De La Vivienda | DBF_ENCV_590_1 | P8520S4 | No | NUMBER | 4. Recolección de basuras | 1. Si / 2. No
+2023 P8587: [DICCIONARIO DE DATOS_ECV] G. Educación | DBF_ENCV_592_4 | P8587 | No | NUMBER | 4. ¿Cuál es el nivel educativo más alto alcanzado por ... y el último año o grado aprobado en ese nivel? | 1. Ninguno / 2. Preescolar / 3. Básica Primaria (1º - 5º) / 4. Básica secundaria (6º - 9º) / 5. Media (10º--13º) / 6. Técnico sin título / 7. Técnico con título / 8. Tecnológico sin título / 9. Tecnológico con título / 10. Universitario sin titulo / 11. Universitario con titulo / 12. Postgrado sin titulo / 13. Postgrado con  titulo
+2023 P6020: [DICCIONARIO DE DATOS_ECV] D. Caracteristicas Y Composición Del Hogar (Para Todas Las Personas Del Hogar) | DBF_ENCV_592_1 | P6020 | No | NUMBER | 2. Sexo al nacer: | 1. Hombre / 2. Mujer
+2023 P5000: [DICCIONARIO DE DATOS_ECV] C. Servicios Del Hogar | DBF_ENCV_591_1 | P5000 | No | NUMBER | 1. Incluyendo sala y comedor ¿de cuántos cuartos o piezas dispone este hogar?
+2023 P5010: [DICCIONARIO DE DATOS_ECV] C. Servicios Del Hogar | DBF_ENCV_591_1 | P5010 | No | NUMBER | 2. ¿En cuántos de esos cuartos duermen las personas de este hogar?
+
+######## 2024  (diccionario2024.xlsx)
+2024 P1084: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1084 | No | NUMBER | 2. ¿Con qué frecuencia utiliza _____  internet (en cualquier lugar y desde cualquier dispositivo)? | 1. Todos los días de la semana         / 2. Al menos una vez a la semana, pero no cada día         / 3. Al menos una vez al mes, pero no cada semana         / 4. Al menos una vez al año, pero no cada mes         / 5. No utiliza internet
+2024 P1083: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083 | No | NUMBER | 6. ¿Para cuáles de los siguientes servicios o actividades utiliza ... Internet:
+2024 P1083S1: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S1 | No | NUMBER | 1. Obtener información? (Excluir la búsqueda de información con fines de educación y aprendizaje)
+2024 P1083S2: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S2 | No | NUMBER | 2. Enviar o recibir correos electrónicos?
+2024 P1083S3: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S3 | No | NUMBER | 3. Redes sociales?
+2024 P1083S4: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S4 | No | NUMBER | 4. Comprar/ordenar productos o servicios?
+2024 P1083S5: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S5 | No | NUMBER | 5. Banca electrónica y otros servicios financieros?
+2024 P1083S6: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S6 | No | NUMBER | 6. Educación y aprendizaje?
+2024 P1083S7: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S7 | No | NUMBER | 7. Trámites con entidades del gobierno (nacional, departamental o municipal)?
+2024 P1083S8: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S8 | No | NUMBER | 8. Descargar software, imágenes, juegos, música o jugar en línea
+2024 P1083S9: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S9 | No | NUMBER | 9. Consulta de medios de comunicación (televisión, radio, periódicos, revistas, medios digitales, etc)?
+2024 P1083S10: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S10 | No | NUMBER | 10. Ver televisión, videos, películas u otro contenido audiovisual para entretenimiento
+2024 P1083S11: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S11 | No | NUMBER | 18.  Otro
+2024 P1083S12: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S12 | No | NUMBER | 11. Buscar trabajo (inscribirse en una plataforma, aplicación o convocatoria de empleo)?
+2024 P1083S13: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S13 | No | NUMBER | 12. Servicios en la nube (guardar información, editar archivos, etc.)?
+2024 P1083S14: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S14 | No | NUMBER | 13. Vender productos o servicios?
+2024 P1083S15: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S15 | No | NUMBER | 14. Trabajar como requisito dentro de su empleo o actividad económica de independiente?
+2024 P1083S16: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S16 | No | NUMBER | 15. Realizar llamadas o video llamadas (telefonía por Internet)?
+2024 P1083S17: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S17 | No | NUMBER | 16. Publicar o intercambiar opiniones sobre las características y calidad de un bien o servicio?
+2024 P1083S18: [DICCIONARIO DE DATOS_ECV] I. TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIÓN  (PARA PERSONAS DE 5 AÑOS Y MÁS) | DBF_ENCV_592_6 | P1083S18 | No | NUMBER | 17. Subir contenido propio a un sitio web para ser compartido (texto, imágenes, videos, música, audios, fotos, software, etc.)?
+2024 P1083S19: -- no está --
+2024 P1083S20: -- no está --
+2024 P1083S21: -- no está --
+2024 P1077: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077 | No | NUMBER | 8. ¿Cuáles de los siguientes bienes o servicios posee este hogar?
+2024 P1077S1: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S1 | No | NUMBER | 1. Máquina lavadora de ropa | 1. Si / 2. No
+2024 P1077S2: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S2 | No | NUMBER | 2. Nevera o refrigerador | 1. Si / 2. No
+2024 P1077S3: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S3 | No | NUMBER | 3. Estufa eléctrica o de gas | 1. Si / 2. No
+2024 P1077S4: -- no está --
+2024 P1077S5: -- no está --
+2024 P1077S6: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S6 | No | NUMBER | 4. Calentador de agua eléctrico o de gas o ducha eléctrica | 1. Si / 2. No
+2024 P1077S7: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S7 | No | NUMBER | 8. Tv a color convencional (cuadrado o gordo) | 1. Si / 2. No
+2024 P1077S8: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S8 | No | NUMBER | 9. Tv LCD, plasma o LED (delgado o diseño plano) | 1. Si / 2. No
+2024 P1077S9: -- no está --
+2024 P1077S10: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S10 | No | NUMBER | 6. Equipo de sonido | 1. Si / 2. No
+2024 P1077S11: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S11 | No | NUMBER | 10. Aire acondicionado | 1. Si / 2. No
+2024 P1077S12: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S12 | No | NUMBER | 11. Ventilador o abanico | 1. Si / 2. No
+2024 P1077S13: -- no está --
+2024 P1077S14: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S14 | No | NUMBER | 12. Consolas para juegos electrónicos: Play Station, X-box, Wii, PSP, Nintendo, Gameboy, etc. | 1. Si / 2. No
+2024 P1077S15: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S15 | No | NUMBER | 13. Carro particular | 1. Si / 2. No
+2024 P1077S16: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S16 | No | NUMBER | 14. Moto | 1. Si / 2. No
+2024 P1077S17: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S17 | No | NUMBER | 15. Bicicleta | 1. Si / 2. No
+2024 P1077S18: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S18 | No | NUMBER | 17. Casa, apartamento  o finca de recreo | 1. Si / 2. No
+2024 P1077S19: -- no está --
+2024 P1077S20: -- no está --
+2024 P1077S21: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S21 | No | NUMBER | 18. Computador de escritorio | 1. Si / 2. No
+2024 P1077S22: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S22 | No | NUMBER | 19. Computador portátil | 1. Si / 2. No
+2024 P1077S23: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S23 | No | NUMBER | 20. Tableta | 1. Si / 2. No
+2024 P1077S24: -- no está --
+2024 P1077S25: -- no está --
+2024 P1077S26: -- no está --
+2024 P1077S27: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S27 | No | NUMBER | 5. Plancha | 1. Si / 2. No
+2024 P1077S28: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S28 | No | NUMBER | 7. Suscripción a plataformas de transmisión de video o música por internet | 1. Si / 2. No
+2024 P1077S29: -- no está --
+2024 P1077S30: [DICCIONARIO DE DATOS_ECV] L. CONDICIONES DE VIDA DEL HOGAR Y TENENCIA DE BIENES | DBF_ENCV_591_3 | P1077S30 | No | NUMBER | 16. Patineta eléctrica | 1. Si / 2. No
+2024 P4005: [DICCIONARIO DE DATOS_ECV] B. DATOS DE LA VIVIENDA | DBF_ENCV_590_1 | P4005 | No | NUMBER | 3. Material predominante de las paredes exteriores | 1. Bloque, ladrillo, piedra, madera pulida / 2. Tapia pisada, adobe / 3. Bahareque revocado / 4. Bahareque sin revocar / 5. Madera burda, tabla, tablón / 6. Material prefabricado / 7. Guadua / 8. Caña, esterilla, otro vegetal / 9. Zinc, tela, lona, cartón, latas, desechos, plástico / 10. Sin paredes
+2024 P4015: [DICCIONARIO DE DATOS_ECV] B. DATOS DE LA VIVIENDA | DBF_ENCV_590_1 | P4015 | No | NUMBER | 4. Material predominante de los pisos | 1. Alfombra o tapete de pared a pared / 2. Madera pulida y lacada, parqué / 3. Mármol / 4. Baldosa, vinilo, tableta, ladrillo, laminado / 5. Madera burda, tabla o tablón, otro vegetal / 6. Cemento, gravilla / 7. Tierra, arena o barro
+2024 P1070: [DICCIONARIO DE DATOS_ECV] B. DATOS DE LA VIVIENDA | DBF_ENCV_590_1 | P1070 | No | NUMBER | 2. Tipo de vivienda | 1. Casa / 2. Apartamento / 3. Cuarto (s) / 4. Vivienda tradicional indígena / 5. Otro (carpa, contenedor,  vagón, embarcación, cueva, refugio natural, etc.)
+2024 P8520S1: [DICCIONARIO DE DATOS_ECV] B. DATOS DE LA VIVIENDA | DBF_ENCV_590_1 | P8520S1 | No | NUMBER | 1. Energía eléctrica | 1. Si / 2. No
+2024 P8520S1A1: [DICCIONARIO DE DATOS_ECV] B. DATOS DE LA VIVIENDA | DBF_ENCV_590_1 | P8520S1A1 | No | NUMBER | Estrato para tarifa | 0. Sin estrato o conexión pirata / 1. Estrato 1 / 2. Estrato 2 / 3. Estrato 3 / 4. Estrato 4 / 5. Estrato 5 / 6. Estrato 6 / 8. Planta eléctrica, energía eólica, panel solar / 9. No cuenta con recibo
+2024 P8520S5: [DICCIONARIO DE DATOS_ECV] B. DATOS DE LA VIVIENDA | DBF_ENCV_590_1 | P8520S5 | No | NUMBER | 2. Acueducto | 1. Si / 2. No
+2024 P8520S3: [DICCIONARIO DE DATOS_ECV] B. DATOS DE LA VIVIENDA | DBF_ENCV_590_1 | P8520S3 | No | NUMBER | 3. Alcantarillado | 1. Si / 2. No
+2024 P8520S4: [DICCIONARIO DE DATOS_ECV] B. DATOS DE LA VIVIENDA | DBF_ENCV_590_1 | P8520S4 | No | NUMBER | 4. Recolección de basuras | 1. Si / 2. No
+2024 P8587: [DICCIONARIO DE DATOS_ECV] G. EDUCACIÓN | DBF_ENCV_592_4 | P8587 | No | NUMBER | 4. ¿Cuál es el nivel educativo más alto alcanzado por ... y el último año o grado aprobado en ese nivel? | 1. Ninguno / 2. Preescolar / 3. Básica Primaria (1º - 5º) / 4. Básica secundaria (6º - 9º) / 5. Media (10º--13º) / 6. Técnico sin título / 7. Técnico con título / 8. Tecnológico sin título / 9. Tecnológico con título / 10. Universitario sin titulo / 11. Universitario con titulo / 12. Postgrado sin titulo / 13. Postgrado con  titulo
+2024 P6020: [DICCIONARIO DE DATOS_ECV] D. CARACTERISTICAS Y COMPOSICIÓN DEL HOGAR (PARA TODAS LAS PERSONAS DEL HOGAR) | DBF_ENCV_592_1 | P6020 | No | NUMBER | 2. Sexo al nacer: | 1. Hombre / 2. Mujer
+2024 P5000: [DICCIONARIO DE DATOS_ECV] C. SERVICIOS DEL HOGAR | DBF_ENCV_591_1 | P5000 | No | NUMBER | 1. Incluyendo sala y comedor ¿de cuántos cuartos o piezas dispone este hogar?
+2024 P5010: [DICCIONARIO DE DATOS_ECV] C. SERVICIOS DEL HOGAR | DBF_ENCV_591_1 | P5010 | No | NUMBER | 2. ¿En cuántos de esos cuartos duermen las personas de este hogar?
+
+######## 2025  (diccionario2025.xlsx)
+2025 P1084: [Plantilla Diccionario de Datos] P09_I1 | P1084 | 2. ¿Con qué frecuencia utiliza _____  internet (en cualquier lugar y desde cualquier dispositivo)? | No aplica (NA) | No | NUMBER | 22 | 1. Todos los días de la semana         / 2. Al menos una vez a la semana, pero no cada día         / 3. Al menos una vez al mes, pero no cada semana         / 4. Al menos una vez al año, pero no cada mes         / 5. No utiliza internet | 1. Debe tener información cuando P6040>4 / 2. Debe tener valores entre 1 y 5 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083: [Plantilla Diccionario de Datos] P42_I1 | P1083 | 6. ¿Para cuáles de los siguientes servicios o actividades utiliza ... Internet: | No aplica (NA) | No | NUMBER | 22 | Pertenece al titulo de la pregunta, no guarda ningún dato | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S1: [Plantilla Diccionario de Datos] P43_I1 | P1083S1 | 1. Obtener información? (Excluir la búsqueda de información con fines de educación y aprendizaje) | No aplica (NA) | No | NUMBER | 22 | 1. Obtener información? (Excluir la búsqueda de información con fines de educación y aprendizaje) | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S2: [Plantilla Diccionario de Datos] P44_I1 | P1083S2 | 2. Enviar o recibir correos electronicos? | No aplica (NA) | No | NUMBER | 22 | 1. Enviar o recibir correos electronicos? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S3: [Plantilla Diccionario de Datos] P45_I1 | P1083S3 | 3. Redes sociales? | No aplica (NA) | No | NUMBER | 22 | 1. Redes sociales? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S4: [Plantilla Diccionario de Datos] P46_I1 | P1083S4 | 4. Comprar/ordenar productos o servicios? | No aplica (NA) | No | NUMBER | 22 | 1. Comprar/ordenar productos o servicios? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S5: [Plantilla Diccionario de Datos] P47_I1 | P1083S5 | 5. Banca electrónica y otros servicios financieros? | No aplica (NA) | No | NUMBER | 22 | 1. Banca electrónica y otros servicios financieros? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S6: [Plantilla Diccionario de Datos] P48_I1 | P1083S6 | 6. Educación y aprendizaje? | No aplica (NA) | No | NUMBER | 22 | 1. Educación y aprendizaje? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S7: [Plantilla Diccionario de Datos] P49_I1 | P1083S7 | 7. Trámites con entidades del gobierno (nacional, departamental o municipal)? | No aplica (NA) | No | NUMBER | 22 | 1. Trámites con entidades del gobierno (nacional, departamental o municipal)? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S8: [Plantilla Diccionario de Datos] P50_I1 | P1083S8 | 8. Descargar software, imágenes, juegos, música o jugar en línea | No aplica (NA) | No | NUMBER | 22 | 1. Descargar software, imágenes, juegos, música o jugar en línea | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S9: [Plantilla Diccionario de Datos] P51_I1 | P1083S9 | 9. Consulta de medios de comunicación (televisión, radio, periódicos, revistas, medios digitales, etc)? | No aplica (NA) | No | NUMBER | 22 | 1. Consulta de medios de comunicación (televisión, radio, periódicos, revistas, medios digitales, etc)? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S10: [Plantilla Diccionario de Datos] P52_I1 | P1083S10 | 10. Ver televisión, videos, películas u otro contenido audiovisual para entretenimiento | No aplica (NA) | No | NUMBER | 22 | 1. Ver televisión, videos, películas u otro contenido audiovisual para entretenimiento | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S11: [Plantilla Diccionario de Datos] P63_I1 | P1083S11 | 21.  Otro | No aplica (NA) | No | NUMBER | 22 | 1.  Otro | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S12: [Plantilla Diccionario de Datos] P53_I1 | P1083S12 | 11. Buscar trabajo (inscribirse en una plataforma, aplicación o convocatoria de empleo)? | No aplica (NA) | No | NUMBER | 22 | 1. Buscar trabajo (inscribirse en una plataforma, aplicación o convocatoria de empleo)? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S13: [Plantilla Diccionario de Datos] P54_I1 | P1083S13 | 12. Servicios en la nube (guardar información, editar archivos, etc.)? | No aplica (NA) | No | NUMBER | 22 | 1. Servicios en la nube (guardar información, editar archivos, etc.)? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S14: [Plantilla Diccionario de Datos] P55_I1 | P1083S14 | 13. Vender productos o servicios? | No aplica (NA) | No | NUMBER | 22 | 1. Vender productos o servicios? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S15: [Plantilla Diccionario de Datos] P56_I1 | P1083S15 | 14. Trabajar como requisito dentro de su empleo o actividad económica de independiente? | No aplica (NA) | No | NUMBER | 22 | 1. Trabajar como requisito dentro de su empleo o actividad económica de independiente? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S16: [Plantilla Diccionario de Datos] P57_I1 | P1083S16 | 15. Realizar llamadas o video llamadas (telefonía por Internet)? | No aplica (NA) | No | NUMBER | 22 | 1. Realizar llamadas o video llamadas (telefonía por Internet)? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S17: [Plantilla Diccionario de Datos] P58_I1 | P1083S17 | 16. Publicar o intercambiar opiniones sobre las características y calidad de un bien o servicio? | No aplica (NA) | No | NUMBER | 22 | 1. Publicar o intercambiar opiniones sobre las características y calidad de un bien o servicio? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S18: [Plantilla Diccionario de Datos] P59_I1 | P1083S18 | 17. Subir contenido propio a un sitio web para ser compartido (texto, imágenes, videos, música, audios, fotos, software, etc.)? | No aplica (NA) | No | NUMBER | 22 | 1. Subir contenido propio a un sitio web para ser compartido (texto, imágenes, videos, música, audios, fotos, software, etc.)? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S19: [Plantilla Diccionario de Datos] P60_I1 | P1083S19 | 18. Consulta de información con fines educativos (tareas, trabajos, investigaciones, enciclopedias en línea)? | No aplica (NA) | No | NUMBER | 22 | 1. Consulta de información con fines educativos (tareas, trabajos, investigaciones, enciclopedias en línea)? | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S20: [Plantilla Diccionario de Datos] P61_I1 | P1083S20 | 19. Gestiones médicas (pedir citas, recibir atención, otros trámites) | No aplica (NA) | No | NUMBER | 22 | 1. Gestiones médicas (pedir citas, recibir atención, otros trámites) | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1083S21: [Plantilla Diccionario de Datos] P62_I1 | P1083S21 | 20. Usar herramientas de Inteligencia Artificial (chatbot, diseño, escritura, video) | No aplica (NA) | No | NUMBER | 22 | 1. Usar herramientas de Inteligencia Artificial (chatbot, diseño, escritura, video) | 1. Pregunta de selección múltiple si tiene información debe ser cuando P1084< 5 y debe ser 1 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077: [Plantilla Diccionario de Datos] P50_L1 | P1077 | 10. ¿Cuáles de los siguientes bienes o servicios posee este hogar? | No aplica (NA) | No | NUMBER | 22 | Pertenece al titulo de la pregunta, no guarda ningún dato | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S1: [Plantilla Diccionario de Datos] P51_L1 | P1077S1 | 1. Máquina lavadora de ropa | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S2: [Plantilla Diccionario de Datos] P52_L1 | P1077S2 | 2. Nevera o refrigerador | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S3: [Plantilla Diccionario de Datos] P53_L1 | P1077S3 | 3. Estufa eléctrica o de gas | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S4: -- no está --
+2025 P1077S5: -- no está --
+2025 P1077S6: [Plantilla Diccionario de Datos] P54_L1 | P1077S6 | 4. Calentador de agua eléctrico o de gas o ducha eléctrica | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S7: [Plantilla Diccionario de Datos] P58_L1 | P1077S7 | 8. Tv a color convencional (cuadrado o gordo) | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S8: [Plantilla Diccionario de Datos] P59_L1 | P1077S8 | 9. Tv LCD, plasma o LED (delgado o diseño plano) | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S9: -- no está --
+2025 P1077S10: [Plantilla Diccionario de Datos] P56_L1 | P1077S10 | 6. Equipo de sonido | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S11: [Plantilla Diccionario de Datos] P60_L1 | P1077S11 | 10. Aire acondicionado | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S12: [Plantilla Diccionario de Datos] P61_L1 | P1077S12 | 11. Ventilador o abanico | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S13: -- no está --
+2025 P1077S14: [Plantilla Diccionario de Datos] P62_L1 | P1077S14 | 12. Consolas para juegos electrónicos: Play Station, X-box, Wii, PSP, Nintendo, Gameboy, etc. | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S15: [Plantilla Diccionario de Datos] P63_L1 | P1077S15 | 13. Carro particular | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S16: [Plantilla Diccionario de Datos] P65_L1 | P1077S16 | 14. Moto | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S17: [Plantilla Diccionario de Datos] P67_L1 | P1077S17 | 15. Bicicleta | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S18: [Plantilla Diccionario de Datos] P69_L1 | P1077S18 | 17. Casa, apartamento  o finca de recreo | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S19: -- no está --
+2025 P1077S20: -- no está --
+2025 P1077S21: [Plantilla Diccionario de Datos] P70_L1 | P1077S21 | 18. Computador de escritorio | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S22: [Plantilla Diccionario de Datos] P72_L1 | P1077S22 | 19. Computador portátil | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S23: [Plantilla Diccionario de Datos] P74_L1 | P1077S23 | 20. Tableta | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S24: -- no está --
+2025 P1077S25: -- no está --
+2025 P1077S26: -- no está --
+2025 P1077S27: [Plantilla Diccionario de Datos] P55_L1 | P1077S27 | 5. Plancha | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S28: [Plantilla Diccionario de Datos] P57_L1 | P1077S28 | 7. Suscripción a plataformas de transmisión de video o música por internet | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1077S29: -- no está --
+2025 P1077S30: [Plantilla Diccionario de Datos] P68_L1 | P1077S30 | 16. Patineta eléctrica | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P5002=1 tabla DBF_ENCV_591_1 and P70>=1 tabla DBF_ENCV_590_1  y P205>= 1 tabla DBF_ENCV_591_1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P4005: [Plantilla Diccionario de Datos] P45_B2 | P4005 | 5. Material predominante de las paredes exteriores | No aplica (NA) | No | NUMBER | 22 | 1. Bloque, ladrillo, piedra, madera pulida / 2. Tapia pisada, adobe / 3. Bahareque revocado / 4. Bahareque sin revocar / 5. Madera burda, tabla, tablón / 6. Material prefabricado / 7. Guadua / 8. Caña, esterilla, otro vegetal / 9. Zinc, tela, lona, cartón, latas, desechos, plástico / 10. Sin paredes | 1. Debe tener información cuando P4091=1 / 2. Debe aceptar valores entre 1 y 10 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P4015: [Plantilla Diccionario de Datos] P46_B2 | P4015 | 6. Material predominante de los pisos | No aplica (NA) | No | NUMBER | 22 | 1. Alfombra o tapete de pared a pared / 2. Madera pulida y lacada, parqué / 3. Mármol / 4. Baldosa, vinilo, tableta, ladrillo, laminado / 5. Madera burda, tabla o tablón, otro vegetal / 6. Cemento, gravilla / 7. Tierra, arena o barro | 1. Debe tener información cuando P4091=1 / 2. Debe aceptar valores entre 1 y 7 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P1070: [Plantilla Diccionario de Datos] P44_B1 | P1070 | 4. Tipo de vivienda | No aplica (NA) | No | NUMBER | 22 | 1. Casa / 2. Apartamento / 3. Cuarto (s) / 4. Vivienda tradicional indígena / 5. Otro (carpa, contenedor,  vagón, embarcación, cueva, refugio natural, etc.) | 1. Debe tener información cuando P4091=1 / 2. Debe aceptar valores entre 1 y 5 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P8520S1: [Plantilla Diccionario de Datos] P49_B2 | P8520S1 | 1. Energía eléctrica | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P4091=1 / 2. Debe aceptar valores 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P8520S1A1: [Plantilla Diccionario de Datos] P50_B2 | P8520S1A1 | Estrato para tarifa | No aplica (NA) | No | NUMBER | 22 | 0. Sin estrato o conexión pirata / 1. Estrato 1 / 2. Estrato 2 / 3. Estrato 3 / 4. Estrato 4 / 5. Estrato 5 / 6. Estrato 6 / 8. Planta eléctrica, energía eólica, panel solar / 9. No cuenta con recibo | 1. Debe tener información cuando P8520S1=1 / 2. De aceptar valores entre 0 y 6 ó 8 ó 9 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P8520S5: [Plantilla Diccionario de Datos] P51_B1 | P8520S5 | 2. Acueducto | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P4091=1 / 2. Debe aceptar valores 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P8520S3: [Plantilla Diccionario de Datos] P52_B1 | P8520S3 | 3. Alcantarillado | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P4091=1 / 2. Debe aceptar valores 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P8520S4: [Plantilla Diccionario de Datos] P53_B1 | P8520S4 | 4. Recolección de basuras | No aplica (NA) | No | NUMBER | 22 | 1. Sí / 2. No | 1. Debe tener información cuando P4091=1 / 2. Debe aceptar valores 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P8587: [Plantilla Diccionario de Datos] P10_G1 | P8587 | 4. ¿Cuál es el nivel educativo más alto alcanzado por ... y el último año o grado aprobado en ese nivel? | No aplica (NA) | No | NUMBER | 22 | 1. Ninguno / 2. Preescolar / 3. Básica Primaria (1º - 5º) / 4. Básica secundaria (6º - 9º) / 5. Media (10º--13º) / 6. Técnico sin título / 7. Técnico con título / 8. Tecnológico sin título / 9. Tecnológico con título / 10. Universitario sin titulo / 11. Universitario con titulo / 12. Postgrado sin titulo / 13. Postgrado con  titulo | 1. Debe tener información cuando P6001=1 y P6040>4 y P8586=2 / 2. Debe aceptar valores entre 1 y 13 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P6020: [Plantilla Diccionario de Datos] P13_D1 | P6020 | 2. Sexo al nacer: | No aplica (NA) | No | NUMBER | 22 | 1. Hombre / 2. Mujer | 1. Debe tener información cuando P205>= 1 y P6001=1 / 2. Debe aceptar valor 1 ó 2 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P5000: [Plantilla Diccionario de Datos] P08_C1 | P5000 | 1. Incluyendo sala y comedor ¿de cuántos cuartos o piezas dispone este hogar? | No aplica (NA) | No | NUMBER | 22 | 1. Debe tener información cuando P70>0 y P5002=1 / 2. Debe aceptar valores entre 1 y 30 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)
+2025 P5010: [Plantilla Diccionario de Datos] P09_C1 | P5010 | 2. ¿En cuántos de esos cuartos duermen las personas de este hogar? | No aplica (NA) | No | NUMBER | 22 | 1. Debe tener información cuando P70>0 y P5002=1 / 2. No puede ser 0 ni mayor a P5000 | Recolectada/Acopiada | Publicación no anonimizada | Encuesta Nacional de Calidad de Vida (ECV)

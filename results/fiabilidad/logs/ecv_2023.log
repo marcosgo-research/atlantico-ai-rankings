@@ -1,0 +1,27 @@
+2023 personas 15-64: 157185 (43s)
+   info             20.3s  nacional  40.5  cobertura 1.000
+   correo           31.3s  nacional  47.7  cobertura 1.000
+   nube             23.6s  nacional  13.0  cobertura 1.000
+   buscar_trabajo   27.7s  nacional   6.6  cobertura 1.000
+   tramites         44.4s  nacional  10.1  cobertura 1.000
+   trabajar         27.4s  nacional   8.0  cobertura 1.000
+   video            38.2s  nacional  36.7  cobertura 1.000
+   vender           97.9s  nacional   4.5  cobertura 1.000
+   banca            28.6s  nacional  23.0  cobertura 1.000
+   comprar          76.2s  nacional  16.0  cobertura 1.000
+   educacion        89.9s  nacional  22.0  cobertura 1.000
+   redes            65.8s  nacional  78.0  cobertura 1.000
+   descargas        88.9s  nacional  20.6  cobertura 1.000
+   medios          116.6s  nacional  19.3  cobertura 1.000
+   nevera          172.1s  nacional  88.2  cobertura 1.000
+   lavadora        137.1s  nacional  68.3  cobertura 1.000
+   estufa          103.3s  nacional  91.5  cobertura 1.000
+   aire_acond       55.6s  nacional   4.7  cobertura 1.000
+   carro            32.2s  nacional  15.3  cobertura 1.000
+   acueducto        86.8s  nacional  90.2  cobertura 1.000
+   alcantarillado   71.3s  nacional  76.2  cobertura 1.000
+   piso_tierra      99.9s  nacional   5.3  cobertura 1.000
+   apartamento      37.3s  nacional  37.0  cobertura 1.000
+   35-64 educ_sup         11.8s  nacional  26.2  cobertura 1.000
+   35-64 mujer             4.8s  nacional  52.4  cobertura 1.000
+2023 listo en 1637s

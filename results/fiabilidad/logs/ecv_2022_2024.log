@@ -1,0 +1,54 @@
+2022 personas 15-64: 164489 (51s)
+   info              9.8s  nacional  42.9  cobertura 1.000
+   correo           10.4s  nacional  44.7  cobertura 1.000
+   nube             17.3s  nacional   8.8  cobertura 1.000
+   buscar_trabajo   23.3s  nacional   6.3  cobertura 1.000
+   tramites         16.4s  nacional   9.5  cobertura 1.000
+   trabajar         26.3s  nacional   7.3  cobertura 1.000
+   video            19.1s  nacional  24.5  cobertura 1.000
+   vender           19.4s  nacional   3.2  cobertura 1.000
+   banca            26.1s  nacional  18.2  cobertura 1.000
+   comprar           8.3s  nacional  15.7  cobertura 1.000
+   educacion         7.6s  nacional  19.6  cobertura 1.000
+   redes             9.7s  nacional  74.3  cobertura 1.000
+   descargas        15.8s  nacional  15.5  cobertura 1.000
+   medios           19.1s  nacional  16.0  cobertura 1.000
+   nevera           10.0s  nacional  87.7  cobertura 1.000
+   lavadora          7.9s  nacional  66.8  cobertura 1.000
+   estufa            8.8s  nacional  90.2  cobertura 1.000
+   aire_acond       22.5s  nacional   4.3  cobertura 1.000
+   carro            18.3s  nacional  14.4  cobertura 1.000
+   acueducto        19.7s  nacional  89.1  cobertura 1.000
+   alcantarillado   15.8s  nacional  75.7  cobertura 1.000
+   piso_tierra      15.8s  nacional   5.7  cobertura 1.000
+   apartamento      10.4s  nacional  36.6  cobertura 1.000
+   35-64 educ_sup          6.0s  nacional  24.9  cobertura 1.000
+   35-64 mujer             3.0s  nacional  52.4  cobertura 1.000
+2022 listo en 420s
+2024 personas 15-64: 150717 (41s)
+   info              9.8s  nacional  42.6  cobertura 1.000
+   correo            8.1s  nacional  46.7  cobertura 1.000
+   nube             10.0s  nacional  12.8  cobertura 1.000
+   buscar_trabajo    8.6s  nacional   7.5  cobertura 1.000
+   tramites         24.1s  nacional   9.4  cobertura 1.000
+   trabajar         34.2s  nacional  10.7  cobertura 1.000
+   video            27.2s  nacional  39.3  cobertura 1.000
+   vender           23.0s  nacional   5.2  cobertura 1.000
+   banca            20.0s  nacional  25.7  cobertura 1.000
+   comprar          27.1s  nacional  17.7  cobertura 1.000
+   educacion        11.7s  nacional  22.0  cobertura 1.000
+   redes            11.7s  nacional  79.7  cobertura 1.000
+   descargas        17.2s  nacional  17.8  cobertura 1.000
+   medios           17.9s  nacional  19.7  cobertura 1.000
+   nevera           15.3s  nacional  89.8  cobertura 1.000
+   lavadora         10.6s  nacional  71.3  cobertura 1.000
+   estufa           14.2s  nacional  91.4  cobertura 1.000
+   aire_acond       10.3s  nacional   5.3  cobertura 1.000
+   carro             8.8s  nacional  14.8  cobertura 1.000
+   acueducto        10.3s  nacional  90.3  cobertura 1.000
+   alcantarillado   17.1s  nacional  76.3  cobertura 1.000
+   piso_tierra      14.5s  nacional   5.0  cobertura 1.000
+   apartamento      10.5s  nacional  36.5  cobertura 1.000
+   35-64 educ_sup          5.5s  nacional  27.8  cobertura 1.000
+   35-64 mujer             2.8s  nacional  52.4  cobertura 1.000
+2024 listo en 415s

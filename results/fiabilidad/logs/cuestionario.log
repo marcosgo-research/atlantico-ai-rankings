@@ -1,0 +1,51 @@
+          item       par  enunciado_identico  orden_identico  lista_identica  instrucciones_identicas  identico_principal  identico_amplio
+          info 2021-2022                True            True            True                     True                True            False
+          info 2022-2023                True            True           False                     True               False            False
+          info 2023-2024                True            True            True                     True                True             True
+          info 2024-2025                True            True           False                     True               False            False
+        correo 2021-2022                True            True            True                     True                True            False
+        correo 2022-2023                True            True           False                     True               False            False
+        correo 2023-2024                True            True            True                     True                True             True
+        correo 2024-2025                True            True           False                     True               False            False
+         banca 2021-2022                True            True            True                     True                True            False
+         banca 2022-2023                True            True           False                     True               False            False
+         banca 2023-2024                True            True            True                     True                True             True
+         banca 2024-2025                True            True           False                     True               False            False
+      tramites 2021-2022                True            True            True                     True                True            False
+      tramites 2022-2023                True            True           False                     True               False            False
+      tramites 2023-2024                True            True            True                     True                True             True
+      tramites 2024-2025                True            True           False                     True               False            False
+         video 2021-2022                True            True            True                     True                True            False
+         video 2022-2023               False            True           False                     True               False            False
+         video 2023-2024                True            True            True                     True                True             True
+         video 2024-2025                True            True           False                     True               False            False
+buscar_trabajo 2021-2022                True            True            True                     True                True            False
+buscar_trabajo 2022-2023                True            True           False                     True               False            False
+buscar_trabajo 2023-2024                True            True            True                     True                True             True
+buscar_trabajo 2024-2025                True            True           False                     True               False            False
+          nube 2021-2022                True            True            True                     True                True            False
+          nube 2022-2023                True            True           False                     True               False            False
+          nube 2023-2024                True            True            True                     True                True             True
+          nube 2024-2025                True            True           False                     True               False            False
+        vender 2021-2022                True            True            True                     True                True            False
+        vender 2022-2023                True            True           False                     True               False            False
+        vender 2023-2024                True            True            True                     True                True             True
+        vender 2024-2025                True            True           False                     True               False            False
+      trabajar 2021-2022               False            True            True                    False               False            False
+      trabajar 2022-2023                True            True           False                     True               False            False
+      trabajar 2023-2024                True            True            True                     True                True             True
+      trabajar 2024-2025                True            True           False                     True               False            False
+    item       par                                                                         opcion_antes                                                                       opcion_despues
+   video 2021-2022     Televisión, videos, películas u otro contenido audiovisual para entretenimiento?     Televisión, videos, películas u otro contenido audiovisual para entretenimiento?
+   video 2022-2023     Televisión, videos, películas u otro contenido audiovisual para entretenimiento? Ver Televisión, videos, películas u otro contenido audiovisual para entretenimiento?
+   video 2023-2024 Ver Televisión, videos, películas u otro contenido audiovisual para entretenimiento? Ver Televisión, videos, películas u otro contenido audiovisual para entretenimiento?
+   video 2024-2025 Ver Televisión, videos, películas u otro contenido audiovisual para entretenimiento? Ver Televisión, videos, películas u otro contenido audiovisual para entretenimiento?
+trabajar 2021-2022                                                                            Trabajar?   Trabajar como requisito dentro de su empleo o actividad económica de independiente
+trabajar 2022-2023   Trabajar como requisito dentro de su empleo o actividad económica de independiente   Trabajar como requisito dentro de su empleo o actividad económica de independiente
+trabajar 2023-2024   Trabajar como requisito dentro de su empleo o actividad económica de independiente   Trabajar como requisito dentro de su empleo o actividad económica de independiente
+trabajar 2024-2025   Trabajar como requisito dentro de su empleo o actividad económica de independiente   Trabajar como requisito dentro de su empleo o actividad económica de independiente
+      par                                                                                                                                                                                                                                                                                 cambios_lista
+2021-2022                                                                                                                                                                                                                                                                                              
+2022-2023 + Realizar llamadas o video llamadas (telefonía por Internet)?; + Publicar o intercambiar opiniones sobre las características y calidad de un bien o servicio?; + Subir contenido propio a un sitio web para ser compartido (texto, imágenes, videos, música, audios, fotos, software, etc.)?
+2023-2024                                                                                                                                                                                                                                                                                              
+2024-2025                          + Consulta de información con fines educativos (tareas, trabajos, investigaciones, enciclopedias en línea)?; + Gestiones médicas (pedir citas, recibir atención, otros trámites); + Usar herramientas de Inteligencia Artificial (chatbot, diseño, escritura, video)
