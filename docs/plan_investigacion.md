@@ -278,3 +278,11 @@ vender y banca: **se retira también la pista de "vender en línea"**.
 **9.4 Prueba que sigue, fijada ahora:** las seis actividades de arriba, en la ECV de años anteriores con las mismas
 preguntas, sin haberlos abierto. Una se confirma si la brecha es negativa y su intervalo excluye cero en
 todos los años disponibles. La afirmación central solo usará las que se confirmen.
+
+**2026-12-15, resultado de 9.3** (`docs/datos_emicron.md`, `results/emicron/`; 1.099 de 1.100 cifras publicadas
+reproducidas). En 2025 vende por internet mediante plataforma el 0,31 % de los micronegocios de Barranquilla A. M.,
+frente al 3,45 % esperado: −3,1 puntos, puesto 24 de 24, y 22 o 24 en 2022 a 2024. Se cumple la regla de 9.3, **pero la
+evidencia es débil**: contando la dispersión normal entre ciudades el intervalo incluye cero (−9,7 a +2,4), y la pregunta
+parece aplicarse de forma muy distinta según la ciudad ("atención al cliente por internet": 0,9 % en Barranquilla y
+98,9 % en Santa Marta). La encuesta no pregunta por IA. Además, la ECV 2025 da lo contrario para "vender" en personas.
+Desviación: la educación del propietario no está en el archivo y no entra en el modelo.

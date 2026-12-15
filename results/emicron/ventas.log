@@ -1,0 +1,9 @@
+ anio    variable   medida  n_baq  n_si_baq    baq  ee_baq  media_otras  mediana_otras   tau  delta  delta_inf  delta_sup  puesto  ciudades_positivas
+ 2024       redes    bruta   2983       601  0.183   0.070        0.400          0.399 0.180 -0.217     -0.604      0.170      23                  23
+ 2024       redes ajustada   2983       601  0.244   0.060        0.214          0.235 0.138  0.031     -0.271      0.332      10                  23
+ 2024 venta_linea    bruta   2983         8  1.476   0.784        0.653          0.678 0.233  0.823     -0.785      2.431       1                  24
+ 2024 venta_linea ajustada   2983         8  0.236   0.322        0.312          0.310 0.174 -0.076     -0.799      0.648      14                  23
+ 2025       redes    bruta   3140       478  0.077   0.079        0.383          0.373 0.142 -0.306     -0.632      0.019      23                  24
+ 2025       redes ajustada   3140       478  0.357   0.062        0.220          0.223 0.122  0.136     -0.138      0.410       5                  22
+ 2025 venta_linea    bruta   3140         8 -0.675   0.490        0.561          0.565 0.179 -1.235     -2.265     -0.206      24                  21
+ 2025 venta_linea ajustada   3140         8 -0.020   0.432        0.299          0.326 0.107 -0.319     -1.195      0.557      22                  21
