@@ -1,0 +1,3 @@
+# Archivos grandes que se regeneran con src/geih/ (ver docs/datos_geih.md)
+*.parquet
+*.log

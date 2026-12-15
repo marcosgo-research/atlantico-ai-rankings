@@ -89,7 +89,7 @@ def potencia():
 def estimar():
     d, r, ciudades = leer(False), [], []
     v = {"principal": (PRE, POST)}
-    v |= {f"hasta {a}": (PRE, [q for q in POST if q.startswith(str(a))]) for a in (2023, 2024, 2025, 2026)}
+    v |= {f"solo {a}": (PRE, [q for q in POST if q.startswith(str(a))]) for a in (2023, 2024, 2025, 2026)}
     v["base 2022"] = (PRE[4:], POST)
     v["placebo 2021-2022"] = (PRE[:3], PRE[4:])
     v["mismos trimestres 1-3"] = ([q for q in PRE if q[-1] != "4"], [q for q in POST if q[-1] != "4"])
@@ -118,8 +118,9 @@ def estimar():
     rng = np.random.default_rng(8)
     for y in ("empleo", "horas_normales"):
         m = c[(c["grupo"] == "grupo_a") & (c["resultado"] == y)].merge(u[["area", "brecha"]], on="area")
-        rho = m["cambio"].corr(m["brecha"], method="spearman")
-        n = [m["cambio"].corr(pd.Series(rng.permutation(m["brecha"])), method="spearman") for _ in range(5000)]
+        x, z = m["cambio"].rank().to_numpy(), m["brecha"].rank().to_numpy()
+        rho = np.corrcoef(x, z)[0, 1]
+        n = [np.corrcoef(x, rng.permutation(z))[0, 1] for _ in range(5000)]
         print(f"uso de IA en la capital y cambio en {y}: n={len(m)}, rho={rho:.2f}, p={np.mean(np.abs(n) >= abs(rho)):.2f}")
 
 

@@ -2,3 +2,7 @@
 __pycache__/
 data/raw/*
 !data/raw/SOURCES.md
+
+# Texto libre de contratos: puede nombrar personas; se regenera con src/secop/
+results/secop/atlantico_contratos.csv
+results/secop/camara_comercio.json

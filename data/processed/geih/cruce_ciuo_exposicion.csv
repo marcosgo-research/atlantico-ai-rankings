@@ -1,0 +1,497 @@
+oficio_c8,isco08,metodo,media,de,gradiente,gradiente_ord,grupo_a,grupo_b,ocupacion_en
+0000,0000,sin_dato,,,,,sin_dato,sin_dato,
+0032,0032,sin_dato,,,,,sin_dato,sin_dato,
+0110,0110,sin_dato,,,,,sin_dato,sin_dato,
+0144,0144,sin_dato,,,,,sin_dato,sin_dato,
+0161,0161,sin_dato,,,,,sin_dato,sin_dato,
+0210,0210,sin_dato,,,,,sin_dato,sin_dato,
+0213,0213,sin_dato,,,,,sin_dato,sin_dato,
+0310,0310,sin_dato,,,,,sin_dato,sin_dato,
+0532,0532,sin_dato,,,,,sin_dato,sin_dato,
+0612,0612,sin_dato,,,,,sin_dato,sin_dato,
+0722,0722,sin_dato,,,,,sin_dato,sin_dato,
+0751,0751,sin_dato,,,,,sin_dato,sin_dato,
+1081,1081,sin_dato,,,,,sin_dato,sin_dato,
+1111,1111,directo,0.31,0.04,Not Exposed,0.0,baja,baja,Legislators
+1112,1112,directo,0.38,0.08,Minimal Exposure,1.0,media,media,Senior Government Officials
+1113,1113,directo,0.23,0.1,Not Exposed,0.0,baja,baja,Traditional Chiefs and Heads of Villages
+1114,1114,directo,0.37,0.06,Minimal Exposure,1.0,media,media,Senior Officials of Special-interest Organizations
+1120,1120,directo,0.38,0.06,Minimal Exposure,1.0,media,media,Managing Directors and Chief Executives
+1211,1211,directo,0.37,0.04,Minimal Exposure,1.0,media,media,Finance Managers
+1212,1212,directo,0.36,0.05,Minimal Exposure,1.0,media,media,Human Resource Managers
+1213,1213,directo,0.36,0.04,Not Exposed,0.0,baja,baja,Policy and Planning Managers
+1219,1219,directo,0.42,0.1,Gradient 2,3.0,alta,media,Business Services and Administration Managers Not Elsewhere Classified
+1221,1221,directo,0.41,0.09,Gradient 2,3.0,alta,media,Sales and Marketing Managers
+1222,1222,directo,0.39,0.05,Minimal Exposure,1.0,media,media,Advertising and Public Relations Managers
+1223,1223,directo,0.4,0.06,Minimal Exposure,1.0,media,media,Research and Development Managers
+1311,1311,directo,0.27,0.13,Minimal Exposure,1.0,media,media,Agricultural and Forestry Production Managers
+1312,1312,directo,0.22,0.08,Not Exposed,0.0,baja,baja,Aquaculture and Fisheries Production Managers
+1321,1321,directo,0.38,0.11,Minimal Exposure,1.0,media,media,Manufacturing Managers
+1322,1322,directo,0.35,0.11,Minimal Exposure,1.0,media,media,Mining Managers
+1323,1323,directo,0.34,0.06,Minimal Exposure,1.0,media,media,Construction Managers
+1324,1324,directo,0.38,0.05,Minimal Exposure,1.0,media,media,"Supply, Distribution and Related Managers"
+1330,1330,directo,0.44,0.07,Gradient 2,3.0,alta,media,Information and Communications Technology Service Managers
+1341,1341,directo,0.3,0.15,Minimal Exposure,1.0,media,media,Child Care Service Managers
+1342,1342,directo,0.36,0.05,Minimal Exposure,1.0,media,media,Health Service Managers
+1343,1343,directo,0.34,0.09,Minimal Exposure,1.0,media,media,Aged Care Service Managers
+1344,1344,directo,0.37,0.07,Minimal Exposure,1.0,media,media,Social Welfare Managers
+1345,1345,directo,0.36,0.1,Minimal Exposure,1.0,media,media,Education Managers
+1346,1346,directo,0.47,0.12,Gradient 2,3.0,alta,media,Financial and Insurance Services Branch managers
+1349,1349,directo,0.38,0.07,Minimal Exposure,1.0,media,media,Professional Services Managers Not Elsewhere Classified
+1411,1411,directo,0.37,0.13,Gradient 1,2.0,alta,media,Hotel Managers
+1412,1412,directo,0.36,0.12,Minimal Exposure,1.0,media,media,Restaurant Managers
+1420,1420,directo,0.44,0.15,Gradient 2,3.0,alta,media,Retail and Wholesale Trade Managers
+1431,1431,directo,0.32,0.1,Minimal Exposure,1.0,media,media,"Sports, Recreation and Cultural Centre Managers"
+1439,1439,imputado_subgrupo,0.32,0.1,Minimal Exposure,1.0,media,media,(media de 1 grupos de 143)
+1521,1521,sin_dato,,,,,sin_dato,sin_dato,
+2111,2111,directo,0.38,0.14,Gradient 1,2.0,alta,media,Physicists and Astronomers
+2112,2112,directo,0.54,0.13,Gradient 3,4.0,alta,alta,Meteorologists
+2113,2113,directo,0.39,0.1,Minimal Exposure,1.0,media,media,Chemists
+2114,2114,directo,0.36,0.1,Minimal Exposure,1.0,media,media,Geologists and geophysicists
+2120,2120,directo,0.56,0.09,Gradient 3,4.0,alta,alta,"Mathematicians, Actuaries and Statisticians"
+2131,2131,directo,0.4,0.1,Gradient 2,3.0,alta,media,"Biologists, Botanists, Zoologists and Related Professionals"
+2132,2132,directo,0.29,0.1,Not Exposed,0.0,baja,baja,"Farming, Forestry and Fisheries Advisers"
+2133,2133,directo,0.38,0.04,Minimal Exposure,1.0,media,media,Environmental Protection Professionals
+2141,2141,directo,0.37,0.07,Minimal Exposure,1.0,media,media,Industrial and Production Engineers
+2142,2142,directo,0.3,0.06,Not Exposed,0.0,baja,baja,Civil Engineers
+2143,2143,directo,0.38,0.07,Minimal Exposure,1.0,media,media,Environmental Engineers
+2144,2144,directo,0.32,0.07,Not Exposed,0.0,baja,baja,Mechanical Engineers
+2145,2145,directo,0.35,0.12,Minimal Exposure,1.0,media,media,Chemical Engineers
+2146,2146,directo,0.29,0.05,Not Exposed,0.0,baja,baja,"Mining Engineers, Metallurgists and Related Professionals"
+2149,2149,directo,0.3,0.08,Not Exposed,0.0,baja,baja,Engineering Professionals Not Elsewhere Classified
+2151,2151,directo,0.31,0.08,Not Exposed,0.0,baja,baja,Electrical Engineers
+2152,2152,directo,0.42,0.13,Gradient 2,3.0,alta,media,Electronics Engineers
+2153,2153,directo,0.48,0.12,Gradient 2,3.0,alta,media,Telecommunications Engineers
+2161,2161,directo,0.37,0.08,Minimal Exposure,1.0,media,media,Building Architects
+2162,2162,directo,0.37,0.08,Minimal Exposure,1.0,media,media,Landscape Architects
+2163,2163,directo,0.35,0.09,Minimal Exposure,1.0,media,media,Product and Garment Designers
+2164,2164,directo,0.41,0.06,Minimal Exposure,1.0,media,media,Town and Traffic Planners
+2165,2165,directo,0.44,0.12,Gradient 2,3.0,alta,media,Cartographers and Surveyors
+2166,2166,directo,0.49,0.09,Gradient 2,3.0,alta,media,Graphic and Multimedia Designers
+2211,2211,directo,0.29,0.1,Not Exposed,0.0,baja,baja,Generalist Medical Practitioners
+2212,2212,directo,0.27,0.12,Not Exposed,0.0,baja,baja,Specialist Medical Practitioners
+2221,2221,directo,0.25,0.13,Not Exposed,0.0,baja,baja,Nursing Professionals
+2222,2222,directo,0.3,0.15,Minimal Exposure,1.0,media,media,Midwifery Professionals
+2230,2230,directo,0.32,0.11,Minimal Exposure,1.0,media,media,Traditional and Complementary Medicine Professionals
+2240,2240,directo,0.23,0.13,Not Exposed,0.0,baja,baja,Paramedical Practitioners
+2250,2250,directo,0.14,0.05,Not Exposed,0.0,baja,baja,Veterinarians
+2261,2261,directo,0.15,0.06,Not Exposed,0.0,baja,baja,Dentists
+2262,2262,directo,0.33,0.09,Minimal Exposure,1.0,media,media,Pharmacists
+2263,2263,directo,0.28,0.05,Not Exposed,0.0,baja,baja,Environmental and Occupational Health and Hygiene Professionals
+2264,2264,directo,0.28,0.14,Minimal Exposure,1.0,media,media,Physiotherapists
+2265,2265,directo,0.41,0.07,Minimal Exposure,1.0,media,media,Dieticians and Nutritionists
+2266,2266,directo,0.24,0.04,Not Exposed,0.0,baja,baja,Audiologists and Speech Therapists
+2267,2267,directo,0.24,0.07,Not Exposed,0.0,baja,baja,Optometrists and Ophthalmic Opticians
+2269,2269,directo,0.2,0.08,Not Exposed,0.0,baja,baja,Health Professionals Not Elsewhere Classified
+2310,2310,directo,0.37,0.12,Minimal Exposure,1.0,media,media,University and Higher Education Teachers
+2313,2313,imputado_subgrupo,0.37,0.12,Minimal Exposure,1.0,media,media,(media de 1 grupos de 231)
+2320,2320,directo,0.35,0.12,Minimal Exposure,1.0,media,media,Vocational Education Teachers
+2330,2330,directo,0.3,0.07,Not Exposed,0.0,baja,baja,Secondary Education Teachers
+2341,2341,directo,0.26,0.09,Not Exposed,0.0,baja,baja,Primary School Teachers
+2342,2342,directo,0.21,0.05,Not Exposed,0.0,baja,baja,Early Childhood Educators
+2344,2344,imputado_subgrupo,0.235,0.07,Not Exposed,0.0,baja,baja,(media de 2 grupos de 234)
+2349,2349,imputado_subgrupo,0.235,0.07,Not Exposed,0.0,baja,baja,(media de 2 grupos de 234)
+2351,2351,directo,0.39,0.11,Gradient 1,2.0,alta,media,Education Methods Specialists
+2352,2352,directo,0.28,0.1,Not Exposed,0.0,baja,baja,Special Needs Teachers
+2353,2353,directo,0.34,0.11,Minimal Exposure,1.0,media,media,Other Language Teachers
+2354,2354,directo,0.35,0.09,Minimal Exposure,1.0,media,media,Other Music Teachers
+2355,2355,directo,0.35,0.1,Minimal Exposure,1.0,media,media,Other Arts Teachers
+2356,2356,directo,0.47,0.1,Gradient 2,3.0,alta,media,Information Technology Trainers
+2359,2359,directo,0.33,0.1,Minimal Exposure,1.0,media,media,Teaching Professionals Not Elsewhere Classified
+2411,2411,directo,0.51,0.08,Gradient 3,4.0,alta,alta,Accountants
+2412,2412,directo,0.57,0.11,Gradient 3,4.0,alta,alta,Financial and Investment Advisers
+2413,2413,directo,0.62,0.06,Gradient 4,5.0,alta,alta,Financial Analysts
+2421,2421,directo,0.46,0.1,Gradient 2,3.0,alta,media,Management and Organization Analysts
+2422,2422,directo,0.42,0.06,Minimal Exposure,1.0,media,media,Policy Administration Professionals
+2423,2423,directo,0.45,0.07,Gradient 2,3.0,alta,media,Personnel and Careers Professionals
+2424,2424,directo,0.41,0.09,Gradient 2,3.0,alta,media,Training and Staff Development Professionals
+2431,2431,directo,0.55,0.09,Gradient 3,4.0,alta,alta,Advertising and Marketing Professionals
+2432,2432,directo,0.43,0.09,Gradient 2,3.0,alta,media,Public Relations Professionals
+2433,2433,directo,0.5,0.1,Gradient 3,4.0,alta,alta,Technical and Medical Sales Professionals (excluding ICT)
+2434,2434,directo,0.51,0.09,Gradient 3,4.0,alta,alta,Information and Communications Technology Sales Professionals
+2511,2511,directo,0.49,0.05,Gradient 2,3.0,alta,media,Systems Analysts
+2512,2512,directo,0.53,0.07,Gradient 3,4.0,alta,alta,Software Developers
+2513,2513,directo,0.6,0.08,Gradient 4,5.0,alta,alta,Web and Multimedia Developers
+2514,2514,directo,0.57,0.08,Gradient 3,4.0,alta,alta,Applications Programmers
+2519,2519,directo,0.55,0.16,Gradient 3,4.0,alta,alta,Software and Applications Developers and Analysts Not Elsewhere Classified
+2521,2521,directo,0.57,0.08,Gradient 3,4.0,alta,alta,Database Designers and Administrators
+2522,2522,directo,0.57,0.05,Gradient 3,4.0,alta,alta,Systems Aministrators
+2523,2523,directo,0.52,0.06,Gradient 3,4.0,alta,alta,Computer Network Professionals
+2529,2529,directo,0.49,0.06,Gradient 2,3.0,alta,media,Database and Network Professionals Not Elsewhere Classified
+2611,2611,directo,0.36,0.09,Minimal Exposure,1.0,media,media,Lawyers
+2612,2612,directo,0.31,0.08,Not Exposed,0.0,baja,baja,Judges
+2619,2619,directo,0.37,0.09,Minimal Exposure,1.0,media,media,Legal Professionals Not Elsewhere Classified
+2621,2621,directo,0.47,0.11,Gradient 2,3.0,alta,media,Archivists and Curators
+2622,2622,directo,0.55,0.04,Gradient 3,4.0,alta,alta,Librarians and Related Information Professionals
+2631,2631,directo,0.55,0.08,Gradient 3,4.0,alta,alta,Economists
+2632,2632,directo,0.48,0.12,Gradient 2,3.0,alta,media,"Sociologists, Anthropologists and Related Professionals"
+2633,2633,directo,0.47,0.06,Gradient 2,3.0,alta,media,"Philosophers, Historians and Political Scientists"
+2634,2634,directo,0.39,0.14,Gradient 1,2.0,alta,media,Psychologists
+2635,2635,directo,0.28,0.1,Not Exposed,0.0,baja,baja,Social Work and Counselling Professionals
+2636,2636,directo,0.17,0.12,Not Exposed,0.0,baja,baja,Religious Professionals
+2641,2641,directo,0.55,0.09,Gradient 3,4.0,alta,alta,Authors and Related Writers
+2642,2642,directo,0.54,0.1,Gradient 3,4.0,alta,alta,Journalists
+2643,2643,directo,0.59,0.11,Gradient 3,4.0,alta,alta,"Translators, Interpreters and Other Linguists"
+2651,2651,directo,0.21,0.04,Not Exposed,0.0,baja,baja,Visual Artists
+2652,2652,directo,0.28,0.09,Not Exposed,0.0,baja,baja,"Musicians, Singers and Composers"
+2653,2653,directo,0.19,0.1,Not Exposed,0.0,baja,baja,Dancers and Choreographers
+2654,2654,directo,0.37,0.07,Minimal Exposure,1.0,media,media,"Film, Stage and Related Directors and Producers"
+2655,2655,directo,0.31,0.15,Minimal Exposure,1.0,media,media,Actors
+2656,2656,directo,0.47,0.12,Gradient 2,3.0,alta,media,"Announcers on Radio, Television and Other Media"
+2659,2659,directo,0.13,0.06,Not Exposed,0.0,baja,baja,Creative and Performing Artists Not Elsewhere Classified
+3111,3111,directo,0.26,0.09,Not Exposed,0.0,baja,baja,Chemical and Physical Science Technicians
+3112,3112,directo,0.28,0.07,Not Exposed,0.0,baja,baja,Civil Engineering Technicians
+3113,3113,directo,0.27,0.05,Not Exposed,0.0,baja,baja,Electrical Engineering Technicians
+3114,3114,directo,0.38,0.11,Minimal Exposure,1.0,media,media,Electronics Engineering Technicians
+3115,3115,directo,0.26,0.08,Not Exposed,0.0,baja,baja,Mechanical Engineering Technicians
+3116,3116,directo,0.32,0.02,Not Exposed,0.0,baja,baja,Chemical Engineering Technicians
+3117,3117,directo,0.28,0.06,Not Exposed,0.0,baja,baja,Mining and metallurgical technicians
+3118,3118,directo,0.35,0.11,Minimal Exposure,1.0,media,media,Draughtspersons
+3119,3119,directo,0.26,0.05,Not Exposed,0.0,baja,baja,Physical and Engineering Science Technicians Not Elsewhere Classified
+3121,3121,directo,0.29,0.08,Not Exposed,0.0,baja,baja,Mining Supervisors
+3122,3122,directo,0.35,0.13,Minimal Exposure,1.0,media,media,Manufacturing Supervisors
+3123,3123,directo,0.28,0.06,Not Exposed,0.0,baja,baja,Construction Supervisors
+3131,3131,directo,0.28,0.11,Not Exposed,0.0,baja,baja,Power Production Plant Operators
+3132,3132,directo,0.27,0.09,Not Exposed,0.0,baja,baja,Incinerator and Water Treatment Plant Operators
+3133,3133,directo,0.29,0.1,Not Exposed,0.0,baja,baja,Chemical Processing Plant Controllers
+3134,3134,directo,0.29,0.11,Not Exposed,0.0,baja,baja,Petroleum and Natural Gas Refining Plant Operators
+3135,3135,directo,0.31,0.13,Minimal Exposure,1.0,media,media,Metal Production Process Controllers
+3139,3139,imputado_subgrupo,0.288,0.10800000000000001,Not Exposed,0.0,baja,baja,(media de 5 grupos de 313)
+3141,3141,directo,0.38,0.18,Gradient 1,2.0,alta,media,Life Science Technicians (excluding Medical)
+3142,3142,directo,0.26,0.09,Not Exposed,0.0,baja,baja,Agricultural Technicians
+3143,3143,directo,0.21,0.07,Not Exposed,0.0,baja,baja,Forestry Technicians
+3151,3151,directo,0.23,0.05,Not Exposed,0.0,baja,baja,Ships' Engineers
+3152,3152,directo,0.29,0.11,Not Exposed,0.0,baja,baja,Ships' Deck Officers and Pilots
+3153,3153,directo,0.27,0.05,Not Exposed,0.0,baja,baja,Aircraft Pilots and Related Associate Professionals
+3154,3154,directo,0.31,0.09,Minimal Exposure,1.0,media,media,Air Traffic Controllers
+3155,3155,directo,0.34,0.1,Minimal Exposure,1.0,media,media,Air Traffic Safety Electronics Technicians
+3211,3211,directo,0.22,0.03,Not Exposed,0.0,baja,baja,Medical Imaging and Therapeutic Equipment Technicians
+3212,3212,directo,0.31,0.16,Minimal Exposure,1.0,media,media,Medical and Pathology Laboratory Technicians
+3213,3213,directo,0.3,0.12,Minimal Exposure,1.0,media,media,Pharmaceutical Technicians and Assistants
+3214,3214,directo,0.18,0.05,Not Exposed,0.0,baja,baja,Medical and Dental Prosthetic Technicians
+3221,3221,directo,0.22,0.21,Minimal Exposure,1.0,media,media,Nursing Associate Professionals
+3222,3222,directo,0.2,0.07,Not Exposed,0.0,baja,baja,Midwifery Associate Professionals
+3230,3230,directo,0.19,0.11,Not Exposed,0.0,baja,baja,Traditional and Complementary Medicine Associate Professionals
+3240,3240,directo,0.14,0.02,Not Exposed,0.0,baja,baja,Veterinary Technicians and Assistants
+3251,3251,directo,0.16,0.1,Not Exposed,0.0,baja,baja,Dental Assistants and Therapists
+3252,3252,directo,0.52,0.1,Gradient 3,4.0,alta,alta,Medical Records and Health Information Technicians
+3253,3253,directo,0.22,0.08,Not Exposed,0.0,baja,baja,Community Health Workers
+3254,3254,directo,0.24,0.07,Not Exposed,0.0,baja,baja,Dispensing Opticians
+3255,3255,directo,0.17,0.07,Not Exposed,0.0,baja,baja,Physiotherapy Technicians and Assistants
+3256,3256,directo,0.35,0.23,Gradient 1,2.0,alta,media,Medical Assistants
+3257,3257,directo,0.24,0.04,Not Exposed,0.0,baja,baja,Environmental and Occupational Health Inspectors and Associates
+3258,3258,directo,0.22,0.17,Not Exposed,0.0,baja,baja,Ambulance Workers
+3259,3259,directo,0.3,0.15,Minimal Exposure,1.0,media,media,Health Associate Professionals Not Elsewhere Classified
+3311,3311,directo,0.63,0.04,Gradient 4,5.0,alta,alta,Securities and Finance Dealers and Brokers
+3312,3312,directo,0.6,0.04,Gradient 4,5.0,alta,alta,Credit and Loans Officers
+3313,3313,directo,0.49,0.13,Gradient 2,3.0,alta,media,Accounting Associate Professionals
+3314,3314,directo,0.57,0.1,Gradient 3,4.0,alta,alta,"Statistical, Mathematical and Related Associate Professionals"
+3315,3315,directo,0.45,0.19,Gradient 2,3.0,alta,media,Valuers and Loss Assessors
+3321,3321,directo,0.53,0.12,Gradient 3,4.0,alta,alta,Insurance Representatives
+3322,3322,directo,0.49,0.08,Gradient 2,3.0,alta,media,Commercial Sales Representatives
+3323,3323,directo,0.39,0.08,Minimal Exposure,1.0,media,media,Buyers
+3324,3324,directo,0.44,0.1,Gradient 2,3.0,alta,media,Trade Brokers
+3331,3331,directo,0.57,0.09,Gradient 3,4.0,alta,alta,Clearing and Forwarding Aents
+3332,3332,directo,0.48,0.14,Gradient 2,3.0,alta,media,Conference and Event Planners
+3333,3333,directo,0.39,0.09,Minimal Exposure,1.0,media,media,Employment agents and contractors
+3334,3334,directo,0.35,0.09,Minimal Exposure,1.0,media,media,Real Estate Agents and Property Managers
+3339,3339,directo,0.44,0.12,Gradient 2,3.0,alta,media,Business Services Agents Not Elsewhere Classified
+3341,3341,directo,0.43,0.11,Gradient 2,3.0,alta,media,Office Supervisors
+3342,3342,directo,0.55,0.13,Gradient 3,4.0,alta,alta,Legal Secretaries
+3343,3343,directo,0.54,0.14,Gradient 3,4.0,alta,alta,Administrative and Executive Secretaries
+3344,3344,directo,0.53,0.11,Gradient 3,4.0,alta,alta,Medical Secretaries
+3349,3349,imputado_subgrupo,0.5125000000000001,0.1225,Gradient 3,4.0,alta,alta,(media de 4 grupos de 334)
+3351,3351,directo,0.32,0.14,Minimal Exposure,1.0,media,media,Customs and Border Inspectors
+3352,3352,directo,0.49,0.12,Gradient 2,3.0,alta,media,Government Tax and Excise Officials
+3353,3353,directo,0.45,0.07,Gradient 2,3.0,alta,media,Government Social Benefits Officials
+3354,3354,directo,0.43,0.07,Gradient 2,3.0,alta,media,Government Licensing Officials
+3355,3355,directo,0.23,0.07,Not Exposed,0.0,baja,baja,Police Inspectors and Detectives
+3359,3359,directo,0.36,0.1,Minimal Exposure,1.0,media,media,Government Regulatory AssociatePprofessionals Not Elsewhere Classified
+3411,3411,directo,0.39,0.14,Gradient 1,2.0,alta,media,Legal and Related Associate Professionals
+3412,3412,directo,0.33,0.13,Minimal Exposure,1.0,media,media,Social Work Associate Professionals
+3413,3413,directo,0.12,0.07,Not Exposed,0.0,baja,baja,Religious Associate Professionals
+3421,3421,directo,0.23,0.11,Not Exposed,0.0,baja,baja,Athletes and Sports Players
+3422,3422,directo,0.37,0.12,Minimal Exposure,1.0,media,media,"Sports Coaches, Instructors and Officials"
+3423,3423,directo,0.25,0.07,Not Exposed,0.0,baja,baja,Fitness and Recreation Instructors and Programme Leaders
+3431,3431,directo,0.39,0.12,Gradient 1,2.0,alta,media,Photographers
+3432,3432,directo,0.37,0.08,Minimal Exposure,1.0,media,media,Interior Designers and Decorators
+3433,3433,directo,0.37,0.2,Gradient 1,2.0,alta,media,"Gallery, Museum and Library Technicians"
+3434,3434,directo,0.25,0.06,Not Exposed,0.0,baja,baja,Chefs
+3435,3435,imputado_subgrupo,0.345,0.115,Minimal Exposure,1.0,media,media,(media de 4 grupos de 343)
+3511,3511,directo,0.43,0.13,Gradient 2,3.0,alta,media,Information and Communications Technology Operations Technicians
+3512,3512,directo,0.47,0.19,Gradient 2,3.0,alta,media,Information and Communications Technology User Support Technicians
+3513,3513,directo,0.43,0.08,Gradient 2,3.0,alta,media,Computer Network and Systems Technicians
+3514,3514,directo,0.53,0.12,Gradient 3,4.0,alta,alta,Web Technicians
+3521,3521,directo,0.35,0.11,Minimal Exposure,1.0,media,media,Broadcasting and Audio-visual Technicians
+3522,3522,directo,0.45,0.04,Minimal Exposure,1.0,media,media,Telecommunications Engineering Technicians
+4110,4110,directo,0.6,0.1,Gradient 4,5.0,alta,alta,General Office Clerks
+4111,4111,imputado_subgrupo,0.6,0.1,Gradient 4,5.0,alta,alta,(media de 1 grupos de 411)
+4120,4120,directo,0.58,0.1,Gradient 3,4.0,alta,alta,Secretaries (general)
+4131,4131,directo,0.65,0.05,Gradient 4,5.0,alta,alta,Typists and Word Processing Operators
+4132,4132,directo,0.7,0.03,Gradient 4,5.0,alta,alta,Data Entry Clerks
+4211,4211,directo,0.58,0.09,Gradient 3,4.0,alta,alta,Bank Tellers and Related Clerks
+4212,4212,directo,0.45,0.19,Gradient 2,3.0,alta,media,"Bookmakers, Croupiers and Related Gaming Workers"
+4213,4213,directo,0.48,0.06,Gradient 2,3.0,alta,media,Pawnbrokers and Money-lenders
+4214,4214,directo,0.43,0.07,Gradient 2,3.0,alta,media,Debt Collectors and Related Workers
+4221,4221,directo,0.56,0.07,Gradient 3,4.0,alta,alta,Travel Consultants and Clerks
+4222,4222,directo,0.58,0.06,Gradient 3,4.0,alta,alta,Contact Centre Information Clerks
+4223,4223,directo,0.54,0.15,Gradient 3,4.0,alta,alta,Telephone Switchboard Operators
+4224,4224,directo,0.51,0.07,Gradient 3,4.0,alta,alta,Hotel Receptionists
+4225,4225,directo,0.57,0.09,Gradient 3,4.0,alta,alta,Inquiry Clerks
+4226,4226,directo,0.57,0.17,Gradient 3,4.0,alta,alta,Receptionists (general)
+4227,4227,directo,0.55,0.16,Gradient 3,4.0,alta,alta,Survey and Market Research Interviewers
+4229,4229,directo,0.42,0.13,Gradient 2,3.0,alta,media,Client Information Workers Not Elsewhere Classified
+4244,4244,sin_dato,,,,,sin_dato,sin_dato,
+4311,4311,directo,0.64,0.07,Gradient 4,5.0,alta,alta,Accounting and Bookkeeping Clerks
+4312,4312,directo,0.64,0.02,Gradient 4,5.0,alta,alta,"Statistical, Finance and Insurance Clerks"
+4313,4313,directo,0.61,0.08,Gradient 4,5.0,alta,alta,Payroll Clerks
+4321,4321,directo,0.37,0.06,Minimal Exposure,1.0,media,media,Stock Clerks
+4322,4322,directo,0.44,0.06,Gradient 2,3.0,alta,media,Production Clerks
+4323,4323,directo,0.5,0.1,Gradient 3,4.0,alta,alta,Transport Clerks
+4411,4411,directo,0.46,0.18,Gradient 2,3.0,alta,media,Library Clerks
+4412,4412,directo,0.41,0.15,Gradient 2,3.0,alta,media,Mail Carriers and Sorting Clerks
+4413,4413,directo,0.51,0.2,Gradient 3,4.0,alta,alta,"Coding, Proofreading and Related Clerks"
+4414,4414,directo,0.58,0.08,Gradient 3,4.0,alta,alta,Scribes and Related Workers
+4415,4415,directo,0.37,0.17,Gradient 1,2.0,alta,media,Filing and Copying Clerks
+4416,4416,directo,0.6,0.09,Gradient 4,5.0,alta,alta,Personnel Clerks
+4419,4419,directo,0.63,0.03,Gradient 4,5.0,alta,alta,Clerical Support Workers Not Elsewhere Classified
+4520,4520,sin_dato,,,,,sin_dato,sin_dato,
+4624,4624,sin_dato,,,,,sin_dato,sin_dato,
+4631,4631,sin_dato,,,,,sin_dato,sin_dato,
+4721,4721,sin_dato,,,,,sin_dato,sin_dato,
+4727,4727,sin_dato,,,,,sin_dato,sin_dato,
+5111,5111,directo,0.22,0.1,Not Exposed,0.0,baja,baja,Travel Attendants and Travel Stewards
+5112,5112,directo,0.25,0.17,Minimal Exposure,1.0,media,media,Transport Conductors
+5113,5113,directo,0.32,0.11,Minimal Exposure,1.0,media,media,Travel Guides
+5120,5120,directo,0.18,0.06,Not Exposed,0.0,baja,baja,Cooks
+5130,5130,imputado_subgrupo,0.27,0.14,Minimal Exposure,1.0,media,media,(media de 2 grupos de 513)
+5131,5131,directo,0.28,0.16,Minimal Exposure,1.0,media,media,Waiters
+5132,5132,directo,0.26,0.12,Not Exposed,0.0,baja,baja,Bartenders
+5141,5141,directo,0.17,0.18,Not Exposed,0.0,baja,baja,Hairdressers
+5142,5142,directo,0.18,0.19,Not Exposed,0.0,baja,baja,Beauticians and Related Workers
+5151,5151,directo,0.22,0.1,Not Exposed,0.0,baja,baja,"Cleaning and Housekeeping Supervisors in Offices, Hotels and Other Establishments"
+5152,5152,directo,0.2,0.1,Not Exposed,0.0,baja,baja,Domestic Housekeepers
+5153,5153,directo,0.27,0.16,Minimal Exposure,1.0,media,media,Building Caretakers
+5161,5161,directo,0.3,0.16,Minimal Exposure,1.0,media,media,"Astrologers, Fortune-tellers and Related Workers"
+5162,5162,directo,0.22,0.05,Not Exposed,0.0,baja,baja,Companions and Valets
+5163,5163,directo,0.17,0.17,Not Exposed,0.0,baja,baja,Undertakers and Embalmers
+5164,5164,directo,0.14,0.06,Not Exposed,0.0,baja,baja,Pet Groomers and Animal Care Workers
+5165,5165,directo,0.2,0.03,Not Exposed,0.0,baja,baja,Driving Instructors
+5169,5169,directo,0.21,0.07,Not Exposed,0.0,baja,baja,Personal Services Workers Not Elsewhere Classified
+5210,5210,imputado_subgrupo,0.285,0.14,Minimal Exposure,1.0,media,media,(media de 2 grupos de 521)
+5211,5211,directo,0.35,0.17,Gradient 1,2.0,alta,media,Stall and Market Salespersons
+5212,5212,directo,0.22,0.11,Not Exposed,0.0,baja,baja,Street Food Salespersons
+5221,5221,directo,0.43,0.1,Gradient 2,3.0,alta,media,Shopkeepers
+5222,5222,directo,0.36,0.12,Minimal Exposure,1.0,media,media,Shop Supervisors
+5223,5223,directo,0.38,0.16,Gradient 1,2.0,alta,media,Shop Sales Assistants
+5230,5230,directo,0.39,0.14,Gradient 1,2.0,alta,media,Cashiers and Ticket Clerks
+5237,5237,imputado_subgrupo,0.39,0.14,Gradient 1,2.0,alta,media,(media de 1 grupos de 523)
+5239,5239,imputado_subgrupo,0.39,0.14,Gradient 1,2.0,alta,media,(media de 1 grupos de 523)
+5241,5241,directo,0.25,0.06,Not Exposed,0.0,baja,baja,Fashion and Other Models
+5242,5242,directo,0.42,0.11,Gradient 2,3.0,alta,media,Sales Demonstrators
+5243,5243,directo,0.46,0.18,Gradient 2,3.0,alta,media,Door-to-door Salespersons
+5244,5244,directo,0.61,0.1,Gradient 4,5.0,alta,alta,Contact Centre Salespersons
+5245,5245,directo,0.24,0.16,Minimal Exposure,1.0,media,media,Service Station Attendants
+5246,5246,directo,0.24,0.13,Not Exposed,0.0,baja,baja,Food Service Counter Attendants
+5249,5249,imputado_subgrupo,0.36999999999999994,0.12333333333333335,Minimal Exposure,1.0,media,media,(media de 6 grupos de 524)
+5311,5311,directo,0.19,0.09,Not Exposed,0.0,baja,baja,Child Care Workers
+5312,5312,directo,0.24,0.14,Not Exposed,0.0,baja,baja,Teachers' Aides
+5321,5321,directo,0.14,0.06,Not Exposed,0.0,baja,baja,Health Care Assistants
+5322,5322,directo,0.25,0.18,Minimal Exposure,1.0,media,media,Home-based Personal Care Workers
+5323,5323,imputado_subgrupo,0.18000000000000002,0.09000000000000001,Not Exposed,0.0,baja,baja,(media de 3 grupos de 532)
+5329,5329,directo,0.15,0.03,Not Exposed,0.0,baja,baja,Personal Care Workers in Health Services Not Elsewhere Classified
+5332,5332,sin_dato,,,,,sin_dato,sin_dato,
+5411,5411,directo,0.18,0.1,Not Exposed,0.0,baja,baja,Fire Fighters
+5412,5412,directo,0.14,0.03,Not Exposed,0.0,baja,baja,Police Officers
+5413,5413,directo,0.14,0.04,Not Exposed,0.0,baja,baja,Prison Guards
+5414,5414,directo,0.2,0.09,Not Exposed,0.0,baja,baja,Security Guards
+5419,5419,directo,0.2,0.05,Not Exposed,0.0,baja,baja,Protective Services Workers Not Elsewhere Classified
+5619,5619,sin_dato,,,,,sin_dato,sin_dato,
+5629,5629,sin_dato,,,,,sin_dato,sin_dato,
+6111,6111,directo,0.18,0.12,Not Exposed,0.0,baja,baja,Field Crop and Vegetable Growers
+6112,6112,directo,0.17,0.11,Not Exposed,0.0,baja,baja,Tree and Shrub Crop Growers
+6113,6113,directo,0.18,0.11,Not Exposed,0.0,baja,baja,"Gardeners, Horticultural and Nursery Growers"
+6114,6114,directo,0.17,0.12,Not Exposed,0.0,baja,baja,Mixed Crop Growers
+6121,6121,directo,0.17,0.1,Not Exposed,0.0,baja,baja,Livestock and Dairy Producers
+6122,6122,directo,0.19,0.1,Not Exposed,0.0,baja,baja,Poultry Producers
+6123,6123,directo,0.22,0.11,Not Exposed,0.0,baja,baja,Apiarists and Sericulturists
+6129,6129,directo,0.2,0.14,Not Exposed,0.0,baja,baja,Animal Producers Not Elsewhere Classified
+6130,6130,directo,0.19,0.11,Not Exposed,0.0,baja,baja,Mixed Crop and Animal Producers
+6201,6201,sin_dato,,,,,sin_dato,sin_dato,
+6210,6210,directo,0.12,0.05,Not Exposed,0.0,baja,baja,Forestry and Related Workers
+6212,6212,imputado_subgrupo,0.12,0.05,Not Exposed,0.0,baja,baja,(media de 1 grupos de 621)
+6221,6221,directo,0.22,0.15,Not Exposed,0.0,baja,baja,Aquaculture Workers
+6222,6222,directo,0.17,0.1,Not Exposed,0.0,baja,baja,Inland and Coastal Waters Fishery Workers
+6223,6223,directo,0.18,0.07,Not Exposed,0.0,baja,baja,Deep-sea Fishery Workers
+6224,6224,directo,0.09,0.03,Not Exposed,0.0,baja,baja,Hunters and Trappers
+6310,6310,directo,0.13,0.05,Not Exposed,0.0,baja,baja,Subsistence Crop Farmers
+6320,6320,directo,0.13,0.04,Not Exposed,0.0,baja,baja,Subsistence Livestock Farmers
+6330,6330,directo,0.12,0.05,Not Exposed,0.0,baja,baja,Subsistence Mixed Crop and Livestock Farmers
+6340,6340,directo,0.12,0.05,Not Exposed,0.0,baja,baja,"Subsistence Fishers, Hunters, Trappers and Gatherers"
+6520,6520,sin_dato,,,,,sin_dato,sin_dato,
+6911,6911,sin_dato,,,,,sin_dato,sin_dato,
+7111,7111,directo,0.14,0.07,Not Exposed,0.0,baja,baja,House Builders
+7112,7112,directo,0.09,0.01,Not Exposed,0.0,baja,baja,Bricklayers and Related Workers
+7113,7113,directo,0.11,0.02,Not Exposed,0.0,baja,baja,"Stonemasons, Stone Cutters, Splitters and Carvers"
+7114,7114,directo,0.1,0.03,Not Exposed,0.0,baja,baja,"Concrete Placers, Concrete Finishers and Related Workers"
+7115,7115,directo,0.13,0.02,Not Exposed,0.0,baja,baja,Carpenters and Joiners
+7119,7119,directo,0.09,0.01,Not Exposed,0.0,baja,baja,Building Frame and Related Trades Workers Not Elsewhere Classified
+7121,7121,directo,0.13,0.08,Not Exposed,0.0,baja,baja,Roofers
+7122,7122,directo,0.1,0.02,Not Exposed,0.0,baja,baja,Floor Layers and Tile Setters
+7123,7123,directo,0.11,0.01,Not Exposed,0.0,baja,baja,Plasterers
+7124,7124,directo,0.13,0.02,Not Exposed,0.0,baja,baja,Insulation Workers
+7125,7125,directo,0.14,0.0,Not Exposed,0.0,baja,baja,Glaziers
+7126,7126,directo,0.18,0.1,Not Exposed,0.0,baja,baja,Plumbers and Pipe Fitters
+7127,7127,directo,0.21,0.11,Not Exposed,0.0,baja,baja,Air Conditioning and Refrigeration Mechanics
+7131,7131,directo,0.13,0.04,Not Exposed,0.0,baja,baja,Painters and Related Workers
+7132,7132,directo,0.12,0.0,Not Exposed,0.0,baja,baja,Spray Painters and Varnishers
+7133,7133,directo,0.09,0.01,Not Exposed,0.0,baja,baja,Building Structure Cleaners
+7210,7210,imputado_subgrupo,0.142,0.039999999999999994,Not Exposed,0.0,baja,baja,(media de 5 grupos de 721)
+7211,7211,directo,0.13,0.01,Not Exposed,0.0,baja,baja,Metal Moulders and Coremakers
+7212,7212,directo,0.13,0.05,Not Exposed,0.0,baja,baja,Welders and Flame Cutters
+7213,7213,directo,0.21,0.09,Not Exposed,0.0,baja,baja,Sheet Metal Workers
+7214,7214,directo,0.11,0.02,Not Exposed,0.0,baja,baja,Structural Metal Preparers and Erectors
+7215,7215,directo,0.13,0.03,Not Exposed,0.0,baja,baja,Riggers and Cable Splicers
+7221,7221,directo,0.17,0.05,Not Exposed,0.0,baja,baja,"Blacksmiths, Hammersmiths and Forging Press Workers"
+7222,7222,directo,0.2,0.1,Not Exposed,0.0,baja,baja,Toolmakers and Related Workers
+7223,7223,directo,0.18,0.05,Not Exposed,0.0,baja,baja,Metal Working Machine Tool Setters and Operators
+7224,7224,directo,0.17,0.05,Not Exposed,0.0,baja,baja,"Metal Polishers, Wheel Grinders and Tool Sharpeners"
+7231,7231,directo,0.18,0.04,Not Exposed,0.0,baja,baja,Motor Vehicle Mechanics and Repairers
+7232,7232,directo,0.19,0.07,Not Exposed,0.0,baja,baja,Aircraft Engine Mechanics and Repairers
+7233,7233,directo,0.17,0.04,Not Exposed,0.0,baja,baja,Agricultural and Industrial Machinery Mechanics and Repairers
+7234,7234,directo,0.13,0.02,Not Exposed,0.0,baja,baja,Bicycle and Related Repairers
+7311,7311,directo,0.21,0.08,Not Exposed,0.0,baja,baja,Precision-instrument Makers and Repairers
+7312,7312,directo,0.14,0.02,Not Exposed,0.0,baja,baja,Musical Instrument Makers and Tuners
+7314,7314,directo,0.18,0.07,Not Exposed,0.0,baja,baja,Potters and Related Workers
+7315,7315,directo,0.19,0.06,Not Exposed,0.0,baja,baja,"Glass Makers, Cutters, Grinders and Finishers"
+7316,7316,directo,0.18,0.08,Not Exposed,0.0,baja,baja,"Sign Writers, Decorative Painters, Engravers and Etchers"
+7321,7321,directo,0.38,0.22,Gradient 1,2.0,alta,media,Pre-press Technicians
+7322,7322,directo,0.25,0.11,Not Exposed,0.0,baja,baja,Printers
+7323,7323,directo,0.22,0.09,Not Exposed,0.0,baja,baja,Print Finishing and Binding Workers
+7331,7318,desagregacion_ac,0.13,0.03,Not Exposed,0.0,baja,baja,"Handicraft Workers in Textile, Leather and Related Materials"
+7332,7318,desagregacion_ac,0.13,0.03,Not Exposed,0.0,baja,baja,"Handicraft Workers in Textile, Leather and Related Materials"
+7333,7318,desagregacion_ac,0.13,0.03,Not Exposed,0.0,baja,baja,"Handicraft Workers in Textile, Leather and Related Materials"
+7341,7317,desagregacion_ac,0.14,0.01,Not Exposed,0.0,baja,baja,"Handicraft Workers in Wood, Basketry and Related Materials"
+7342,7317,desagregacion_ac,0.14,0.01,Not Exposed,0.0,baja,baja,"Handicraft Workers in Wood, Basketry and Related Materials"
+7351,7317,desagregacion_ac,0.14,0.01,Not Exposed,0.0,baja,baja,"Handicraft Workers in Wood, Basketry and Related Materials"
+7352,7317,desagregacion_ac,0.14,0.01,Not Exposed,0.0,baja,baja,"Handicraft Workers in Wood, Basketry and Related Materials"
+7361,7313,desagregacion_ac,0.18,0.05,Not Exposed,0.0,baja,baja,Jewellery and Precious Metal Workers
+7362,7313,desagregacion_ac,0.18,0.05,Not Exposed,0.0,baja,baja,Jewellery and Precious Metal Workers
+7363,7313,desagregacion_ac,0.18,0.05,Not Exposed,0.0,baja,baja,Jewellery and Precious Metal Workers
+7370,7318,desagregacion_ac,0.13,0.03,Not Exposed,0.0,baja,baja,"Handicraft Workers in Textile, Leather and Related Materials"
+7391,7319,imputado_subgrupo,0.16875,0.05,Not Exposed,0.0,baja,baja,(media de 8 grupos de 731)
+7392,7319,imputado_subgrupo,0.16875,0.05,Not Exposed,0.0,baja,baja,(media de 8 grupos de 731)
+7393,7319,imputado_subgrupo,0.16875,0.05,Not Exposed,0.0,baja,baja,(media de 8 grupos de 731)
+7399,7319,imputado_subgrupo,0.16875,0.05,Not Exposed,0.0,baja,baja,(media de 8 grupos de 731)
+7411,7411,directo,0.19,0.06,Not Exposed,0.0,baja,baja,Building and Related Electricians
+7412,7412,directo,0.17,0.05,Not Exposed,0.0,baja,baja,Electrical Mechanics and Fitters
+7413,7413,directo,0.15,0.08,Not Exposed,0.0,baja,baja,Electrical Line Installers and Repairers
+7414,7414,imputado_subgrupo,0.17,0.06333333333333334,Not Exposed,0.0,baja,baja,(media de 3 grupos de 741)
+7421,7421,directo,0.25,0.13,Not Exposed,0.0,baja,baja,Electronics Mechanics and Servicers
+7422,7422,directo,0.24,0.14,Not Exposed,0.0,baja,baja,Information and Communications Technology Installers and Servicers
+7511,7511,directo,0.13,0.03,Not Exposed,0.0,baja,baja,"Butchers, Fishmongers and Related Food Preparers"
+7512,7512,directo,0.17,0.08,Not Exposed,0.0,baja,baja,"Bakers, Pastry-cooks and Confectionery Makers"
+7513,7513,directo,0.22,0.17,Not Exposed,0.0,baja,baja,Dairy Products Makers
+7514,7514,directo,0.15,0.04,Not Exposed,0.0,baja,baja,"Fruit, Vegetable and Related Preservers"
+7515,7515,directo,0.31,0.16,Minimal Exposure,1.0,media,media,Food and Beverage Tasters and Graders
+7516,7516,directo,0.14,0.06,Not Exposed,0.0,baja,baja,Tobacco Preparers and Tobacco Products Makers
+7521,7521,directo,0.22,0.15,Not Exposed,0.0,baja,baja,Wood Treaters
+7522,7522,directo,0.16,0.06,Not Exposed,0.0,baja,baja,Cabinet-makers and Related Workers
+7523,7523,directo,0.22,0.16,Not Exposed,0.0,baja,baja,Woodworking Machine Tool Setters and Operators
+7531,7531,directo,0.15,0.05,Not Exposed,0.0,baja,baja,"Tailors, Dressmakers, Furriers and Hatters"
+7532,7532,directo,0.17,0.04,Not Exposed,0.0,baja,baja,Garment and Related Patternmakers and Cutters
+7533,7533,directo,0.12,0.02,Not Exposed,0.0,baja,baja,"Sewing, Embroidery and Related Workers"
+7534,7534,directo,0.18,0.09,Not Exposed,0.0,baja,baja,Upholsterers and Related Workers
+7535,7535,directo,0.11,0.03,Not Exposed,0.0,baja,baja,"Pelt Dressers, Tanners and Fellmongers"
+7536,7536,directo,0.17,0.06,Not Exposed,0.0,baja,baja,Shoemakers and Related Workers
+7541,7541,directo,0.16,0.09,Not Exposed,0.0,baja,baja,Underwater Divers
+7542,7542,directo,0.12,0.05,Not Exposed,0.0,baja,baja,Shotfirers and Blasters
+7543,7543,directo,0.31,0.11,Minimal Exposure,1.0,media,media,Product Graders and Testers (except Foods and Beverages)
+7544,7544,directo,0.13,0.04,Not Exposed,0.0,baja,baja,Fumigators and Other Pest and Weed Controllers
+7549,7549,directo,0.14,0.01,Not Exposed,0.0,baja,baja,Craft and Related Workers not Elsewhere Classified
+8111,8111,directo,0.17,0.11,Not Exposed,0.0,baja,baja,Miners and Quarriers
+8112,8112,directo,0.21,0.1,Not Exposed,0.0,baja,baja,Mineral and Stone Processing Plant Operators
+8113,8113,directo,0.19,0.12,Not Exposed,0.0,baja,baja,Well Drillers and Borers and Related Workers
+8114,8114,directo,0.23,0.11,Not Exposed,0.0,baja,baja,"Cement, Stone and Other Mineral Products Machine Operators"
+8121,8121,directo,0.26,0.1,Not Exposed,0.0,baja,baja,Metal Processing Plant Operators
+8122,8122,directo,0.2,0.04,Not Exposed,0.0,baja,baja,"Metal Finishing, Plating and Coating Machine Operators"
+8131,8131,directo,0.24,0.07,Not Exposed,0.0,baja,baja,Chemical Products Plant and Machine Operators
+8132,8132,directo,0.27,0.06,Not Exposed,0.0,baja,baja,Photographic Products Machine Operators
+8141,8141,directo,0.18,0.05,Not Exposed,0.0,baja,baja,Rubber Products Machine Operators
+8142,8142,directo,0.17,0.05,Not Exposed,0.0,baja,baja,Plastic Products Machine Operators
+8143,8143,directo,0.18,0.02,Not Exposed,0.0,baja,baja,Paper Products Machine Operators
+8145,8145,imputado_subgrupo,0.17666666666666667,0.04,Not Exposed,0.0,baja,baja,(media de 3 grupos de 814)
+8151,8151,directo,0.15,0.02,Not Exposed,0.0,baja,baja,"Fibre Preparing, Spinning and Winding Machine Operators"
+8152,8152,directo,0.16,0.03,Not Exposed,0.0,baja,baja,Weaving and Knitting Machine Operators
+8153,8153,directo,0.15,0.03,Not Exposed,0.0,baja,baja,Sewing Machine Operators
+8154,8154,directo,0.21,0.15,Not Exposed,0.0,baja,baja,"Bleaching, Dyeing and Fabric Cleaning Machine Operators"
+8155,8155,directo,0.15,0.02,Not Exposed,0.0,baja,baja,Fur and Leather Preparing Machine Operators
+8156,8156,directo,0.16,0.02,Not Exposed,0.0,baja,baja,Shoemaking and Related Machine Operators
+8157,8157,directo,0.16,0.03,Not Exposed,0.0,baja,baja,Laundry Machine Operators
+8159,8159,directo,0.16,0.01,Not Exposed,0.0,baja,baja,"Textile, Fur and Leather Products Machine Operators Not Elsewhere Classified"
+8160,8160,directo,0.15,0.03,Not Exposed,0.0,baja,baja,Food and Related Products Machine Operators
+8171,8171,directo,0.28,0.14,Minimal Exposure,1.0,media,media,Pulp and Papermaking Plant Operators
+8172,8172,directo,0.14,0.05,Not Exposed,0.0,baja,baja,Wood Processing Plant Operators
+8181,8181,directo,0.17,0.06,Not Exposed,0.0,baja,baja,Glass and Ceramics Plant Operators
+8182,8182,directo,0.2,0.04,Not Exposed,0.0,baja,baja,Steam Engine and Boiler Operators
+8183,8183,directo,0.22,0.01,Not Exposed,0.0,baja,baja,"Packing, Bottling and Labelling Machine Operators"
+8189,8189,imputado_subgrupo,0.19666666666666668,0.03666666666666667,Not Exposed,0.0,baja,baja,(media de 3 grupos de 818)
+8211,8211,directo,0.27,0.17,Minimal Exposure,1.0,media,media,Mechanical Machinery Assemblers
+8212,8212,directo,0.28,0.19,Minimal Exposure,1.0,media,media,Electrical and Electronic Equipment Assemblers
+8219,8219,directo,0.32,0.17,Minimal Exposure,1.0,media,media,Assemblers Not Elsewhere Classified
+8232,8232,sin_dato,,,,,sin_dato,sin_dato,
+8311,8311,directo,0.2,0.08,Not Exposed,0.0,baja,baja,Locomotive Engine Drivers
+8312,8312,directo,0.17,0.04,Not Exposed,0.0,baja,baja,"Railway Brake, Signal and Switch Operators"
+8321,8321,directo,0.25,0.17,Minimal Exposure,1.0,media,media,Motorcycle Drivers
+8323,8322,desagregacion_ac,0.28,0.23,Gradient 1,2.0,alta,media,"Car, Taxi and Van Drivers"
+8324,8322,desagregacion_ac,0.28,0.23,Gradient 1,2.0,alta,media,"Car, Taxi and Van Drivers"
+8331,8331,directo,0.18,0.06,Not Exposed,0.0,baja,baja,Bus and Tram Drivers
+8332,8332,directo,0.24,0.22,Minimal Exposure,1.0,media,media,Heavy Truck and Lorry Drivers
+8341,8341,directo,0.12,0.03,Not Exposed,0.0,baja,baja,Mobile Farm and Forestry Plant Operators
+8342,8342,directo,0.13,0.02,Not Exposed,0.0,baja,baja,Earthmoving and Related Plant Operators
+8343,8343,directo,0.18,0.03,Not Exposed,0.0,baja,baja,"Crane, hoist and related plant operators"
+8344,8344,directo,0.2,0.1,Not Exposed,0.0,baja,baja,Lifting Truck Operators
+8350,8350,directo,0.14,0.02,Not Exposed,0.0,baja,baja,Ships' Deck Crews and Related Workers
+8412,8412,sin_dato,,,,,sin_dato,sin_dato,
+8423,8423,sin_dato,,,,,sin_dato,sin_dato,
+8541,8541,sin_dato,,,,,sin_dato,sin_dato,
+9100,9100,sin_dato,,,,,sin_dato,sin_dato,
+9111,9111,directo,0.14,0.08,Not Exposed,0.0,baja,baja,Domestic Cleaners and Helpers
+9112,9112,directo,0.12,0.02,Not Exposed,0.0,baja,baja,"Cleaners and Helpers in Offices, Hotels and Other Establishments"
+9121,9121,directo,0.14,0.03,Not Exposed,0.0,baja,baja,Hand Launderers and Pressers
+9122,9122,directo,0.09,0.01,Not Exposed,0.0,baja,baja,Vehicle Cleaners
+9123,9123,directo,0.11,0.03,Not Exposed,0.0,baja,baja,Window Cleaners
+9129,9129,directo,0.1,0.01,Not Exposed,0.0,baja,baja,Other Cleaning Workers
+9211,9211,directo,0.09,0.02,Not Exposed,0.0,baja,baja,Crop Farm Labourers
+9212,9212,directo,0.12,0.03,Not Exposed,0.0,baja,baja,Livestock Farm Labourers
+9213,9213,directo,0.11,0.03,Not Exposed,0.0,baja,baja,Mixed Crop and Livestock Farm Labourers
+9214,9214,directo,0.12,0.02,Not Exposed,0.0,baja,baja,Garden and Horticultural Labourers
+9215,9215,directo,0.09,0.02,Not Exposed,0.0,baja,baja,Forestry Labourers
+9216,9216,directo,0.11,0.03,Not Exposed,0.0,baja,baja,Fishery and Aquaculture Labourers
+9233,9233,sin_dato,,,,,sin_dato,sin_dato,
+9311,9311,directo,0.11,0.02,Not Exposed,0.0,baja,baja,Mining and Quarrying Labourers
+9312,9312,directo,0.09,0.02,Not Exposed,0.0,baja,baja,Civil Engineering Labourers
+9313,9313,directo,0.09,0.02,Not Exposed,0.0,baja,baja,Building Construction Labourers
+9321,9321,directo,0.2,0.05,Not Exposed,0.0,baja,baja,Hand Packers
+9329,9329,directo,0.12,0.02,Not Exposed,0.0,baja,baja,Manufacturing Labourers Not Elsewhere Classified
+9331,9331,directo,0.21,0.08,Not Exposed,0.0,baja,baja,Hand and Pedal Vehicle Drivers
+9332,9332,directo,0.13,0.08,Not Exposed,0.0,baja,baja,Drivers of Animal-drawn Vehicles and Machinery
+9333,9333,directo,0.14,0.03,Not Exposed,0.0,baja,baja,Freight Handlers
+9334,9334,directo,0.2,0.1,Not Exposed,0.0,baja,baja,Shelf Fillers
+9411,9411,directo,0.18,0.05,Not Exposed,0.0,baja,baja,Fast Food Preparers
+9412,9412,directo,0.13,0.02,Not Exposed,0.0,baja,baja,Kitchen Helpers
+9421,9421,sin_dato,,,,,sin_dato,sin_dato,
+9510,9510,directo,0.18,0.09,Not Exposed,0.0,baja,baja,Street and Related Service Workers
+9511,9511,imputado_subgrupo,0.18,0.09,Not Exposed,0.0,baja,baja,(media de 1 grupos de 951)
+9520,9520,directo,0.2,0.1,Not Exposed,0.0,baja,baja,Street Vendors (excluding Food)
+9522,9522,imputado_subgrupo,0.2,0.1,Not Exposed,0.0,baja,baja,(media de 1 grupos de 952)
+9611,9611,directo,0.09,0.02,Not Exposed,0.0,baja,baja,Garbage and Recycling Collectors
+9612,9612,directo,0.18,0.11,Not Exposed,0.0,baja,baja,Refuse Sorters
+9613,9613,directo,0.09,0.03,Not Exposed,0.0,baja,baja,Sweepers and Related Labourers
+9621,9621,directo,0.37,0.19,Gradient 1,2.0,alta,media,"Messengers, Package Deliverers and Luggage Porters"
+9622,9622,directo,0.11,0.03,Not Exposed,0.0,baja,baja,Odd Job Persons
+9624,9624,directo,0.09,0.03,Not Exposed,0.0,baja,baja,Water and Firewood Collectors
+9625,9623,desagregacion_ac,0.38,0.21,Gradient 1,2.0,alta,media,Meter Readers and Vending-machine Collectors
+9626,9623,desagregacion_ac,0.38,0.21,Gradient 1,2.0,alta,media,Meter Readers and Vending-machine Collectors
+9629,9629,directo,0.29,0.14,Minimal Exposure,1.0,media,media,Elementary Workers Not Elsewhere Classified
+9700,9700,sin_dato,,,,,sin_dato,sin_dato,

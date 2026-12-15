@@ -178,3 +178,18 @@ todavía ningún resultado posterior por grupo de exposición). Código: `src/hu
   **nunca** "la IA no tuvo efecto".
 - *Exploratorio:* entre las 23 capitales, correlación de Spearman entre la brecha de uso de IA
   (`results/capitales_ia.csv`) y el cambio en empleo y horas. Con 23 puntos solo se vería una relación fuerte.
+
+**2026-12-15, resultado de H4: sin huella detectable con estos datos** (`results/huella/efectos.csv`;
+auditoría pendiente). Empleo, resultado principal: −0,020 (IC 95 %: −0,116 a 0,077; p = 0,65). Por año el signo
+cambia (+0,011; 0,000; −0,022; −0,085). Horas: +0,003 (−0,024 a 0,030; p = 0,87). Se descartan diferencias
+grandes con las otras ciudades, no efectos de pocos puntos ni cambios comunes a todas. Exploratorio: las
+capitales que más usan IA no muestran un cambio distinto en empleo (rho = 0,19; p = 0,41) ni en horas
+(rho = −0,37; p = 0,08).
+
+**2026-12-15, resultado del paso 5: sector público en la mitad de la tabla** (`results/secop/informe.md`;
+auditoría pendiente). Entidades públicas del Atlántico, 2023 a 2026: 11 contratos que compran o construyen IA,
+leídos uno a uno; 0,76 por 10.000 (IC 95 %: 0,38 a 1,36), puesto 13 de 33 (rango 7 a 23). El clasificador
+automático daba el puesto 5, pero cuenta 25 donde la lectura halla 11. Sin contratos de prestación de
+servicios personales ni entidades nacionales sube al puesto 2 (rango 1 a 10): el puesto depende del denominador.
+La Cámara de Comercio va aparte: en 2025 y 2026, 321 contratos de formación y promoción (7.393 millones de
+pesos) frente a 11 de compra o desarrollo (642 millones). La cifra de "77 contratos" no se confirma.

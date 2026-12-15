@@ -1,0 +1,139 @@
+area,ciudad,cambio,var,grupo,resultado
+05,Medellín A.M.,0.0223,0.000462,grupo_a,empleo
+08,Barranquilla A.M.,-0.018149,0.000541,grupo_a,empleo
+11,Bogotá D.C.,-0.056087,0.000414,grupo_a,empleo
+13,Cartagena,-0.068568,0.000464,grupo_a,empleo
+15,Tunja,0.011471,0.000645,grupo_a,empleo
+17,Manizales A.M.,0.074039,0.000385,grupo_a,empleo
+18,Florencia,0.066027,0.000655,grupo_a,empleo
+19,Popayán,-0.024916,0.000553,grupo_a,empleo
+20,Valledupar,-0.031951,0.000628,grupo_a,empleo
+23,Montería,-0.00194,0.000725,grupo_a,empleo
+27,Quibdó,0.094715,0.000747,grupo_a,empleo
+41,Neiva,-0.066259,0.000618,grupo_a,empleo
+44,Riohacha,-0.071523,0.000663,grupo_a,empleo
+47,Santa Marta,-0.010673,0.000567,grupo_a,empleo
+50,Villavicencio,0.056511,0.000495,grupo_a,empleo
+52,Pasto,-0.009871,0.000469,grupo_a,empleo
+54,Cúcuta A.M.,0.036669,0.00058,grupo_a,empleo
+63,Armenia,0.056574,0.000559,grupo_a,empleo
+66,Pereira A.M.,0.019062,0.000525,grupo_a,empleo
+68,Bucaramanga A.M.,-0.0014,0.000808,grupo_a,empleo
+70,Sincelejo,-0.010149,0.000578,grupo_a,empleo
+73,Ibagué,0.002269,0.000716,grupo_a,empleo
+76,Cali A.M.,-0.053743,0.000444,grupo_a,empleo
+05,Medellín A.M.,0.013329,3.7e-05,grupo_a,horas_normales
+08,Barranquilla A.M.,0.011672,5.7e-05,grupo_a,horas_normales
+11,Bogotá D.C.,-0.005979,3.1e-05,grupo_a,horas_normales
+13,Cartagena,0.003268,3.6e-05,grupo_a,horas_normales
+15,Tunja,0.014647,4.2e-05,grupo_a,horas_normales
+17,Manizales A.M.,-0.002535,2.6e-05,grupo_a,horas_normales
+18,Florencia,-0.023175,6.8e-05,grupo_a,horas_normales
+19,Popayán,0.01737,5.7e-05,grupo_a,horas_normales
+20,Valledupar,0.005466,4.7e-05,grupo_a,horas_normales
+23,Montería,0.010321,4.6e-05,grupo_a,horas_normales
+27,Quibdó,0.025569,5.4e-05,grupo_a,horas_normales
+41,Neiva,0.022788,2.9e-05,grupo_a,horas_normales
+44,Riohacha,0.022297,5.4e-05,grupo_a,horas_normales
+47,Santa Marta,-0.007097,3.4e-05,grupo_a,horas_normales
+50,Villavicencio,0.009861,5.1e-05,grupo_a,horas_normales
+52,Pasto,0.022285,5.6e-05,grupo_a,horas_normales
+54,Cúcuta A.M.,0.007179,5e-05,grupo_a,horas_normales
+63,Armenia,0.015087,3e-05,grupo_a,horas_normales
+66,Pereira A.M.,-0.001418,3.5e-05,grupo_a,horas_normales
+68,Bucaramanga A.M.,0.002946,5.5e-05,grupo_a,horas_normales
+70,Sincelejo,0.025634,4.9e-05,grupo_a,horas_normales
+73,Ibagué,-0.005824,4.7e-05,grupo_a,horas_normales
+76,Cali A.M.,0.021927,3.9e-05,grupo_a,horas_normales
+05,Medellín A.M.,-0.016909,0.002439,grupo_a,ingreso_laboral
+08,Barranquilla A.M.,0.025679,0.00201,grupo_a,ingreso_laboral
+11,Bogotá D.C.,0.033069,0.00371,grupo_a,ingreso_laboral
+13,Cartagena,0.084068,0.002571,grupo_a,ingreso_laboral
+15,Tunja,0.053103,0.002288,grupo_a,ingreso_laboral
+17,Manizales A.M.,-0.036513,0.001722,grupo_a,ingreso_laboral
+18,Florencia,0.003742,0.001933,grupo_a,ingreso_laboral
+19,Popayán,0.089517,0.002086,grupo_a,ingreso_laboral
+20,Valledupar,0.034175,0.001922,grupo_a,ingreso_laboral
+23,Montería,-0.054639,0.002172,grupo_a,ingreso_laboral
+27,Quibdó,-0.033942,0.003091,grupo_a,ingreso_laboral
+41,Neiva,-0.021053,0.001585,grupo_a,ingreso_laboral
+44,Riohacha,0.066707,0.001624,grupo_a,ingreso_laboral
+47,Santa Marta,-0.088323,0.00164,grupo_a,ingreso_laboral
+50,Villavicencio,0.112268,0.002575,grupo_a,ingreso_laboral
+52,Pasto,0.023664,0.002751,grupo_a,ingreso_laboral
+54,Cúcuta A.M.,-0.147464,0.007328,grupo_a,ingreso_laboral
+63,Armenia,0.023746,0.002501,grupo_a,ingreso_laboral
+66,Pereira A.M.,0.021107,0.00124,grupo_a,ingreso_laboral
+68,Bucaramanga A.M.,-0.042038,0.001705,grupo_a,ingreso_laboral
+70,Sincelejo,0.04356,0.005157,grupo_a,ingreso_laboral
+73,Ibagué,-0.014692,0.003704,grupo_a,ingreso_laboral
+76,Cali A.M.,-0.051954,0.002006,grupo_a,ingreso_laboral
+05,Medellín A.M.,0.039525,0.000985,grupo_b,empleo
+08,Barranquilla A.M.,0.055384,0.001433,grupo_b,empleo
+11,Bogotá D.C.,-0.063282,0.000737,grupo_b,empleo
+13,Cartagena,0.075038,0.001557,grupo_b,empleo
+15,Tunja,-0.029959,0.001285,grupo_b,empleo
+17,Manizales A.M.,0.195206,0.000753,grupo_b,empleo
+18,Florencia,0.187928,0.001798,grupo_b,empleo
+19,Popayán,0.014709,0.001348,grupo_b,empleo
+20,Valledupar,0.039772,0.002055,grupo_b,empleo
+23,Montería,0.088692,0.002192,grupo_b,empleo
+27,Quibdó,0.119668,0.002264,grupo_b,empleo
+41,Neiva,-0.041883,0.001514,grupo_b,empleo
+44,Riohacha,-0.044015,0.002103,grupo_b,empleo
+47,Santa Marta,0.127935,0.001802,grupo_b,empleo
+50,Villavicencio,0.049535,0.001349,grupo_b,empleo
+52,Pasto,0.011029,0.00118,grupo_b,empleo
+54,Cúcuta A.M.,0.210968,0.001815,grupo_b,empleo
+63,Armenia,0.178411,0.00143,grupo_b,empleo
+66,Pereira A.M.,0.040644,0.001151,grupo_b,empleo
+68,Bucaramanga A.M.,0.062147,0.0018,grupo_b,empleo
+70,Sincelejo,0.047256,0.001944,grupo_b,empleo
+73,Ibagué,-0.010862,0.001883,grupo_b,empleo
+76,Cali A.M.,0.015142,0.001002,grupo_b,empleo
+05,Medellín A.M.,-0.00208,4.8e-05,grupo_b,horas_normales
+08,Barranquilla A.M.,-0.009671,6.3e-05,grupo_b,horas_normales
+11,Bogotá D.C.,-0.025818,3.6e-05,grupo_b,horas_normales
+13,Cartagena,-0.010443,4.4e-05,grupo_b,horas_normales
+15,Tunja,0.001905,4.4e-05,grupo_b,horas_normales
+17,Manizales A.M.,-0.003794,3e-05,grupo_b,horas_normales
+18,Florencia,-0.009568,0.000106,grupo_b,horas_normales
+19,Popayán,0.016083,8e-05,grupo_b,horas_normales
+20,Valledupar,0.001315,7.4e-05,grupo_b,horas_normales
+23,Montería,-0.007143,6.2e-05,grupo_b,horas_normales
+27,Quibdó,0.023682,8.4e-05,grupo_b,horas_normales
+41,Neiva,0.029333,4.2e-05,grupo_b,horas_normales
+44,Riohacha,0.009371,8.2e-05,grupo_b,horas_normales
+47,Santa Marta,-0.012426,5e-05,grupo_b,horas_normales
+50,Villavicencio,0.017054,7.9e-05,grupo_b,horas_normales
+52,Pasto,-0.000863,9.3e-05,grupo_b,horas_normales
+54,Cúcuta A.M.,-0.025334,9.9e-05,grupo_b,horas_normales
+63,Armenia,0.014576,4.4e-05,grupo_b,horas_normales
+66,Pereira A.M.,-0.006929,4.2e-05,grupo_b,horas_normales
+68,Bucaramanga A.M.,-0.014222,6.8e-05,grupo_b,horas_normales
+70,Sincelejo,0.006936,7.2e-05,grupo_b,horas_normales
+73,Ibagué,-0.024354,6.5e-05,grupo_b,horas_normales
+76,Cali A.M.,-0.003842,6.2e-05,grupo_b,horas_normales
+05,Medellín A.M.,0.060483,0.003065,grupo_b,ingreso_laboral
+08,Barranquilla A.M.,-0.016766,0.002851,grupo_b,ingreso_laboral
+11,Bogotá D.C.,0.058417,0.004221,grupo_b,ingreso_laboral
+13,Cartagena,-0.058973,0.004203,grupo_b,ingreso_laboral
+15,Tunja,0.041412,0.00272,grupo_b,ingreso_laboral
+17,Manizales A.M.,-0.014614,0.002675,grupo_b,ingreso_laboral
+18,Florencia,-0.05057,0.003851,grupo_b,ingreso_laboral
+19,Popayán,0.102085,0.003628,grupo_b,ingreso_laboral
+20,Valledupar,-0.047307,0.004121,grupo_b,ingreso_laboral
+23,Montería,-0.140876,0.003361,grupo_b,ingreso_laboral
+27,Quibdó,-0.083212,0.010325,grupo_b,ingreso_laboral
+41,Neiva,-0.050755,0.002167,grupo_b,ingreso_laboral
+44,Riohacha,0.04863,0.003084,grupo_b,ingreso_laboral
+47,Santa Marta,-0.115621,0.002323,grupo_b,ingreso_laboral
+50,Villavicencio,0.057884,0.004215,grupo_b,ingreso_laboral
+52,Pasto,-0.029384,0.00488,grupo_b,ingreso_laboral
+54,Cúcuta A.M.,-0.209579,0.004242,grupo_b,ingreso_laboral
+63,Armenia,-0.063293,0.010975,grupo_b,ingreso_laboral
+66,Pereira A.M.,-0.002491,0.001619,grupo_b,ingreso_laboral
+68,Bucaramanga A.M.,-0.033593,0.002637,grupo_b,ingreso_laboral
+70,Sincelejo,0.025538,0.005993,grupo_b,ingreso_laboral
+73,Ibagué,-0.084027,0.00729,grupo_b,ingreso_laboral
+76,Cali A.M.,-0.040317,0.003502,grupo_b,ingreso_laboral

@@ -13,5 +13,9 @@ de Barranquilla?
 - `src/brecha.py`: brecha de uso de IA por departamento (resultado principal)
 - `src/robustez.py`: pruebas exploratorias (capitales, 31 actividades, cabeceras, atípicos)
 
-Estado: brecha de uso calculada y auditada (`results/auditoria/`). El Atlántico usa IA más de lo esperado, no
-menos. Falta medir si ese uso llega a la economía (GEIH, contratos públicos).
+- `src/geih/`, `docs/datos_geih.md`: datos de empleo, validados contra el DANE
+- `src/huella.py`: cambio en las ocupaciones expuestas de Barranquilla (H4)
+- `src/secop/`, `docs/datos_secop.md`: contratos públicos de IA
+
+Estado: brecha de uso auditada. El Atlántico usa IA más de lo esperado, no menos. Empleo y contratos
+públicos calculados, pendientes de auditoría: no se detecta huella en el empleo y el sector público compra poco.
