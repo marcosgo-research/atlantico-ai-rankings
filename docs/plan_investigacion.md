@@ -1,0 +1,92 @@
+# Plan de investigación (v0, 2026-12-15)
+
+Escrito antes de descargar o abrir datos. Los cambios posteriores se anotan en la sección 8.
+
+## 1. Las tres respuestas
+
+**La idea, en una frase.** Medir si el Atlántico pone los modelos de lenguaje (LLM) a trabajar en su
+economía tanto como predicen su ingreso, su educación, su conectividad y su tipo de empleo.
+
+**Dónde está el borde.** Se conoce la *exposición* del empleo por ciudades (Asocapitales, 2026: qué
+trabajos podrían cambiar) y que el *uso* es muy desigual dentro de los países de América Latina (Banco
+Mundial, octubre de 2026: regiones sin nombre, solo ajustadas por población). En lo revisado hasta ahora
+nadie ha comparado el uso observado del Atlántico con el que le correspondería.
+
+**Qué resultado movería el borde.** Una brecha, con su intervalo, entre uso observado y esperado en el
+Atlántico, situada frente a la de los demás departamentos, y separando uso general de uso para trabajar.
+
+## 2. Hipótesis (se ponen a prueba, no se dan por ciertas)
+
+- **H1, premisa del autor.** El Atlántico usa los LLM menos de lo que podría: brecha negativa.
+- **H2, rival.** No hay rezago de uso. El DANE ya da un indicio a favor: en 2024 usó IA el 23,8 % de los
+  internautas del Atlántico, cuarto departamento, frente al 18,0 % nacional y al 25,2 % de Bogotá.
+- **H3, conversión.** La gente los usa, pero poco para trabajar: la brecha aparece en el uso laboral
+  aunque no aparezca en el uso general.
+- **H4, huella.** Desde noviembre de 2022 las ocupaciones más expuestas de Barranquilla A. M. cambiaron
+  en empleo, horas o ingreso respecto a las menos expuestas, de forma distinta a otras ciudades.
+
+**Lo que ya se había visto al fijar esto:** las cifras del DANE citadas en H2 y el texto de Asocapitales
+sobre Barranquilla. No se habían visto los datos de Anthropic por región, los microdatos ni los contratos.
+
+## 3. Datos
+
+| Pieza | Fuente | Nivel | Papel |
+|---|---|---|---|
+| Uso de IA por personas | DANE, ENTIC Hogares 2024 (microdatos, catálogo 909) | persona, departamento | **principal** |
+| Uso de Claude y porcentaje para trabajo | Anthropic Economic Index, entregas 2025-09 a 2026-06 | región ISO 3166-2 | confirmación y uso laboral |
+| Empleo, horas e ingreso por ocupación | DANE, GEIH | persona, ciudad, mes | huella (H4) |
+| Exposición por ocupación | Gmyrek et al. (OIT), CIUO-08 | ocupación | huella (H4) |
+| PIB y población por departamento | DANE | departamento | uso esperado |
+| Contratos públicos que mencionan IA | SECOP II (datos.gov.co `jbjy-vk9h`) | entidad, contrato | adopción del sector público |
+| Programas y personas formadas | Alcaldía, Gobernación, Cámara de Comercio | programa | contexto |
+
+Los comunicados oficiales cuentan participantes, no efecto, y a veces difieren entre sí. Sirven para
+fechar y describir programas, nunca como medida de impacto.
+
+## 4. Método
+
+1. **Reproducir lo conocido.** Recuperar de los microdatos el 18,0 % nacional y el 23,8 % del Atlántico.
+   Si no salen, se para y se corrige.
+2. **Brecha de uso (resultado principal).** Modelo ponderado de "usó IA" en personas de 15 a 64 años,
+   ajustado con los demás departamentos y aplicado al Atlántico. Predictores: edad, sexo, educación,
+   zona, ocupación y acceso a internet. Brecha = observado − esperado.
+   - Población total de 15 a 64, no solo internautas: condicionar por internet esconde parte del rezago.
+   - Se informa con y sin acceso a internet entre los predictores.
+   - El mismo cálculo para cada departamento da la distribución de referencia.
+   - Incertidumbre con el diseño muestral, si el archivo trae estrato y conglomerado.
+3. **Brecha de uso laboral (H3).** La misma medida con "tareas académicas, profesionales o laborales",
+   solo en ocupados que no estudian, porque la encuesta junta estudio y trabajo. Se contrasta con el
+   porcentaje de uso para trabajo que publica Anthropic.
+4. **Huella (H4).** Ocupación expuesta × después de noviembre de 2022 × Barranquilla, frente a las demás
+   ciudades, con estudio de eventos. **Antes de mirar el coeficiente se calcula el efecto mínimo
+   detectable.** Si solo se detectarían efectos inverosímiles, se informa así y no se interpreta.
+5. **Sector público.** Contratos que mencionan IA sobre el total contratado, por departamento y año. Se
+   revisa a mano una muestra para descartar falsos positivos.
+
+## 5. Reglas de decisión
+
+- **Apoya H1:** brecha negativa, intervalo que excluye cero y Atlántico en el tercio inferior.
+- **Contradice H1:** brecha cercana a cero o positiva. En ese caso se dice en la primera línea.
+- **Apoya H3:** brecha laboral negativa y menor que la general, con la misma dirección en ambas fuentes.
+- **Sin conclusión:** las dos fuentes se contradicen o el intervalo admite ambos signos.
+
+## 6. Límites conocidos
+
+- El uso no es impacto. Los pasos 2 y 3 miden adopción; solo el 4 busca efecto económico.
+- Con un solo departamento no se puede estimar el efecto de los LLM sobre el PIB del Atlántico. No se
+  dará esa cifra.
+- ENTIC 2024 es una foto de hace dos años en un fenómeno que cambia deprisa.
+- Anthropic mide una sola plataforma, no el mercado. ChatGPT, Gemini o Copilot pueden repartirse distinto.
+- No se ha encontrado una encuesta representativa de *empresas* con dato departamental de IA. Las cifras
+  de la Cámara de Comercio salen de sus propios afiliados y clientes.
+
+## 7. Fases
+
+1. Comprobar cobertura de cada fuente, sin mirar resultados.
+2. Pasos 1 a 3: brecha de uso. **Es el núcleo; si no se sostiene, no se sigue con el resto.**
+3. Pasos 4 y 5.
+4. Plan de escritura (`docs/plan_escritura.md`), artículo y revisión final.
+
+## 8. Cambios al plan
+
+Ninguno todavía.
