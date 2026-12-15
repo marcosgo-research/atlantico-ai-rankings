@@ -40,3 +40,15 @@ done <<'L'
 2024 861 23956 tic
 2024 861 23955 diseno
 L
+# Anexos publicados con los que se valida cada ronda (src/auditoria3/b_validar.py)
+mkdir -p "$B/anexos"
+while read -r u; do
+  f="$B/anexos/$(basename "$u")"
+  [ -f "$f" ] || curl -sS -L --retry 8 --retry-all-errors -A "Mozilla/5.0" "https://www.dane.gov.co/files/$u" -o "$f"
+  echo "$f $(stat -c %s "$f")"
+done <<'L'
+investigaciones/condiciones_vida/calidad_vida/2021/Anexos-ECV-2021.xlsx
+operaciones/TICH/anex-TICH-2022.xlsx
+operaciones/TICH/anex-TICH-2023.xlsx
+operaciones/ECV/anex-ECV-2024.xlsx
+L
