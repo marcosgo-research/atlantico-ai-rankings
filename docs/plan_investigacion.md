@@ -255,3 +255,26 @@ saldrá solo de fuentes públicas.
 **Antes de estimar 9.1 y 9.2, tras validar** (680 de 680 cifras publicadas coinciden; `results/ecv/validacion.csv`).
 La ECV pregunta el nivel alcanzado solo a quien no estudia; a quien estudia, el nivel que cursa, que se lleva a la
 misma escala como "sin título". El error propio queda igual o por encima del que publica el DANE para totales.
+
+**2026-12-15, resultado de 9.1: la ventaja en uso de IA NO se replica; cambia de signo.** ECV 2025: 6,8 %
+observado, 9,5 % esperado, brecha de −2,7 puntos (IC 95 %: −4,1 a −1,4), puesto 24 de 33 (`results/ecv/`). Con
+asistencia escolar, sin estudiantes o solo con internautas, igual. **Queda retirada la afirmación "el Atlántico
+usa IA más de lo esperado"**: depende de la encuesta. Tampoco se puede afirmar lo contrario con firmeza.
+
+- Las encuestas no miden lo mismo: entre 15 y 64 años, el país pasa de 17,6 % (2024) a 8,5 % (2025).
+- Las brechas de los 33 departamentos apenas se parecen (Spearman 0,36; 0,17 sin Amazonia, Orinoquia e islas).
+- No se debe a que otra persona responda: el 95 % contestó por sí mismo y el signo es el mismo.
+
+**Resultado de 9.2: H3 no se apoya.** Entre ocupados que usan IA, 66,5 % vende o trabaja en línea, frente a 66,4 %
+esperado (+0,1; −11,7 a +11,9; n = 115). El intervalo es demasiado ancho para decidir. En ocupaciones muy
+expuestas el uso de IA es menor de lo esperado (−6,3; −8,6 a −3,9; puesto 28), pero sufre la misma duda que 9.1.
+
+**Hallazgo exploratorio: qué coincide en las dos encuestas** (`results/ecv/coincidencia_encuestas.csv`, 16
+actividades comparables). Por debajo de lo esperado en ambas: nube (−11,7 y −4,8), correo (−4,0 y −4,8), trabajar en
+línea por requisito (−2,4 y −4,1), buscar trabajo (−5,4 y −1,8), trámites con el Estado (−2,5 y −2,1) y
+obtener información (−7,7 y −20,4). Por encima en ambas: video y entretenimiento (+6,1 y +13,1). Se contradicen IA,
+vender y banca: **se retira también la pista de "vender en línea"**.
+
+**9.4 Prueba que sigue, fijada ahora:** las seis actividades de arriba, en la ECV de años anteriores con las mismas
+preguntas, sin haberlos abierto. Una se confirma si la brecha es negativa y su intervalo excluye cero en
+todos los años disponibles. La afirmación central solo usará las que se confirmen.

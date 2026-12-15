@@ -1,0 +1,17 @@
+actividad,pais_24,pais_25,brecha_24,ee_24,puesto_24,brecha_25,ee_25,puesto_25,spearman_dep,coincide
+obtener información,28.008,37.016,-7.688,1.651,23,-20.408,1.863,33,0.38,debajo en ambas
+correo,59.806,50.155,-3.98,1.506,16,-4.818,1.852,16,0.724,debajo en ambas
+nube,32.959,14.47,-11.672,1.402,28,-4.762,0.903,28,0.433,debajo en ambas
+redes sociales,78.36,82.782,-1.027,1.325,22,4.176,0.613,9,0.482,
+comprar,25.655,21.632,-4.293,1.31,24,0.902,1.171,7,0.171,
+vender,5.946,6.222,-3.583,0.568,31,2.155,0.725,7,0.104,se contradicen
+banca,35.82,33.185,-4.601,1.379,21,7.261,2.049,3,0.323,se contradicen
+educación,34.701,21.74,-1.477,1.673,18,-2.979,0.962,22,-0.04,
+buscar trabajo,15.939,6.967,-5.385,1.269,29,-1.802,0.55,20,0.384,debajo en ambas
+trámites con el Estado,15.833,10.557,-2.461,1.068,23,-2.114,0.696,20,-0.063,debajo en ambas
+video y entretenimiento,55.307,43.721,6.084,1.813,11,13.056,2.198,4,0.649,encima en ambas
+opinar sobre productos,7.331,6.514,-4.899,0.617,32,-0.731,0.746,15,0.024,
+gestiones médicas,41.121,19.544,-0.031,1.772,10,-2.936,1.587,17,0.557,
+subir contenido,18.894,14.215,0.904,1.753,12,0.465,1.245,11,0.085,
+IA,17.56,8.486,5.675,1.25,3,-2.752,0.701,24,0.352,se contradicen
+trabajar en línea por requisito,20.525,11.574,-2.395,1.215,17,-4.104,0.913,30,0.315,debajo en ambas

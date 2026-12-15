@@ -123,12 +123,12 @@ def brechas(d, y, extra=(), exacto=False):
     """Observado menos esperado en cada departamento, con el modelo ajustado en los demás."""
     d = d.reset_index(drop=True)
     x, yv, w, dep = matriz(d, extra), d[y].to_numpy(float), d["w"].to_numpy(), d["dep"].to_numpy()
-    b0 = b.logit(x, yv, w); p0 = b.pred(x, b0); wn = w / w.mean()
+    b0 = b.logit(x, yv, w, it=300); p0 = b.pred(x, b0); wn = w / w.mean()
     h = {k: (x[dep == k] * (wn * p0 * (1 - p0))[dep == k][:, None]).T @ x[dep == k] for k in np.unique(dep)}
     r = np.full(x.shape[1], 1e-3); r[0] = 0; ht, filas = sum(h.values()) + np.diag(r), []
     for k in np.unique(dep):
         e = dep == k
-        bk = b.logit(x[~e], yv[~e], w[~e], b0) if exacto else \
+        bk = b.logit(x[~e], yv[~e], w[~e], it=300) if exacto else \
             b0 - np.linalg.solve(ht - h[k], x[e].T @ (wn[e] * (yv[e] - p0[e])))
         p = b.pred(x[e], bk)
         o, q = np.average(yv[e], weights=w[e]), np.average(p, weights=w[e])

@@ -1,0 +1,1056 @@
+dep,nombre,n,observado,esperado,brecha,ee,ic_inf,ic_sup,puesto,prueba
+5,Antioquia,6526,9.596,9.828,-0.232,0.665,-1.536,1.072,13,"9.1 PRINCIPAL uso de IA, 15-64"
+8,Atlántico,5541,6.767,9.514,-2.748,0.701,-4.121,-1.374,24,"9.1 PRINCIPAL uso de IA, 15-64"
+11,Bogotá,5197,14.438,12.863,1.575,1.285,-0.945,4.094,8,"9.1 PRINCIPAL uso de IA, 15-64"
+13,Bolívar,5838,7.284,6.236,1.049,0.78,-0.479,2.577,9,"9.1 PRINCIPAL uso de IA, 15-64"
+15,Boyacá,5226,6.407,7.718,-1.311,0.5,-2.292,-0.331,18,"9.1 PRINCIPAL uso de IA, 15-64"
+17,Caldas,4323,12.495,9.053,3.442,0.923,1.634,5.251,4,"9.1 PRINCIPAL uso de IA, 15-64"
+18,Caquetá,4368,1.541,4.932,-3.39,0.328,-4.034,-2.747,29,"9.1 PRINCIPAL uso de IA, 15-64"
+19,Cauca,5398,4.536,4.083,0.453,0.504,-0.536,1.442,11,"9.1 PRINCIPAL uso de IA, 15-64"
+20,Cesar,4380,3.966,6.539,-2.573,0.778,-4.097,-1.049,23,"9.1 PRINCIPAL uso de IA, 15-64"
+23,Córdoba,5078,2.102,5.057,-2.955,0.324,-3.591,-2.319,25,"9.1 PRINCIPAL uso de IA, 15-64"
+25,Cundinamarca,5985,4.715,8.243,-3.528,0.499,-4.506,-2.551,30,"9.1 PRINCIPAL uso de IA, 15-64"
+27,Chocó,4322,4.644,4.888,-0.244,0.586,-1.392,0.904,14,"9.1 PRINCIPAL uso de IA, 15-64"
+41,Huila,4578,2.887,5.927,-3.04,0.622,-4.258,-1.821,27,"9.1 PRINCIPAL uso de IA, 15-64"
+44,La Guajira,4909,1.548,4.11,-2.562,0.282,-3.115,-2.009,22,"9.1 PRINCIPAL uso de IA, 15-64"
+47,Magdalena,4580,3.159,5.589,-2.43,0.487,-3.385,-1.474,20,"9.1 PRINCIPAL uso de IA, 15-64"
+50,Meta,4974,6.443,7.606,-1.163,0.626,-2.391,0.064,16,"9.1 PRINCIPAL uso de IA, 15-64"
+52,Nariño,5095,5.449,5.234,0.216,0.491,-0.746,1.178,12,"9.1 PRINCIPAL uso de IA, 15-64"
+54,Norte de Santander,4721,8.303,6.618,1.685,0.71,0.293,3.077,7,"9.1 PRINCIPAL uso de IA, 15-64"
+63,Quindío,4373,7.78,8.248,-0.468,0.752,-1.941,1.005,15,"9.1 PRINCIPAL uso de IA, 15-64"
+66,Risaralda,4747,14.366,8.361,6.004,1.51,3.045,8.964,1,"9.1 PRINCIPAL uso de IA, 15-64"
+68,Santander,5741,11.053,9.047,2.006,0.89,0.263,3.75,5,"9.1 PRINCIPAL uso de IA, 15-64"
+70,Sucre,4879,2.922,5.474,-2.552,0.34,-3.218,-1.885,21,"9.1 PRINCIPAL uso de IA, 15-64"
+73,Tolima,4832,8.425,6.723,1.703,0.731,0.27,3.136,6,"9.1 PRINCIPAL uso de IA, 15-64"
+76,Valle del Cauca,5411,12.59,7.88,4.71,1.05,2.652,6.769,2,"9.1 PRINCIPAL uso de IA, 15-64"
+81,Arauca,4013,2.519,4.264,-1.745,0.372,-2.474,-1.016,19,"9.1 PRINCIPAL uso de IA, 15-64"
+85,Casanare,3950,1.748,6.28,-4.533,0.483,-5.479,-3.586,32,"9.1 PRINCIPAL uso de IA, 15-64"
+86,Putumayo,4632,8.323,4.727,3.597,0.78,2.067,5.126,3,"9.1 PRINCIPAL uso de IA, 15-64"
+88,San Andrés,1423,3.041,8.874,-5.833,0.52,-6.852,-4.814,33,"9.1 PRINCIPAL uso de IA, 15-64"
+91,Amazonas,3260,0.502,4.976,-4.474,0.389,-5.236,-3.713,31,"9.1 PRINCIPAL uso de IA, 15-64"
+94,Guainía,3710,1.131,4.102,-2.971,0.272,-3.504,-2.439,26,"9.1 PRINCIPAL uso de IA, 15-64"
+95,Guaviare,4155,6.283,5.756,0.526,0.493,-0.44,1.493,10,"9.1 PRINCIPAL uso de IA, 15-64"
+97,Vaupés,3103,0.886,3.944,-3.058,0.378,-3.8,-2.317,28,"9.1 PRINCIPAL uso de IA, 15-64"
+99,Vichada,3971,0.83,2.091,-1.261,0.285,-1.82,-0.702,17,"9.1 PRINCIPAL uso de IA, 15-64"
+5,Antioquia,6526,9.596,9.905,-0.309,0.668,-1.618,1.0,14,9.1 + asistencia escolar
+8,Atlántico,5541,6.767,9.464,-2.697,0.698,-4.064,-1.329,24,9.1 + asistencia escolar
+11,Bogotá,5197,14.438,12.867,1.572,1.282,-0.94,4.084,8,9.1 + asistencia escolar
+13,Bolívar,5838,7.284,6.154,1.13,0.782,-0.403,2.663,9,9.1 + asistencia escolar
+15,Boyacá,5226,6.407,7.701,-1.294,0.502,-2.279,-0.31,18,9.1 + asistencia escolar
+17,Caldas,4323,12.495,9.097,3.399,0.923,1.589,5.208,4,9.1 + asistencia escolar
+18,Caquetá,4368,1.541,4.945,-3.403,0.33,-4.051,-2.756,29,9.1 + asistencia escolar
+19,Cauca,5398,4.536,4.136,0.4,0.505,-0.59,1.39,10,9.1 + asistencia escolar
+20,Cesar,4380,3.966,6.588,-2.622,0.778,-4.147,-1.098,23,9.1 + asistencia escolar
+23,Córdoba,5078,2.102,5.042,-2.94,0.325,-3.577,-2.302,25,9.1 + asistencia escolar
+25,Cundinamarca,5985,4.715,8.276,-3.561,0.495,-4.532,-2.591,30,9.1 + asistencia escolar
+27,Chocó,4322,4.644,4.942,-0.298,0.59,-1.453,0.858,13,9.1 + asistencia escolar
+41,Huila,4578,2.887,5.963,-3.076,0.623,-4.297,-1.856,27,9.1 + asistencia escolar
+44,La Guajira,4909,1.548,4.15,-2.602,0.287,-3.164,-2.04,22,9.1 + asistencia escolar
+47,Magdalena,4580,3.159,5.613,-2.454,0.487,-3.408,-1.5,20,9.1 + asistencia escolar
+50,Meta,4974,6.443,7.637,-1.194,0.624,-2.417,0.029,16,9.1 + asistencia escolar
+52,Nariño,5095,5.449,5.248,0.201,0.487,-0.754,1.156,12,9.1 + asistencia escolar
+54,Norte de Santander,4721,8.303,6.61,1.694,0.709,0.303,3.084,6,9.1 + asistencia escolar
+63,Quindío,4373,7.78,8.253,-0.472,0.743,-1.928,0.984,15,9.1 + asistencia escolar
+66,Risaralda,4747,14.366,8.332,6.034,1.523,3.049,9.018,1,9.1 + asistencia escolar
+68,Santander,5741,11.053,9.08,1.973,0.898,0.213,3.732,5,9.1 + asistencia escolar
+70,Sucre,4879,2.922,5.492,-2.57,0.344,-3.244,-1.897,21,9.1 + asistencia escolar
+73,Tolima,4832,8.425,6.747,1.678,0.727,0.253,3.103,7,9.1 + asistencia escolar
+76,Valle del Cauca,5411,12.59,7.855,4.735,1.059,2.659,6.811,2,9.1 + asistencia escolar
+81,Arauca,4013,2.519,4.264,-1.745,0.372,-2.474,-1.016,19,9.1 + asistencia escolar
+85,Casanare,3950,1.748,6.32,-4.572,0.483,-5.519,-3.626,32,9.1 + asistencia escolar
+86,Putumayo,4632,8.323,4.758,3.565,0.78,2.037,5.093,3,9.1 + asistencia escolar
+88,San Andrés,1423,3.041,8.825,-5.784,0.521,-6.805,-4.762,33,9.1 + asistencia escolar
+91,Amazonas,3260,0.502,4.998,-4.496,0.386,-5.253,-3.739,31,9.1 + asistencia escolar
+94,Guainía,3710,1.131,4.135,-3.004,0.272,-3.537,-2.471,26,9.1 + asistencia escolar
+95,Guaviare,4155,6.283,5.901,0.381,0.495,-0.589,1.351,11,9.1 + asistencia escolar
+97,Vaupés,3103,0.886,4.011,-3.126,0.39,-3.889,-2.362,28,9.1 + asistencia escolar
+99,Vichada,3971,0.83,2.097,-1.267,0.285,-1.825,-0.709,17,9.1 + asistencia escolar
+5,Antioquia,5779,7.589,7.816,-0.227,0.657,-1.515,1.061,12,9.1 solo quienes no estudian
+8,Atlántico,4787,5.061,7.685,-2.625,0.627,-3.854,-1.396,28,9.1 solo quienes no estudian
+11,Bogotá,4542,13.05,11.451,1.6,1.24,-0.83,4.029,6,9.1 solo quienes no estudian
+13,Bolívar,5182,6.611,4.563,2.048,0.757,0.563,3.532,5,9.1 solo quienes no estudian
+15,Boyacá,4504,4.43,5.728,-1.298,0.471,-2.222,-0.374,19,9.1 solo quienes no estudian
+17,Caldas,3834,10.181,7.288,2.893,0.88,1.169,4.617,3,9.1 solo quienes no estudian
+18,Caquetá,3962,1.185,3.627,-2.442,0.283,-2.996,-1.888,27,9.1 solo quienes no estudian
+19,Cauca,4702,3.351,2.893,0.458,0.383,-0.292,1.208,11,9.1 solo quienes no estudian
+20,Cesar,3819,3.097,4.907,-1.811,0.631,-3.047,-0.574,20,9.1 solo quienes no estudian
+23,Córdoba,4430,1.102,3.882,-2.78,0.283,-3.334,-2.225,29,9.1 solo quienes no estudian
+25,Cundinamarca,5284,3.501,6.401,-2.9,0.376,-3.637,-2.162,30,9.1 solo quienes no estudian
+27,Chocó,3595,2.76,3.194,-0.434,0.461,-1.338,0.471,15,9.1 solo quienes no estudian
+41,Huila,4117,2.262,4.345,-2.083,0.541,-3.144,-1.022,22,9.1 solo quienes no estudian
+44,La Guajira,4118,0.811,2.894,-2.083,0.252,-2.578,-1.588,21,9.1 solo quienes no estudian
+47,Magdalena,3967,1.688,4.03,-2.342,0.421,-3.166,-1.517,26,9.1 solo quienes no estudian
+50,Meta,4423,4.66,5.675,-1.015,0.506,-2.007,-0.023,16,9.1 solo quienes no estudian
+52,Nariño,4481,3.477,3.901,-0.424,0.323,-1.056,0.209,14,9.1 solo quienes no estudian
+54,Norte de Santander,4169,5.744,5.099,0.645,0.671,-0.671,1.961,8,9.1 solo quienes no estudian
+63,Quindío,3939,6.159,6.546,-0.386,0.722,-1.802,1.029,13,9.1 solo quienes no estudian
+66,Risaralda,4223,12.63,6.966,5.664,1.605,2.518,8.811,1,9.1 solo quienes no estudian
+68,Santander,5083,8.152,7.151,1.001,0.891,-0.747,2.748,7,9.1 solo quienes no estudian
+70,Sucre,4282,1.745,4.053,-2.308,0.289,-2.875,-1.741,25,9.1 solo quienes no estudian
+73,Tolima,4285,5.756,5.188,0.568,0.573,-0.556,1.692,10,9.1 solo quienes no estudian
+76,Valle del Cauca,4793,10.774,6.444,4.33,0.984,2.401,6.258,2,9.1 solo quienes no estudian
+81,Arauca,3668,2.215,3.36,-1.145,0.39,-1.909,-0.38,18,9.1 solo quienes no estudian
+85,Casanare,3458,1.102,4.838,-3.736,0.368,-4.458,-3.014,32,9.1 solo quienes no estudian
+86,Putumayo,4135,6.183,3.667,2.516,0.69,1.162,3.869,4,9.1 solo quienes no estudian
+88,San Andrés,1327,2.622,8.047,-5.425,0.537,-6.478,-4.372,33,9.1 solo quienes no estudian
+91,Amazonas,2847,0.477,4.012,-3.535,0.443,-4.404,-2.666,31,9.1 solo quienes no estudian
+94,Guainía,3181,0.84,3.125,-2.285,0.248,-2.771,-1.799,24,9.1 solo quienes no estudian
+95,Guaviare,3614,4.975,4.353,0.622,0.468,-0.296,1.539,9,9.1 solo quienes no estudian
+97,Vaupés,2659,0.852,2.953,-2.101,0.314,-2.716,-1.486,23,9.1 solo quienes no estudian
+99,Vichada,3647,0.353,1.43,-1.078,0.116,-1.304,-0.851,17,9.1 solo quienes no estudian
+5,Antioquia,6526,9.596,9.792,-0.196,0.659,-1.488,1.096,14,9.1 + usa internet
+8,Atlántico,5541,6.767,9.557,-2.79,0.693,-4.149,-1.431,26,9.1 + usa internet
+11,Bogotá,5197,14.438,12.665,1.774,1.274,-0.723,4.27,6,9.1 + usa internet
+13,Bolívar,5838,7.284,6.273,1.012,0.78,-0.517,2.541,9,9.1 + usa internet
+15,Boyacá,5226,6.407,7.792,-1.386,0.503,-2.372,-0.4,18,9.1 + usa internet
+17,Caldas,4323,12.495,9.111,3.384,0.923,1.575,5.194,4,9.1 + usa internet
+18,Caquetá,4368,1.541,4.987,-3.446,0.331,-4.095,-2.797,29,9.1 + usa internet
+19,Cauca,5398,4.536,4.147,0.389,0.501,-0.592,1.371,11,9.1 + usa internet
+20,Cesar,4380,3.966,6.636,-2.67,0.778,-4.195,-1.146,24,9.1 + usa internet
+23,Córdoba,5078,2.102,5.061,-2.959,0.327,-3.6,-2.317,27,9.1 + usa internet
+25,Cundinamarca,5985,4.715,8.335,-3.62,0.5,-4.6,-2.64,30,9.1 + usa internet
+27,Chocó,4322,4.644,4.764,-0.12,0.599,-1.294,1.055,13,9.1 + usa internet
+41,Huila,4578,2.887,6.009,-3.121,0.621,-4.339,-1.903,28,9.1 + usa internet
+44,La Guajira,4909,1.548,4.132,-2.584,0.284,-3.141,-2.027,21,9.1 + usa internet
+47,Magdalena,4580,3.159,5.652,-2.493,0.486,-3.445,-1.54,20,9.1 + usa internet
+50,Meta,4974,6.443,7.437,-0.993,0.624,-2.217,0.231,17,9.1 + usa internet
+52,Nariño,5095,5.449,5.287,0.163,0.491,-0.801,1.126,12,9.1 + usa internet
+54,Norte de Santander,4721,8.303,6.732,1.572,0.71,0.181,2.963,8,9.1 + usa internet
+63,Quindío,4373,7.78,8.309,-0.528,0.754,-2.007,0.95,15,9.1 + usa internet
+66,Risaralda,4747,14.366,8.475,5.89,1.509,2.933,8.848,1,9.1 + usa internet
+68,Santander,5741,11.053,9.156,1.897,0.891,0.152,3.643,5,9.1 + usa internet
+70,Sucre,4879,2.922,5.528,-2.605,0.34,-3.272,-1.939,22,9.1 + usa internet
+73,Tolima,4832,8.425,6.818,1.608,0.728,0.18,3.035,7,9.1 + usa internet
+76,Valle del Cauca,5411,12.59,8.045,4.545,1.05,2.487,6.603,2,9.1 + usa internet
+81,Arauca,4013,2.519,4.291,-1.772,0.373,-2.502,-1.042,19,9.1 + usa internet
+85,Casanare,3950,1.748,6.185,-4.437,0.474,-5.367,-3.508,32,9.1 + usa internet
+86,Putumayo,4632,8.323,4.813,3.51,0.777,1.987,5.034,3,9.1 + usa internet
+88,San Andrés,1423,3.041,9.013,-5.972,0.52,-6.992,-4.952,33,9.1 + usa internet
+91,Amazonas,3260,0.502,4.726,-4.224,0.444,-5.095,-3.354,31,9.1 + usa internet
+94,Guainía,3710,1.131,3.911,-2.78,0.271,-3.311,-2.249,25,9.1 + usa internet
+95,Guaviare,4155,6.283,5.651,0.631,0.497,-0.344,1.606,10,9.1 + usa internet
+97,Vaupés,3103,0.886,3.522,-2.636,0.357,-3.335,-1.937,23,9.1 + usa internet
+99,Vichada,3971,0.83,1.62,-0.79,0.282,-1.343,-0.237,16,9.1 + usa internet
+5,Antioquia,1405,15.231,13.879,1.352,1.406,-1.403,4.108,8,9.1 15-24
+8,Atlántico,1352,12.401,14.74,-2.339,1.669,-5.611,0.933,18,9.1 15-24
+11,Bogotá,989,16.571,17.122,-0.551,2.178,-4.82,3.717,13,9.1 15-24
+13,Bolívar,1261,7.949,10.857,-2.908,1.069,-5.002,-0.813,19,9.1 15-24
+15,Boyacá,1085,10.275,11.885,-1.611,1.037,-3.642,0.421,16,9.1 15-24
+17,Caldas,839,18.97,13.249,5.721,1.732,2.325,9.116,4,9.1 15-24
+18,Caquetá,957,1.868,7.903,-6.035,0.566,-7.144,-4.927,30,9.1 15-24
+19,Cauca,1162,7.052,6.506,0.546,1.167,-1.742,2.834,9,9.1 15-24
+20,Cesar,1075,5.569,9.799,-4.23,1.313,-6.803,-1.658,25,9.1 15-24
+23,Córdoba,1235,4.731,7.852,-3.121,0.729,-4.55,-1.692,20,9.1 15-24
+25,Cundinamarca,1085,7.012,12.765,-5.752,1.221,-8.146,-3.358,28,9.1 15-24
+27,Chocó,1231,6.939,7.499,-0.561,1.434,-3.371,2.25,14,9.1 15-24
+41,Huila,977,2.98,8.671,-5.69,0.984,-7.619,-3.762,27,9.1 15-24
+44,La Guajira,1420,2.678,6.43,-3.752,0.551,-4.833,-2.672,21,9.1 15-24
+47,Magdalena,1170,7.421,9.437,-2.016,1.119,-4.209,0.177,17,9.1 15-24
+50,Meta,1111,11.675,11.61,0.066,1.591,-3.053,3.184,11,9.1 15-24
+52,Nariño,1116,7.843,7.661,0.182,1.055,-1.885,2.249,10,9.1 15-24
+54,Norte de Santander,1102,14.135,10.088,4.047,1.351,1.399,6.695,7,9.1 15-24
+63,Quindío,771,8.925,13.112,-4.188,1.267,-6.672,-1.703,23,9.1 15-24
+66,Risaralda,948,21.916,12.414,9.502,2.748,4.115,14.888,1,9.1 15-24
+68,Santander,1139,18.599,14.002,4.597,1.42,1.814,7.38,6,9.1 15-24
+70,Sucre,1146,4.741,8.932,-4.191,0.709,-5.58,-2.802,24,9.1 15-24
+73,Tolima,979,14.913,10.217,4.696,1.818,1.133,8.258,5,9.1 15-24
+76,Valle del Cauca,1036,19.481,11.467,8.014,2.317,3.472,12.556,2,9.1 15-24
+81,Arauca,862,3.057,7.006,-3.949,0.725,-5.37,-2.528,22,9.1 15-24
+85,Casanare,838,3.173,9.867,-6.694,1.065,-8.782,-4.606,32,9.1 15-24
+86,Putumayo,1002,13.819,6.664,7.154,1.5,4.215,10.093,3,9.1 15-24
+88,San Andrés,203,5.503,13.228,-7.725,1.403,-10.474,-4.976,33,9.1 15-24
+91,Amazonas,789,0.322,6.713,-6.39,0.334,-7.045,-5.736,31,9.1 15-24
+94,Guainía,1007,1.174,6.038,-4.864,0.371,-5.592,-4.136,26,9.1 15-24
+95,Guaviare,905,7.977,8.348,-0.371,1.068,-2.465,1.723,12,9.1 15-24
+97,Vaupés,735,0.439,6.39,-5.951,0.601,-7.129,-4.772,29,9.1 15-24
+99,Vichada,1040,1.582,3.189,-1.607,0.643,-2.867,-0.347,15,9.1 15-24
+5,Antioquia,5121,7.992,8.686,-0.695,0.789,-2.241,0.852,15,9.1 25-64
+8,Atlántico,4189,5.011,7.862,-2.851,0.678,-4.179,-1.523,28,9.1 25-64
+11,Bogotá,4208,13.956,11.987,1.969,1.269,-0.519,4.457,6,9.1 25-64
+13,Bolívar,4577,7.066,4.715,2.351,0.783,0.815,3.886,4,9.1 25-64
+15,Boyacá,4141,5.285,6.487,-1.202,0.489,-2.159,-0.244,18,9.1 25-64
+17,Caldas,3484,10.838,7.929,2.908,0.897,1.151,4.666,3,9.1 25-64
+18,Caquetá,3411,1.437,3.977,-2.54,0.339,-3.204,-1.876,26,9.1 25-64
+19,Cauca,4236,3.767,3.341,0.426,0.441,-0.438,1.289,12,9.1 25-64
+20,Cesar,3305,3.386,5.39,-2.005,0.732,-3.439,-0.57,20,9.1 25-64
+23,Córdoba,3843,1.197,4.103,-2.907,0.32,-3.533,-2.28,29,9.1 25-64
+25,Cundinamarca,4900,4.067,7.002,-2.934,0.443,-3.802,-2.067,30,9.1 25-64
+27,Chocó,3091,3.71,3.891,-0.181,0.539,-1.238,0.876,14,9.1 25-64
+41,Huila,3601,2.856,5.077,-2.22,0.612,-3.419,-1.021,23,9.1 25-64
+44,La Guajira,3489,1.089,3.272,-2.182,0.326,-2.821,-1.544,22,9.1 25-64
+47,Magdalena,3410,1.653,4.214,-2.562,0.395,-3.336,-1.788,27,9.1 25-64
+50,Meta,3863,4.824,6.347,-1.523,0.514,-2.53,-0.516,19,9.1 25-64
+52,Nariño,3979,4.711,4.506,0.205,0.437,-0.651,1.061,13,9.1 25-64
+54,Norte de Santander,3619,6.565,5.527,1.038,0.761,-0.453,2.53,8,9.1 25-64
+63,Quindío,3602,7.502,7.034,0.468,0.781,-1.063,2.0,11,9.1 25-64
+66,Risaralda,3799,12.415,7.277,5.138,1.344,2.503,7.773,1,9.1 25-64
+68,Santander,4602,9.012,7.61,1.402,0.883,-0.329,3.132,7,9.1 25-64
+70,Sucre,3733,2.323,4.378,-2.055,0.323,-2.689,-1.421,21,9.1 25-64
+73,Tolima,3853,6.525,5.676,0.85,0.61,-0.346,2.045,9,9.1 25-64
+76,Valle del Cauca,4375,10.571,6.907,3.664,0.974,1.754,5.574,2,9.1 25-64
+81,Arauca,3151,2.362,3.472,-1.11,0.434,-1.96,-0.26,16,9.1 25-64
+85,Casanare,3112,1.284,5.086,-3.802,0.414,-4.614,-2.991,31,9.1 25-64
+86,Putumayo,3630,6.303,4.093,2.21,0.703,0.833,3.587,5,9.1 25-64
+88,San Andrés,1220,2.477,7.607,-5.131,0.548,-6.205,-4.057,33,9.1 25-64
+91,Amazonas,2471,0.567,4.407,-3.84,0.524,-4.867,-2.812,32,9.1 25-64
+94,Guainía,2703,1.115,3.515,-2.4,0.303,-2.994,-1.805,25,9.1 25-64
+95,Guaviare,3250,5.746,4.948,0.798,0.535,-0.251,1.847,10,9.1 25-64
+97,Vaupés,2368,1.027,3.336,-2.308,0.365,-3.023,-1.593,24,9.1 25-64
+99,Vichada,2931,0.446,1.562,-1.116,0.166,-1.442,-0.79,17,9.1 25-64
+5,Antioquia,273,64.072,62.031,2.041,4.692,-7.155,11.237,14,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+8,Atlántico,115,66.473,66.353,0.12,6.021,-11.68,11.921,15,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+11,Bogotá,332,79.298,59.057,20.241,3.175,14.018,26.464,2,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+13,Bolívar,212,47.101,63.198,-16.097,4.223,-24.374,-7.82,28,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+15,Boyacá,172,70.048,64.929,5.119,5.018,-4.717,14.955,11,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+17,Caldas,254,46.268,60.059,-13.791,4.155,-21.935,-5.648,26,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+18,Caquetá,30,53.315,65.408,-12.093,10.901,-33.46,9.274,25,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+19,Cauca,131,44.165,53.817,-9.653,5.073,-19.596,0.29,24,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+20,Cesar,85,23.62,54.21,-30.59,5.704,-41.769,-19.411,32,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+23,Córdoba,35,48.336,52.869,-4.533,8.493,-21.18,12.113,21,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+25,Cundinamarca,135,52.014,56.138,-4.124,5.557,-15.015,6.767,20,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+27,Chocó,80,28.122,59.263,-31.141,5.149,-41.232,-21.05,33,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+41,Huila,55,72.304,55.439,16.866,8.046,1.095,32.636,5,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+44,La Guajira,27,51.5,58.797,-7.297,12.369,-31.542,16.947,23,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+47,Magdalena,45,59.187,62.64,-3.453,10.133,-23.313,16.407,17,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+50,Meta,112,82.789,57.417,25.372,3.823,17.879,32.865,1,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+52,Nariño,131,46.465,64.276,-17.811,4.916,-27.447,-8.176,29,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+54,Norte de Santander,139,56.065,62.67,-6.605,5.523,-17.43,4.22,22,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+63,Quindío,162,49.544,67.428,-17.883,6.091,-29.823,-5.944,30,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+66,Risaralda,286,70.922,59.89,11.033,3.533,4.108,17.957,6,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+68,Santander,204,60.168,63.731,-3.564,4.834,-13.039,5.912,18,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+70,Sucre,49,67.762,63.873,3.888,6.603,-9.054,16.831,12,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+73,Tolima,140,61.638,59.596,2.042,4.714,-7.198,11.282,13,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+76,Valle del Cauca,274,46.785,60.801,-14.016,3.996,-21.847,-6.184,27,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+81,Arauca,56,57.446,52.285,5.161,7.791,-10.109,20.431,10,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+85,Casanare,37,49.343,53.28,-3.937,8.427,-20.453,12.58,19,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+86,Putumayo,169,57.779,50.617,7.162,4.318,-1.3,15.625,8,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+88,San Andrés,31,82.016,63.647,18.368,7.586,3.501,33.236,3,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+91,Amazonas,15,61.075,53.04,8.035,25.248,-41.451,57.521,7,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+94,Guainía,30,60.871,63.943,-3.072,9.576,-21.841,15.697,16,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+95,Guaviare,141,62.411,55.879,6.532,4.378,-2.049,15.112,9,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+97,Vaupés,44,77.441,60.515,16.926,10.5,-3.654,37.505,4,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+99,Vichada,23,16.876,46.718,-29.842,7.741,-45.015,-14.669,31,9.2 PRINCIPAL vende o trabaja en línea | usa IA
+5,Antioquia,3875,9.791,9.779,0.012,0.841,-1.636,1.661,12,"9.2 uso de IA, ocupados que no estudian"
+8,Atlántico,3197,5.969,9.425,-3.456,0.8,-5.024,-1.887,29,"9.2 uso de IA, ocupados que no estudian"
+11,Bogotá,3264,15.329,13.949,1.38,1.445,-1.452,4.213,6,"9.2 uso de IA, ocupados que no estudian"
+13,Bolívar,3318,9.155,5.967,3.188,1.013,1.203,5.174,3,"9.2 uso de IA, ocupados que no estudian"
+15,Boyacá,3255,5.391,6.996,-1.605,0.605,-2.79,-0.42,17,"9.2 uso de IA, ocupados que no estudian"
+17,Caldas,2637,12.166,9.312,2.854,1.129,0.641,5.066,4,"9.2 uso de IA, ocupados que no estudian"
+18,Caquetá,2520,1.575,4.749,-3.174,0.388,-3.935,-2.414,27,"9.2 uso de IA, ocupados que no estudian"
+19,Cauca,3384,4.092,3.433,0.659,0.492,-0.305,1.623,10,"9.2 uso de IA, ocupados que no estudian"
+20,Cesar,2549,3.55,5.851,-2.301,0.782,-3.833,-0.768,20,"9.2 uso de IA, ocupados que no estudian"
+23,Córdoba,2806,1.136,4.899,-3.762,0.367,-4.482,-3.042,30,"9.2 uso de IA, ocupados que no estudian"
+25,Cundinamarca,3725,4.433,7.7,-3.267,0.478,-4.204,-2.33,28,"9.2 uso de IA, ocupados que no estudian"
+27,Chocó,2285,3.317,4.044,-0.727,0.54,-1.784,0.331,15,"9.2 uso de IA, ocupados que no estudian"
+41,Huila,2823,3.004,5.448,-2.445,0.698,-3.812,-1.077,22,"9.2 uso de IA, ocupados que no estudian"
+44,La Guajira,2975,0.935,3.276,-2.342,0.324,-2.977,-1.706,21,"9.2 uso de IA, ocupados que no estudian"
+47,Magdalena,2487,1.967,5.127,-3.16,0.499,-4.138,-2.182,26,"9.2 uso de IA, ocupados que no estudian"
+50,Meta,3094,5.439,6.785,-1.346,0.598,-2.518,-0.175,16,"9.2 uso de IA, ocupados que no estudian"
+52,Nariño,3376,4.257,4.585,-0.328,0.405,-1.123,0.466,14,"9.2 uso de IA, ocupados que no estudian"
+54,Norte de Santander,2726,7.442,6.409,1.033,0.982,-0.891,2.957,8,"9.2 uso de IA, ocupados que no estudian"
+63,Quindío,2744,7.929,8.184,-0.255,0.958,-2.133,1.622,13,"9.2 uso de IA, ocupados que no estudian"
+66,Risaralda,2874,15.61,8.989,6.62,1.766,3.159,10.081,1,"9.2 uso de IA, ocupados que no estudian"
+68,Santander,3619,9.887,8.732,1.155,1.295,-1.383,3.694,7,"9.2 uso de IA, ocupados que no estudian"
+70,Sucre,2733,2.482,5.162,-2.68,0.42,-3.503,-1.857,23,"9.2 uso de IA, ocupados que no estudian"
+73,Tolima,2907,6.852,6.427,0.424,0.696,-0.94,1.789,11,"9.2 uso de IA, ocupados que no estudian"
+76,Valle del Cauca,3285,13.655,8.107,5.548,1.234,3.129,7.967,2,"9.2 uso de IA, ocupados que no estudian"
+81,Arauca,2336,2.48,4.26,-1.78,0.525,-2.809,-0.751,19,"9.2 uso de IA, ocupados que no estudian"
+85,Casanare,2226,1.501,6.129,-4.628,0.484,-5.576,-3.68,32,"9.2 uso de IA, ocupados que no estudian"
+86,Putumayo,3155,6.849,4.204,2.644,0.817,1.044,4.245,5,"9.2 uso de IA, ocupados que no estudian"
+88,San Andrés,1061,3.183,9.116,-5.934,0.648,-7.203,-4.664,33,"9.2 uso de IA, ocupados que no estudian"
+91,Amazonas,1926,0.714,5.232,-4.518,0.606,-5.706,-3.33,31,"9.2 uso de IA, ocupados que no estudian"
+94,Guainía,2208,1.094,3.963,-2.869,0.362,-3.579,-2.16,25,"9.2 uso de IA, ocupados que no estudian"
+95,Guaviare,2620,6.023,5.314,0.709,0.57,-0.409,1.827,9,"9.2 uso de IA, ocupados que no estudian"
+97,Vaupés,1761,1.293,4.123,-2.83,0.462,-3.735,-1.925,24,"9.2 uso de IA, ocupados que no estudian"
+99,Vichada,2145,0.438,2.052,-1.614,0.164,-1.935,-1.294,18,"9.2 uso de IA, ocupados que no estudian"
+5,Antioquia,842,15.265,15.114,0.151,1.392,-2.577,2.879,13,"9.2 uso de IA, ocupaciones de exposición alta"
+8,Atlántico,752,6.906,13.172,-6.266,1.182,-8.583,-3.95,28,"9.2 uso de IA, ocupaciones de exposición alta"
+11,Bogotá,986,19.019,16.719,2.301,1.921,-1.465,6.066,8,"9.2 uso de IA, ocupaciones de exposición alta"
+13,Bolívar,694,13.653,9.345,4.307,1.616,1.14,7.475,3,"9.2 uso de IA, ocupaciones de exposición alta"
+15,Boyacá,674,11.902,12.063,-0.161,1.653,-3.401,3.079,14,"9.2 uso de IA, ocupaciones de exposición alta"
+17,Caldas,573,15.298,13.128,2.17,2.037,-1.823,6.163,9,"9.2 uso de IA, ocupaciones de exposición alta"
+18,Caquetá,414,3.529,9.675,-6.146,1.014,-8.134,-4.158,27,"9.2 uso de IA, ocupaciones de exposición alta"
+19,Cauca,554,8.774,7.773,1.001,1.231,-1.411,3.414,11,"9.2 uso de IA, ocupaciones de exposición alta"
+20,Cesar,490,5.254,9.597,-4.342,1.376,-7.039,-1.646,19,"9.2 uso de IA, ocupaciones de exposición alta"
+23,Córdoba,579,1.707,10.041,-8.334,0.797,-9.896,-6.772,32,"9.2 uso de IA, ocupaciones de exposición alta"
+25,Cundinamarca,904,7.195,12.49,-5.295,0.961,-7.178,-3.411,22,"9.2 uso de IA, ocupaciones de exposición alta"
+27,Chocó,326,5.247,7.975,-2.728,1.385,-5.442,-0.014,16,"9.2 uso de IA, ocupaciones de exposición alta"
+41,Huila,486,6.47,10.822,-4.353,1.707,-7.699,-1.007,21,"9.2 uso de IA, ocupaciones de exposición alta"
+44,La Guajira,400,1.645,5.991,-4.346,0.714,-5.745,-2.946,20,"9.2 uso de IA, ocupaciones de exposición alta"
+47,Magdalena,443,2.542,9.526,-6.983,1.191,-9.316,-4.65,29,"9.2 uso de IA, ocupaciones de exposición alta"
+50,Meta,649,7.244,10.949,-3.705,1.239,-6.134,-1.276,17,"9.2 uso de IA, ocupaciones de exposición alta"
+52,Nariño,645,9.324,9.768,-0.444,1.276,-2.946,2.058,15,"9.2 uso de IA, ocupaciones de exposición alta"
+54,Norte de Santander,544,14.684,11.058,3.627,2.124,-0.535,7.789,5,"9.2 uso de IA, ocupaciones de exposición alta"
+63,Quindío,584,12.852,12.035,0.817,2.075,-3.25,4.884,12,"9.2 uso de IA, ocupaciones de exposición alta"
+66,Risaralda,676,22.09,13.078,9.012,1.986,5.12,12.904,1,"9.2 uso de IA, ocupaciones de exposición alta"
+68,Santander,777,16.172,13.808,2.364,2.29,-2.124,6.851,7,"9.2 uso de IA, ocupaciones de exposición alta"
+70,Sucre,520,6.131,9.868,-3.736,1.304,-6.292,-1.181,18,"9.2 uso de IA, ocupaciones de exposición alta"
+73,Tolima,599,12.18,10.591,1.589,1.865,-2.065,5.244,10,"9.2 uso de IA, ocupaciones de exposición alta"
+76,Valle del Cauca,854,17.434,10.88,6.554,1.861,2.907,10.202,2,"9.2 uso de IA, ocupaciones de exposición alta"
+81,Arauca,357,3.754,9.79,-6.036,1.388,-8.756,-3.316,25,"9.2 uso de IA, ocupaciones de exposición alta"
+85,Casanare,451,1.238,8.944,-7.706,0.726,-9.129,-6.284,30,"9.2 uso de IA, ocupaciones de exposición alta"
+86,Putumayo,616,11.951,8.228,3.724,2.224,-0.635,8.083,4,"9.2 uso de IA, ocupaciones de exposición alta"
+88,San Andrés,356,4.807,12.675,-7.867,1.332,-10.478,-5.257,31,"9.2 uso de IA, ocupaciones de exposición alta"
+91,Amazonas,465,0.334,8.943,-8.609,0.672,-9.927,-7.291,33,"9.2 uso de IA, ocupaciones de exposición alta"
+94,Guainía,451,2.781,8.637,-5.856,0.725,-7.276,-4.436,23,"9.2 uso de IA, ocupaciones de exposición alta"
+95,Guaviare,517,12.647,9.257,3.39,1.568,0.317,6.463,6,"9.2 uso de IA, ocupaciones de exposición alta"
+97,Vaupés,389,2.909,9.054,-6.145,1.358,-8.807,-3.483,26,"9.2 uso de IA, ocupaciones de exposición alta"
+99,Vichada,401,1.405,7.268,-5.862,0.731,-7.294,-4.43,24,"9.2 uso de IA, ocupaciones de exposición alta"
+5,Antioquia,2550,4.063,5.186,-1.122,0.592,-2.282,0.038,20,"9.2 uso de IA, ocupaciones de exposición baja"
+8,Atlántico,1929,4.198,5.551,-1.353,0.783,-2.888,0.182,21,"9.2 uso de IA, ocupaciones de exposición baja"
+11,Bogotá,1725,8.307,7.717,0.59,1.196,-1.753,2.934,8,"9.2 uso de IA, ocupaciones de exposición baja"
+13,Bolívar,2137,5.711,3.385,2.325,0.881,0.599,4.051,4,"9.2 uso de IA, ocupaciones de exposición baja"
+15,Boyacá,2261,2.152,3.861,-1.71,0.381,-2.455,-0.964,26,"9.2 uso de IA, ocupaciones de exposición baja"
+17,Caldas,1737,8.023,4.93,3.093,0.884,1.361,4.825,3,"9.2 uso de IA, ocupaciones de exposición baja"
+18,Caquetá,1785,0.528,2.429,-1.901,0.247,-2.384,-1.417,29,"9.2 uso de IA, ocupaciones de exposición baja"
+19,Cauca,2558,2.686,1.869,0.817,0.496,-0.156,1.79,7,"9.2 uso de IA, ocupaciones de exposición baja"
+20,Cesar,1742,2.309,3.311,-1.002,0.6,-2.177,0.174,19,"9.2 uso de IA, ocupaciones de exposición baja"
+23,Córdoba,1874,0.8,2.594,-1.794,0.257,-2.298,-1.291,28,"9.2 uso de IA, ocupaciones de exposición baja"
+25,Cundinamarca,2347,2.43,4.153,-1.723,0.482,-2.667,-0.779,27,"9.2 uso de IA, ocupaciones de exposición baja"
+27,Chocó,1757,1.919,2.294,-0.375,0.397,-1.153,0.402,11,"9.2 uso de IA, ocupaciones de exposición baja"
+41,Huila,2115,2.03,2.872,-0.842,0.663,-2.142,0.458,18,"9.2 uso de IA, ocupaciones de exposición baja"
+44,La Guajira,2145,0.481,2.037,-1.556,0.234,-2.015,-1.097,24,"9.2 uso de IA, ocupaciones de exposición baja"
+47,Magdalena,1653,1.345,3.012,-1.667,0.431,-2.511,-0.823,25,"9.2 uso de IA, ocupaciones de exposición baja"
+50,Meta,2056,3.551,4.061,-0.509,0.595,-1.675,0.656,13,"9.2 uso de IA, ocupaciones de exposición baja"
+52,Nariño,2448,1.758,2.282,-0.523,0.3,-1.111,0.064,14,"9.2 uso de IA, ocupaciones de exposición baja"
+54,Norte de Santander,1881,3.561,3.426,0.134,0.836,-1.505,1.774,9,"9.2 uso de IA, ocupaciones de exposición baja"
+63,Quindío,1786,4.289,4.941,-0.653,0.783,-2.188,0.883,15,"9.2 uso de IA, ocupaciones de exposición baja"
+66,Risaralda,1838,10.07,5.01,5.059,2.195,0.757,9.362,1,"9.2 uso de IA, ocupaciones de exposición baja"
+68,Santander,2389,5.667,4.537,1.13,1.371,-1.557,3.816,6,"9.2 uso de IA, ocupaciones de exposición baja"
+70,Sucre,1857,1.091,3.203,-2.111,0.296,-2.69,-1.532,30,"9.2 uso de IA, ocupaciones de exposición baja"
+73,Tolima,2020,3.426,3.346,0.08,0.552,-1.001,1.161,10,"9.2 uso de IA, ocupaciones de exposición baja"
+76,Valle del Cauca,2004,8.423,4.606,3.816,1.191,1.481,6.152,2,"9.2 uso de IA, ocupaciones de exposición baja"
+81,Arauca,1751,1.779,2.463,-0.684,0.376,-1.421,0.053,16,"9.2 uso de IA, ocupaciones de exposición baja"
+85,Casanare,1387,1.487,3.758,-2.27,0.449,-3.151,-1.389,32,"9.2 uso de IA, ocupaciones de exposición baja"
+86,Putumayo,2263,4.644,2.486,2.158,0.747,0.693,3.623,5,"9.2 uso de IA, ocupaciones de exposición baja"
+88,San Andrés,474,2.144,6.193,-4.049,0.722,-5.463,-2.634,33,"9.2 uso de IA, ocupaciones de exposición baja"
+91,Amazonas,1227,0.888,3.144,-2.256,0.474,-3.185,-1.327,31,"9.2 uso de IA, ocupaciones de exposición baja"
+94,Guainía,1514,0.465,2.005,-1.54,0.268,-2.064,-1.015,23,"9.2 uso de IA, ocupaciones de exposición baja"
+95,Guaviare,1616,2.955,3.46,-0.505,0.455,-1.397,0.388,12,"9.2 uso de IA, ocupaciones de exposición baja"
+97,Vaupés,1098,0.559,1.991,-1.432,0.27,-1.961,-0.902,22,"9.2 uso de IA, ocupaciones de exposición baja"
+99,Vichada,1572,0.233,1.004,-0.771,0.104,-0.974,-0.568,17,"9.2 uso de IA, ocupaciones de exposición baja"
+5,Antioquia,3875,12.699,9.236,3.463,0.789,1.916,5.01,5,"9.2 vende por internet, ocupados"
+8,Atlántico,3197,14.162,10.651,3.511,1.148,1.262,5.76,4,"9.2 vende por internet, ocupados"
+11,Bogotá,3264,8.844,11.361,-2.517,0.945,-4.368,-0.665,23,"9.2 vende por internet, ocupados"
+13,Bolívar,3318,9.02,8.641,0.38,0.772,-1.133,1.892,13,"9.2 vende por internet, ocupados"
+15,Boyacá,3255,3.735,8.239,-4.504,0.529,-5.54,-3.468,32,"9.2 vende por internet, ocupados"
+17,Caldas,2637,5.612,9.159,-3.547,0.66,-4.84,-2.253,28,"9.2 vende por internet, ocupados"
+18,Caquetá,2520,4.667,6.404,-1.737,0.719,-3.145,-0.328,17,"9.2 vende por internet, ocupados"
+19,Cauca,3384,3.663,5.633,-1.97,0.509,-2.968,-0.972,21,"9.2 vende por internet, ocupados"
+20,Cesar,2549,5.354,7.887,-2.534,0.779,-4.06,-1.007,24,"9.2 vende por internet, ocupados"
+23,Córdoba,2806,7.888,6.42,1.468,0.649,0.196,2.739,10,"9.2 vende por internet, ocupados"
+25,Cundinamarca,3725,6.567,8.397,-1.83,0.743,-3.286,-0.374,19,"9.2 vende por internet, ocupados"
+27,Chocó,2285,1.785,5.894,-4.109,0.445,-4.982,-3.236,31,"9.2 vende por internet, ocupados"
+41,Huila,2823,5.397,7.287,-1.89,0.628,-3.119,-0.66,20,"9.2 vende por internet, ocupados"
+44,La Guajira,2975,4.042,5.712,-1.67,0.428,-2.509,-0.832,16,"9.2 vende por internet, ocupados"
+47,Magdalena,2487,3.877,7.683,-3.807,0.657,-5.095,-2.518,30,"9.2 vende por internet, ocupados"
+50,Meta,3094,5.543,8.8,-3.257,0.746,-4.719,-1.796,25,"9.2 vende por internet, ocupados"
+52,Nariño,3376,3.4,6.716,-3.315,0.383,-4.066,-2.565,26,"9.2 vende por internet, ocupados"
+54,Norte de Santander,2726,13.221,8.861,4.36,1.339,1.736,6.985,3,"9.2 vende por internet, ocupados"
+63,Quindío,2744,5.677,9.298,-3.622,0.789,-5.168,-2.075,29,"9.2 vende por internet, ocupados"
+66,Risaralda,2874,13.273,8.861,4.412,1.715,1.051,7.772,2,"9.2 vende por internet, ocupados"
+68,Santander,3619,11.685,9.285,2.4,1.127,0.191,4.61,9,"9.2 vende por internet, ocupados"
+70,Sucre,2733,5.134,6.89,-1.756,0.758,-3.241,-0.271,18,"9.2 vende por internet, ocupados"
+73,Tolima,2907,8.173,7.566,0.607,0.716,-0.797,2.011,12,"9.2 vende por internet, ocupados"
+76,Valle del Cauca,3285,12.255,9.425,2.83,1.051,0.771,4.889,7,"9.2 vende por internet, ocupados"
+81,Arauca,2336,8.79,6.1,2.69,0.748,1.224,4.156,8,"9.2 vende por internet, ocupados"
+85,Casanare,2226,9.12,8.342,0.778,0.908,-1.003,2.559,11,"9.2 vende por internet, ocupados"
+86,Putumayo,3155,9.369,6.115,3.254,0.78,1.725,4.782,6,"9.2 vende por internet, ocupados"
+88,San Andrés,1061,17.801,10.246,7.555,1.39,4.83,10.28,1,"9.2 vende por internet, ocupados"
+91,Amazonas,1926,4.974,8.476,-3.502,0.788,-5.047,-1.958,27,"9.2 vende por internet, ocupados"
+94,Guainía,2208,4.994,6.315,-1.321,0.564,-2.426,-0.216,15,"9.2 vende por internet, ocupados"
+95,Guaviare,2620,6.076,6.306,-0.23,0.621,-1.447,0.986,14,"9.2 vende por internet, ocupados"
+97,Vaupés,1761,0.285,6.552,-6.267,0.544,-7.333,-5.201,33,"9.2 vende por internet, ocupados"
+99,Vichada,2145,1.358,3.751,-2.393,0.318,-3.016,-1.77,22,"9.2 vende por internet, ocupados"
+5,Antioquia,3875,22.992,17.388,5.604,1.295,3.065,8.142,3,"9.2 trabaja en línea por requisito, ocupados"
+8,Atlántico,3197,12.782,18.958,-6.176,1.391,-8.903,-3.448,30,"9.2 trabaja en línea por requisito, ocupados"
+11,Bogotá,3264,25.28,23.997,1.283,1.714,-2.076,4.642,8,"9.2 trabaja en línea por requisito, ocupados"
+13,Bolívar,3318,17.303,13.168,4.135,1.382,1.427,6.843,4,"9.2 trabaja en línea por requisito, ocupados"
+15,Boyacá,3255,8.926,14.421,-5.495,0.919,-7.296,-3.694,27,"9.2 trabaja en línea por requisito, ocupados"
+17,Caldas,2637,16.743,17.692,-0.949,1.087,-3.08,1.181,16,"9.2 trabaja en línea por requisito, ocupados"
+18,Caquetá,2520,10.138,10.894,-0.756,1.062,-2.838,1.326,15,"9.2 trabaja en línea por requisito, ocupados"
+19,Cauca,3384,7.412,8.387,-0.974,0.792,-2.527,0.578,18,"9.2 trabaja en línea por requisito, ocupados"
+20,Cesar,2549,7.07,13.001,-5.931,0.951,-7.795,-4.067,29,"9.2 trabaja en línea por requisito, ocupados"
+23,Córdoba,2806,6.603,10.839,-4.236,0.637,-5.485,-2.988,23,"9.2 trabaja en línea por requisito, ocupados"
+25,Cundinamarca,3725,16.384,15.485,0.898,1.143,-1.342,3.138,9,"9.2 trabaja en línea por requisito, ocupados"
+27,Chocó,2285,2.912,9.566,-6.654,0.647,-7.923,-5.385,32,"9.2 trabaja en línea por requisito, ocupados"
+41,Huila,2823,7.77,12.107,-4.338,0.911,-6.124,-2.552,24,"9.2 trabaja en línea por requisito, ocupados"
+44,La Guajira,2975,6.265,8.38,-2.115,0.739,-3.564,-0.666,19,"9.2 trabaja en línea por requisito, ocupados"
+47,Magdalena,2487,10.843,11.803,-0.96,1.16,-3.234,1.313,17,"9.2 trabaja en línea por requisito, ocupados"
+50,Meta,3094,16.145,14.432,1.713,1.28,-0.796,4.222,7,"9.2 trabaja en línea por requisito, ocupados"
+52,Nariño,3376,5.823,10.478,-4.655,0.684,-5.995,-3.315,25,"9.2 trabaja en línea por requisito, ocupados"
+54,Norte de Santander,2726,18.54,14.437,4.102,1.416,1.327,6.878,5,"9.2 trabaja en línea por requisito, ocupados"
+63,Quindío,2744,13.656,16.893,-3.236,0.93,-5.059,-1.414,20,"9.2 trabaja en línea por requisito, ocupados"
+66,Risaralda,2874,17.773,17.599,0.173,1.497,-2.761,3.108,11,"9.2 trabaja en línea por requisito, ocupados"
+68,Santander,3619,25.325,16.91,8.414,2.097,4.304,12.525,2,"9.2 trabaja en línea por requisito, ocupados"
+70,Sucre,2733,5.623,11.511,-5.888,0.741,-7.339,-4.436,28,"9.2 trabaja en línea por requisito, ocupados"
+73,Tolima,2907,16.933,13.357,3.577,1.324,0.982,6.171,6,"9.2 trabaja en línea por requisito, ocupados"
+76,Valle del Cauca,3285,14.017,17.713,-3.696,1.056,-5.765,-1.627,21,"9.2 trabaja en línea por requisito, ocupados"
+81,Arauca,2336,10.042,10.15,-0.109,0.872,-1.818,1.601,12,"9.2 trabaja en línea por requisito, ocupados"
+85,Casanare,2226,13.344,13.796,-0.453,1.428,-3.251,2.346,14,"9.2 trabaja en línea por requisito, ocupados"
+86,Putumayo,3155,10.459,9.709,0.75,0.716,-0.654,2.154,10,"9.2 trabaja en línea por requisito, ocupados"
+88,San Andrés,1061,30.472,19.376,11.096,1.919,7.335,14.857,1,"9.2 trabaja en línea por requisito, ocupados"
+91,Amazonas,1926,4.139,13.199,-9.06,1.225,-11.462,-6.659,33,"9.2 trabaja en línea por requisito, ocupados"
+94,Guainía,2208,3.487,10.047,-6.56,0.627,-7.79,-5.331,31,"9.2 trabaja en línea por requisito, ocupados"
+95,Guaviare,2620,11.256,11.576,-0.319,0.75,-1.79,1.151,13,"9.2 trabaja en línea por requisito, ocupados"
+97,Vaupés,1761,4.921,9.816,-4.895,0.709,-6.285,-3.504,26,"9.2 trabaja en línea por requisito, ocupados"
+99,Vichada,2145,1.604,5.684,-4.081,0.311,-4.69,-3.471,22,"9.2 trabaja en línea por requisito, ocupados"
+5,Antioquia,6526,41.114,39.242,1.872,1.576,-1.216,4.96,11,actividad: obtener información
+8,Atlántico,5541,21.174,41.582,-20.408,1.863,-24.059,-16.757,33,actividad: obtener información
+11,Bogotá,5197,55.54,43.49,12.05,2.157,7.823,16.277,4,actividad: obtener información
+13,Bolívar,5838,36.198,32.29,3.908,2.006,-0.023,7.839,8,actividad: obtener información
+15,Boyacá,5226,47.97,34.727,13.243,2.084,9.158,17.328,2,actividad: obtener información
+17,Caldas,4323,32.961,38.425,-5.464,1.512,-8.428,-2.5,18,actividad: obtener información
+18,Caquetá,4368,20.968,29.129,-8.161,3.712,-15.437,-0.885,21,actividad: obtener información
+19,Cauca,5398,23.592,27.312,-3.72,1.952,-7.547,0.107,14,actividad: obtener información
+20,Cesar,4380,25.568,33.301,-7.733,1.046,-9.783,-5.683,20,actividad: obtener información
+23,Córdoba,5078,20.869,29.469,-8.6,1.371,-11.287,-5.913,22,actividad: obtener información
+25,Cundinamarca,5985,36.867,37.911,-1.044,1.834,-4.638,2.551,12,actividad: obtener información
+27,Chocó,4322,10.796,28.224,-17.428,1.089,-19.561,-15.294,32,actividad: obtener información
+41,Huila,4578,35.586,30.918,4.669,1.474,1.779,7.558,6,actividad: obtener información
+44,La Guajira,4909,15.654,26.52,-10.865,0.96,-12.747,-8.983,27,actividad: obtener información
+47,Magdalena,4580,26.684,30.914,-4.23,3.005,-10.121,1.661,15,actividad: obtener información
+50,Meta,4974,39.574,35.793,3.781,1.648,0.55,7.011,9,actividad: obtener información
+52,Nariño,5095,33.214,28.743,4.471,1.856,0.833,8.109,7,actividad: obtener información
+54,Norte de Santander,4721,26.734,33.931,-7.197,1.724,-10.577,-3.817,19,actividad: obtener información
+63,Quindío,4373,49.403,36.775,12.628,2.021,8.666,16.589,3,actividad: obtener información
+66,Risaralda,4747,40.079,37.613,2.466,1.415,-0.308,5.24,10,actividad: obtener información
+68,Santander,5741,51.175,37.57,13.605,2.724,8.267,18.943,1,actividad: obtener información
+70,Sucre,4879,24.63,30.067,-5.436,2.064,-9.481,-1.392,17,actividad: obtener información
+73,Tolima,4832,23.418,33.869,-10.451,1.019,-12.448,-8.454,26,actividad: obtener información
+76,Valle del Cauca,5411,37.262,38.548,-1.286,2.063,-5.329,2.757,13,actividad: obtener información
+81,Arauca,4013,14.855,28.469,-13.615,0.932,-15.441,-11.788,29,actividad: obtener información
+85,Casanare,3950,16.575,33.437,-16.862,0.969,-18.762,-14.962,30,actividad: obtener información
+86,Putumayo,4632,37.158,29.104,8.054,1.06,5.976,10.132,5,actividad: obtener información
+88,San Andrés,1423,24.553,41.744,-17.191,1.867,-20.851,-13.531,31,actividad: obtener información
+91,Amazonas,3260,20.906,31.165,-10.258,1.313,-12.831,-7.686,25,actividad: obtener información
+94,Guainía,3710,17.044,26.194,-9.15,1.177,-11.457,-6.844,23,actividad: obtener información
+95,Guaviare,4155,26.193,31.327,-5.135,1.227,-7.541,-2.729,16,actividad: obtener información
+97,Vaupés,3103,16.239,25.803,-9.565,1.352,-12.214,-6.915,24,actividad: obtener información
+99,Vichada,3971,5.773,19.123,-13.349,0.835,-14.986,-11.713,28,actividad: obtener información
+5,Antioquia,6526,53.159,54.694,-1.535,1.52,-4.514,1.445,13,actividad: correo
+8,Atlántico,5541,51.027,55.845,-4.818,1.852,-8.449,-1.188,16,actividad: correo
+11,Bogotá,5197,76.698,61.863,14.835,1.205,12.474,17.196,1,actividad: correo
+13,Bolívar,5838,45.905,42.661,3.244,1.283,0.729,5.758,6,actividad: correo
+15,Boyacá,5226,45.995,46.454,-0.459,1.749,-3.888,2.97,11,actividad: correo
+17,Caldas,4323,53.145,51.983,1.162,1.385,-1.553,3.877,8,actividad: correo
+18,Caquetá,4368,20.201,37.915,-17.714,0.926,-19.528,-15.899,33,actividad: correo
+19,Cauca,5398,36.576,32.853,3.724,1.955,-0.109,7.556,5,actividad: correo
+20,Cesar,4380,39.292,44.272,-4.98,1.77,-8.449,-1.511,17,actividad: correo
+23,Córdoba,5078,26.966,37.112,-10.147,1.306,-12.707,-7.586,23,actividad: correo
+25,Cundinamarca,5985,57.218,52.212,5.006,1.802,1.475,8.537,3,actividad: correo
+27,Chocó,4322,23.153,35.055,-11.902,1.465,-14.773,-9.032,26,actividad: correo
+41,Huila,4578,47.291,39.985,7.306,2.389,2.625,11.988,2,actividad: correo
+44,La Guajira,4909,20.893,33.003,-12.11,0.934,-13.941,-10.28,27,actividad: correo
+47,Magdalena,4580,27.326,40.288,-12.963,1.715,-16.324,-9.601,29,actividad: correo
+50,Meta,4974,47.886,48.712,-0.827,1.341,-3.454,1.801,12,actividad: correo
+52,Nariño,5095,28.209,36.329,-8.119,0.917,-9.916,-6.323,21,actividad: correo
+54,Norte de Santander,4721,28.702,46.01,-17.309,1.429,-20.109,-14.508,32,actividad: correo
+63,Quindío,4373,48.053,50.875,-2.823,1.383,-5.534,-0.111,14,actividad: correo
+66,Risaralda,4747,52.002,51.579,0.423,1.554,-2.624,3.469,9,actividad: correo
+68,Santander,5741,54.699,51.929,2.771,1.243,0.334,5.207,7,actividad: correo
+70,Sucre,4879,26.759,38.367,-11.608,1.244,-14.046,-9.169,25,actividad: correo
+73,Tolima,4832,48.125,44.352,3.773,1.332,1.163,6.383,4,actividad: correo
+76,Valle del Cauca,5411,53.488,53.28,0.208,1.281,-2.303,2.719,10,actividad: correo
+81,Arauca,4013,29.491,36.578,-7.086,0.94,-8.928,-5.244,20,actividad: correo
+85,Casanare,3950,41.047,44.907,-3.86,1.216,-6.245,-1.476,15,actividad: correo
+86,Putumayo,4632,31.374,37.174,-5.8,0.819,-7.405,-4.194,19,actividad: correo
+88,San Andrés,1423,54.306,60.069,-5.763,2.073,-9.827,-1.7,18,actividad: correo
+91,Amazonas,3260,26.774,40.689,-13.915,1.451,-16.759,-11.071,31,actividad: correo
+94,Guainía,3710,24.011,32.584,-8.573,1.139,-10.805,-6.341,22,actividad: correo
+95,Guaviare,4155,27.884,41.257,-13.373,0.949,-15.233,-11.513,30,actividad: correo
+97,Vaupés,3103,20.542,30.762,-10.22,1.134,-12.444,-7.997,24,actividad: correo
+99,Vichada,3971,7.65,20.515,-12.864,0.45,-13.746,-11.983,28,actividad: correo
+5,Antioquia,6526,82.899,84.017,-1.119,0.951,-2.982,0.745,24,actividad: redes sociales
+8,Atlántico,5541,89.482,85.305,4.176,0.613,2.975,5.378,9,actividad: redes sociales
+11,Bogotá,5197,77.635,89.411,-11.777,1.433,-14.585,-8.968,29,actividad: redes sociales
+13,Bolívar,5838,82.663,80.129,2.535,0.827,0.914,4.155,17,actividad: redes sociales
+15,Boyacá,5226,83.536,81.564,1.973,0.995,0.023,3.922,19,actividad: redes sociales
+17,Caldas,4323,84.329,83.295,1.034,0.839,-0.609,2.678,20,actividad: redes sociales
+18,Caquetá,4368,88.331,78.796,9.536,1.163,7.256,11.816,2,actividad: redes sociales
+19,Cauca,5398,79.091,76.646,2.445,1.178,0.137,4.754,18,actividad: redes sociales
+20,Cesar,4380,86.135,80.565,5.571,0.891,3.825,7.316,8,actividad: redes sociales
+23,Córdoba,5078,73.655,77.535,-3.88,1.618,-7.051,-0.709,26,actividad: redes sociales
+25,Cundinamarca,5985,84.19,84.656,-0.466,1.066,-2.555,1.624,23,actividad: redes sociales
+27,Chocó,4322,66.263,74.732,-8.469,2.493,-13.355,-3.583,28,actividad: redes sociales
+41,Huila,4578,90.14,80.087,10.053,0.583,8.911,11.195,1,actividad: redes sociales
+44,La Guajira,4909,69.313,73.779,-4.466,1.125,-6.671,-2.262,27,actividad: redes sociales
+47,Magdalena,4580,79.668,79.719,-0.051,1.901,-3.777,3.676,21,actividad: redes sociales
+50,Meta,4974,81.821,83.456,-1.634,1.192,-3.971,0.703,25,actividad: redes sociales
+52,Nariño,5095,81.745,78.143,3.602,1.286,1.081,6.123,12,actividad: redes sociales
+54,Norte de Santander,4721,84.382,81.588,2.793,1.041,0.753,4.834,16,actividad: redes sociales
+63,Quindío,4373,85.376,82.541,2.835,0.786,1.294,4.376,15,actividad: redes sociales
+66,Risaralda,4747,88.914,83.133,5.781,0.742,4.328,7.235,6,actividad: redes sociales
+68,Santander,5741,86.878,83.551,3.327,0.922,1.52,5.133,13,actividad: redes sociales
+70,Sucre,4879,81.062,76.901,4.161,0.652,2.883,5.439,10,actividad: redes sociales
+73,Tolima,4832,87.045,80.524,6.521,0.787,4.977,8.064,5,actividad: redes sociales
+76,Valle del Cauca,5411,90.693,83.937,6.755,0.497,5.782,7.729,4,actividad: redes sociales
+81,Arauca,4013,81.913,78.957,2.956,0.788,1.411,4.5,14,actividad: redes sociales
+85,Casanare,3950,85.617,81.48,4.137,0.92,2.335,5.94,11,actividad: redes sociales
+86,Putumayo,4632,85.54,79.819,5.721,0.675,4.399,7.043,7,actividad: redes sociales
+88,San Andrés,1423,93.873,86.835,7.037,0.658,5.748,8.327,3,actividad: redes sociales
+91,Amazonas,3260,61.154,81.466,-20.312,2.803,-25.805,-14.818,30,actividad: redes sociales
+94,Guainía,3710,54.094,74.624,-20.531,1.468,-23.408,-17.653,31,actividad: redes sociales
+95,Guaviare,4155,79.833,79.983,-0.15,0.95,-2.013,1.712,22,actividad: redes sociales
+97,Vaupés,3103,46.311,73.212,-26.901,2.111,-31.039,-22.764,32,actividad: redes sociales
+99,Vichada,3971,31.196,67.989,-36.792,1.584,-39.897,-33.687,33,actividad: redes sociales
+5,Antioquia,6526,25.569,24.82,0.75,1.14,-1.486,2.985,8,actividad: comprar
+8,Atlántico,5541,25.031,24.129,0.902,1.171,-1.393,3.197,7,actividad: comprar
+11,Bogotá,5197,39.104,30.101,9.003,1.563,5.94,12.066,2,actividad: comprar
+13,Bolívar,5838,21.984,16.359,5.625,1.428,2.826,8.424,3,actividad: comprar
+15,Boyacá,5226,15.643,18.78,-3.137,0.983,-5.063,-1.211,19,actividad: comprar
+17,Caldas,4323,28.665,23.081,5.584,0.953,3.715,7.453,4,actividad: comprar
+18,Caquetá,4368,6.274,13.112,-6.838,0.815,-8.435,-5.241,30,actividad: comprar
+19,Cauca,5398,10.049,11.222,-1.173,0.614,-2.377,0.031,11,actividad: comprar
+20,Cesar,4380,14.37,16.805,-2.435,1.208,-4.804,-0.067,13,actividad: comprar
+23,Córdoba,5078,7.917,13.027,-5.11,0.642,-6.369,-3.851,26,actividad: comprar
+25,Cundinamarca,5985,17.284,21.674,-4.391,0.936,-6.225,-2.556,25,actividad: comprar
+27,Chocó,4322,9.012,11.957,-2.944,1.059,-5.021,-0.868,16,actividad: comprar
+41,Huila,4578,13.33,15.858,-2.528,0.781,-4.059,-0.997,15,actividad: comprar
+44,La Guajira,4909,7.545,10.872,-3.327,1.23,-5.737,-0.917,21,actividad: comprar
+47,Magdalena,4580,11.587,14.616,-3.028,1.002,-4.992,-1.064,17,actividad: comprar
+50,Meta,4974,15.962,20.112,-4.149,0.981,-6.073,-2.226,24,actividad: comprar
+52,Nariño,5095,11.237,13.675,-2.438,0.611,-3.637,-1.24,14,actividad: comprar
+54,Norte de Santander,4721,12.348,18.322,-5.974,0.718,-7.381,-4.567,28,actividad: comprar
+63,Quindío,4373,18.485,21.659,-3.174,0.853,-4.845,-1.502,20,actividad: comprar
+66,Risaralda,4747,17.035,22.166,-5.131,0.781,-6.663,-3.599,27,actividad: comprar
+68,Santander,5741,25.061,23.148,1.913,0.966,0.02,3.806,6,actividad: comprar
+70,Sucre,4879,7.057,14.066,-7.009,0.607,-8.199,-5.819,31,actividad: comprar
+73,Tolima,4832,20.473,17.638,2.835,1.089,0.7,4.97,5,actividad: comprar
+76,Valle del Cauca,5411,21.541,22.646,-1.105,1.065,-3.192,0.983,10,actividad: comprar
+81,Arauca,4013,10.947,12.305,-1.359,0.744,-2.817,0.099,12,actividad: comprar
+85,Casanare,3950,6.46,17.201,-10.741,0.776,-12.261,-9.221,33,actividad: comprar
+86,Putumayo,4632,13.029,13.412,-0.383,0.627,-1.613,0.846,9,actividad: comprar
+88,San Andrés,1423,36.537,27.187,9.35,2.115,5.204,13.495,1,actividad: comprar
+91,Amazonas,3260,11.538,14.651,-3.113,1.058,-5.187,-1.039,18,actividad: comprar
+94,Guainía,3710,5.349,11.617,-6.268,0.527,-7.301,-5.236,29,actividad: comprar
+95,Guaviare,4155,11.887,15.648,-3.761,0.677,-5.088,-2.434,23,actividad: comprar
+97,Vaupés,3103,3.171,11.342,-8.171,0.949,-10.031,-6.311,32,actividad: comprar
+99,Vichada,3971,2.365,5.846,-3.481,0.318,-4.105,-2.858,22,actividad: comprar
+5,Antioquia,6526,39.66,36.673,2.987,1.697,-0.339,6.312,5,actividad: banca
+8,Atlántico,5541,42.92,35.659,7.261,2.049,3.244,11.278,3,actividad: banca
+11,Bogotá,5197,43.004,45.069,-2.065,1.388,-4.786,0.656,18,actividad: banca
+13,Bolívar,5838,34.48,26.731,7.749,2.364,3.116,12.381,2,actividad: banca
+15,Boyacá,5226,30.728,30.053,0.674,2.585,-4.393,5.742,11,actividad: banca
+17,Caldas,4323,36.739,35.154,1.584,1.279,-0.922,4.09,8,actividad: banca
+18,Caquetá,4368,8.052,23.308,-15.256,0.734,-16.695,-13.818,32,actividad: banca
+19,Cauca,5398,14.799,21.657,-6.858,1.214,-9.239,-4.478,25,actividad: banca
+20,Cesar,4380,26.677,27.282,-0.606,1.498,-3.541,2.33,15,actividad: banca
+23,Córdoba,5078,20.596,22.735,-2.138,1.924,-5.909,1.632,19,actividad: banca
+25,Cundinamarca,5985,33.747,33.964,-0.217,1.589,-3.332,2.897,12,actividad: banca
+27,Chocó,4322,14.98,20.768,-5.788,1.402,-8.536,-3.041,23,actividad: banca
+41,Huila,4578,23.957,26.36,-2.403,1.732,-5.798,0.991,20,actividad: banca
+44,La Guajira,4909,13.394,19.591,-6.197,2.033,-10.181,-2.213,24,actividad: banca
+47,Magdalena,4580,26.676,24.842,1.834,2.064,-2.212,5.88,6,actividad: banca
+50,Meta,4974,28.686,32.595,-3.908,1.297,-6.451,-1.365,22,actividad: banca
+52,Nariño,5095,15.896,24.138,-8.243,0.783,-9.778,-6.707,27,actividad: banca
+54,Norte de Santander,4721,30.975,29.271,1.704,1.531,-1.296,4.705,7,actividad: banca
+63,Quindío,4373,25.543,33.692,-8.15,1.573,-11.232,-5.067,26,actividad: banca
+66,Risaralda,4747,33.364,33.924,-0.56,1.033,-2.584,1.464,14,actividad: banca
+68,Santander,5741,40.649,34.811,5.838,1.052,3.776,7.9,4,actividad: banca
+70,Sucre,4879,22.077,23.681,-1.603,1.115,-3.789,0.583,16,actividad: banca
+73,Tolima,4832,43.311,28.623,14.688,1.421,11.903,17.473,1,actividad: banca
+76,Valle del Cauca,5411,32.172,35.063,-2.891,1.371,-5.577,-0.204,21,actividad: banca
+81,Arauca,4013,24.099,22.696,1.403,0.908,-0.377,3.183,9,actividad: banca
+85,Casanare,3950,14.127,28.263,-14.136,1.104,-16.299,-11.972,31,actividad: banca
+86,Putumayo,4632,22.862,24.571,-1.708,1.051,-3.768,0.351,17,actividad: banca
+88,San Andrés,1423,40.639,41.019,-0.379,2.154,-4.602,3.843,13,actividad: banca
+91,Amazonas,3260,15.676,25.281,-9.605,1.347,-12.245,-6.964,29,actividad: banca
+94,Guainía,3710,8.02,20.382,-12.362,0.752,-13.835,-10.889,30,actividad: banca
+95,Guaviare,4155,27.909,26.951,0.959,1.145,-1.285,3.203,10,actividad: banca
+97,Vaupés,3103,4.506,19.917,-15.411,0.998,-17.366,-13.455,33,actividad: banca
+99,Vichada,3971,3.452,12.224,-8.771,0.37,-9.497,-8.045,28,actividad: banca
+5,Antioquia,6526,21.086,23.102,-2.016,0.985,-3.945,-0.086,21,actividad: educación
+8,Atlántico,5541,20.901,23.88,-2.979,0.962,-4.865,-1.094,22,actividad: educación
+11,Bogotá,5197,33.74,25.268,8.472,1.347,5.833,11.112,1,actividad: educación
+13,Bolívar,5838,22.505,19.377,3.129,1.447,0.293,5.964,8,actividad: educación
+15,Boyacá,5226,24.67,21.595,3.075,1.082,0.955,5.196,9,actividad: educación
+17,Caldas,4323,22.293,22.057,0.236,0.829,-1.389,1.861,13,actividad: educación
+18,Caquetá,4368,19.839,16.439,3.4,3.578,-3.613,10.412,7,actividad: educación
+19,Cauca,5398,15.629,16.6,-0.97,1.785,-4.468,2.528,18,actividad: educación
+20,Cesar,4380,23.626,20.003,3.622,1.686,0.319,6.926,6,actividad: educación
+23,Córdoba,5078,14.171,18.371,-4.199,1.018,-6.194,-2.204,27,actividad: educación
+25,Cundinamarca,5985,20.87,21.493,-0.624,0.801,-2.195,0.947,16,actividad: educación
+27,Chocó,4322,19.493,19.44,0.053,0.997,-1.9,2.006,14,actividad: educación
+41,Huila,4578,14.125,18.083,-3.958,0.891,-5.703,-2.212,24,actividad: educación
+44,La Guajira,4909,18.407,17.618,0.789,0.823,-0.824,2.402,12,actividad: educación
+47,Magdalena,4580,14.504,18.631,-4.127,1.308,-6.691,-1.563,26,actividad: educación
+50,Meta,4974,13.494,19.98,-6.486,0.797,-8.047,-4.925,33,actividad: educación
+52,Nariño,5095,17.507,17.552,-0.045,1.176,-2.351,2.261,15,actividad: educación
+54,Norte de Santander,4721,13.794,19.412,-5.617,0.664,-6.918,-4.316,31,actividad: educación
+63,Quindío,4373,16.893,20.452,-3.559,0.846,-5.217,-1.901,23,actividad: educación
+66,Risaralda,4747,23.485,21.246,2.239,0.9,0.474,4.004,10,actividad: educación
+68,Santander,5741,16.707,22.277,-5.571,0.856,-7.249,-3.893,30,actividad: educación
+70,Sucre,4879,23.276,18.779,4.496,1.408,1.736,7.256,3,actividad: educación
+73,Tolima,4832,25.958,19.219,6.739,1.32,4.152,9.326,2,actividad: educación
+76,Valle del Cauca,5411,19.86,21.7,-1.84,0.887,-3.579,-0.101,20,actividad: educación
+81,Arauca,4013,11.529,15.641,-4.112,0.547,-5.183,-3.04,25,actividad: educación
+85,Casanare,3950,14.739,19.481,-4.742,0.771,-6.253,-3.232,29,actividad: educación
+86,Putumayo,4632,18.075,16.622,1.453,0.648,0.182,2.724,11,actividad: educación
+88,San Andrés,1423,19.595,20.265,-0.669,1.437,-3.486,2.148,17,actividad: educación
+91,Amazonas,3260,22.507,18.29,4.217,1.478,1.319,7.114,4,actividad: educación
+94,Guainía,3710,11.752,16.247,-4.495,0.694,-5.856,-3.134,28,actividad: educación
+95,Guaviare,4155,22.01,18.096,3.914,1.038,1.88,5.949,5,actividad: educación
+97,Vaupés,3103,14.289,15.791,-1.502,1.125,-3.708,0.703,19,actividad: educación
+99,Vichada,3971,5.96,11.749,-5.789,0.697,-7.155,-4.422,32,actividad: educación
+5,Antioquia,6526,12.991,11.818,1.173,0.963,-0.714,3.061,6,actividad: trámites con el Estado
+8,Atlántico,5541,9.062,11.176,-2.114,0.696,-3.477,-0.75,20,actividad: trámites con el Estado
+11,Bogotá,5197,22.049,15.651,6.397,1.236,3.974,8.82,1,actividad: trámites con el Estado
+13,Bolívar,5838,9.772,7.11,2.662,0.863,0.97,4.354,2,actividad: trámites con el Estado
+15,Boyacá,5226,7.505,9.331,-1.827,0.559,-2.922,-0.732,19,actividad: trámites con el Estado
+17,Caldas,4323,8.999,11.783,-2.784,0.811,-4.375,-1.194,25,actividad: trámites con el Estado
+18,Caquetá,4368,2.055,6.133,-4.078,0.364,-4.791,-3.364,31,actividad: trámites con el Estado
+19,Cauca,5398,3.924,5.334,-1.411,0.45,-2.292,-0.529,15,actividad: trámites con el Estado
+20,Cesar,4380,5.423,7.664,-2.241,0.693,-3.599,-0.884,21,actividad: trámites con el Estado
+23,Córdoba,5078,2.781,6.228,-3.447,0.39,-4.21,-2.683,30,actividad: trámites con el Estado
+25,Cundinamarca,5985,7.244,10.184,-2.94,0.714,-4.339,-1.542,28,actividad: trámites con el Estado
+27,Chocó,4322,3.365,5.861,-2.496,0.421,-3.322,-1.67,24,actividad: trámites con el Estado
+41,Huila,4578,8.82,7.347,1.473,0.8,-0.095,3.041,5,actividad: trámites con el Estado
+44,La Guajira,4909,1.836,4.723,-2.887,0.314,-3.503,-2.272,27,actividad: trámites con el Estado
+47,Magdalena,4580,4.943,6.424,-1.48,0.53,-2.52,-0.441,17,actividad: trámites con el Estado
+50,Meta,4974,6.069,9.178,-3.109,0.52,-4.128,-2.089,29,actividad: trámites con el Estado
+52,Nariño,5095,7.216,6.687,0.53,0.407,-0.268,1.327,9,actividad: trámites con el Estado
+54,Norte de Santander,4721,7.517,8.406,-0.889,0.405,-1.683,-0.095,14,actividad: trámites con el Estado
+63,Quindío,4373,4.744,10.281,-5.537,0.509,-6.534,-4.54,33,actividad: trámites con el Estado
+66,Risaralda,4747,8.287,10.749,-2.462,0.617,-3.672,-1.252,23,actividad: trámites con el Estado
+68,Santander,5741,9.03,11.369,-2.339,1.028,-4.355,-0.324,22,actividad: trámites con el Estado
+70,Sucre,4879,6.501,6.762,-0.261,0.645,-1.524,1.002,12,actividad: trámites con el Estado
+73,Tolima,4832,8.067,8.321,-0.254,0.58,-1.391,0.882,11,actividad: trámites con el Estado
+76,Valle del Cauca,5411,11.326,10.226,1.101,1.021,-0.901,3.103,7,actividad: trámites con el Estado
+81,Arauca,4013,7.368,5.47,1.898,0.633,0.657,3.138,4,actividad: trámites con el Estado
+85,Casanare,3950,2.75,7.671,-4.922,0.461,-5.825,-4.019,32,actividad: trámites con el Estado
+86,Putumayo,4632,8.547,6.247,2.3,0.546,1.231,3.37,3,actividad: trámites con el Estado
+88,San Andrés,1423,13.013,12.906,0.108,1.026,-1.904,2.12,10,actividad: trámites con el Estado
+91,Amazonas,3260,7.509,6.979,0.53,0.876,-1.187,2.247,8,actividad: trámites con el Estado
+94,Guainía,3710,3.753,5.472,-1.719,0.516,-2.73,-0.708,18,actividad: trámites con el Estado
+95,Guaviare,4155,5.394,8.188,-2.794,0.435,-3.647,-1.942,26,actividad: trámites con el Estado
+97,Vaupés,3103,4.86,5.459,-0.599,0.597,-1.769,0.571,13,actividad: trámites con el Estado
+99,Vichada,3971,1.087,2.524,-1.437,0.166,-1.763,-1.111,16,actividad: trámites con el Estado
+5,Antioquia,6526,29.676,25.617,4.059,1.742,0.645,7.472,9,actividad: descargas y juegos
+8,Atlántico,5541,23.389,25.988,-2.599,1.609,-5.753,0.555,18,actividad: descargas y juegos
+11,Bogotá,5197,26.974,29.547,-2.573,1.598,-5.705,0.56,17,actividad: descargas y juegos
+13,Bolívar,5838,20.087,21.703,-1.616,1.611,-4.774,1.542,16,actividad: descargas y juegos
+15,Boyacá,5226,18.758,23.957,-5.198,0.958,-7.076,-3.321,22,actividad: descargas y juegos
+17,Caldas,4323,27.369,25.012,2.357,1.685,-0.946,5.659,11,actividad: descargas y juegos
+18,Caquetá,4368,4.977,20.415,-15.438,0.654,-16.721,-14.156,33,actividad: descargas y juegos
+19,Cauca,5398,26.031,19.239,6.793,2.135,2.609,10.977,6,actividad: descargas y juegos
+20,Cesar,4380,21.909,22.019,-0.109,2.974,-5.939,5.721,13,actividad: descargas y juegos
+23,Córdoba,5078,15.055,20.543,-5.488,1.776,-8.968,-2.008,23,actividad: descargas y juegos
+25,Cundinamarca,5985,17.092,25.19,-8.098,1.276,-10.599,-5.598,28,actividad: descargas y juegos
+27,Chocó,4322,25.553,19.67,5.883,2.269,1.436,10.33,7,actividad: descargas y juegos
+41,Huila,4578,39.192,21.338,17.854,1.737,14.449,21.259,1,actividad: descargas y juegos
+44,La Guajira,4909,11.427,18.728,-7.302,2.254,-11.72,-2.883,24,actividad: descargas y juegos
+47,Magdalena,4580,20.405,21.214,-0.808,1.778,-4.293,2.676,14,actividad: descargas y juegos
+50,Meta,4974,32.329,24.153,8.176,2.234,3.797,12.554,5,actividad: descargas y juegos
+52,Nariño,5095,19.484,20.911,-1.427,1.258,-3.892,1.038,15,actividad: descargas y juegos
+54,Norte de Santander,4721,24.812,22.346,2.465,1.286,-0.056,4.987,10,actividad: descargas y juegos
+63,Quindío,4373,16.261,23.878,-7.617,1.081,-9.735,-5.498,26,actividad: descargas y juegos
+66,Risaralda,4747,19.934,24.463,-4.529,1.11,-6.704,-2.353,21,actividad: descargas y juegos
+68,Santander,5741,30.043,24.941,5.102,1.445,2.269,7.935,8,actividad: descargas y juegos
+70,Sucre,4879,16.075,20.551,-4.476,1.16,-6.75,-2.201,20,actividad: descargas y juegos
+73,Tolima,4832,31.482,22.369,9.113,1.934,5.323,12.904,2,actividad: descargas y juegos
+76,Valle del Cauca,5411,25.916,24.362,1.554,1.378,-1.147,4.255,12,actividad: descargas y juegos
+81,Arauca,4013,28.388,19.964,8.424,1.342,5.793,11.054,4,actividad: descargas y juegos
+85,Casanare,3950,12.676,22.552,-9.876,1.199,-12.226,-7.527,29,actividad: descargas y juegos
+86,Putumayo,4632,30.3,21.3,9.0,1.382,6.293,11.708,3,actividad: descargas y juegos
+88,San Andrés,1423,15.564,25.935,-10.371,1.237,-12.795,-7.947,31,actividad: descargas y juegos
+91,Amazonas,3260,12.049,22.098,-10.049,1.51,-13.009,-7.089,30,actividad: descargas y juegos
+94,Guainía,3710,11.398,19.195,-7.796,2.583,-12.859,-2.734,27,actividad: descargas y juegos
+95,Guaviare,4155,19.929,22.659,-2.73,1.026,-4.742,-0.719,19,actividad: descargas y juegos
+97,Vaupés,3103,11.895,19.203,-7.307,1.368,-9.989,-4.626,25,actividad: descargas y juegos
+99,Vichada,3971,3.418,15.082,-11.664,0.668,-12.972,-10.355,32,actividad: descargas y juegos
+5,Antioquia,6526,18.269,21.211,-2.942,1.091,-5.081,-0.803,18,actividad: medios
+8,Atlántico,5541,29.452,19.944,9.508,1.95,5.686,13.331,1,actividad: medios
+11,Bogotá,5197,23.18,25.817,-2.637,1.7,-5.969,0.695,17,actividad: medios
+13,Bolívar,5838,19.368,15.57,3.799,1.25,1.349,6.249,10,actividad: medios
+15,Boyacá,5226,16.206,17.413,-1.207,0.97,-3.108,0.695,14,actividad: medios
+17,Caldas,4323,23.856,19.749,4.107,1.397,1.369,6.845,9,actividad: medios
+18,Caquetá,4368,2.23,13.783,-11.553,0.398,-12.333,-10.772,32,actividad: medios
+19,Cauca,5398,8.634,12.39,-3.757,0.696,-5.12,-2.394,20,actividad: medios
+20,Cesar,4380,13.702,15.973,-2.272,1.59,-5.387,0.844,16,actividad: medios
+23,Córdoba,5078,9.53,13.607,-4.077,1.167,-6.365,-1.789,21,actividad: medios
+25,Cundinamarca,5985,11.789,19.341,-7.552,1.305,-10.11,-4.995,28,actividad: medios
+27,Chocó,4322,8.338,12.654,-4.317,1.499,-7.255,-1.379,22,actividad: medios
+41,Huila,4578,22.514,15.01,7.504,1.59,4.387,10.621,3,actividad: medios
+44,La Guajira,4909,4.307,11.839,-7.531,0.567,-8.643,-6.42,27,actividad: medios
+47,Magdalena,4580,5.38,14.964,-9.583,0.666,-10.888,-8.279,30,actividad: medios
+50,Meta,4974,19.7,18.136,1.564,1.26,-0.905,4.033,11,actividad: medios
+52,Nariño,5095,18.963,13.528,5.435,1.264,2.957,7.913,8,actividad: medios
+54,Norte de Santander,4721,23.616,16.655,6.962,1.759,3.514,10.409,4,actividad: medios
+63,Quindío,4373,17.196,18.886,-1.69,1.086,-3.819,0.439,15,actividad: medios
+66,Risaralda,4747,27.409,18.932,8.477,1.571,5.398,11.556,2,actividad: medios
+68,Santander,5741,26.06,19.356,6.704,2.309,2.179,11.229,5,actividad: medios
+70,Sucre,4879,7.863,14.261,-6.398,0.972,-8.303,-4.494,24,actividad: medios
+73,Tolima,4832,22.537,16.432,6.105,1.489,3.187,9.022,6,actividad: medios
+76,Valle del Cauca,5411,24.532,18.799,5.733,1.602,2.593,8.874,7,actividad: medios
+81,Arauca,4013,12.725,13.138,-0.413,0.709,-1.803,0.977,12,actividad: medios
+85,Casanare,3950,4.211,16.165,-11.953,0.597,-13.123,-10.784,33,actividad: medios
+86,Putumayo,4632,12.805,13.658,-0.854,0.758,-2.339,0.632,13,actividad: medios
+88,San Andrés,1423,14.148,21.632,-7.483,1.053,-9.547,-5.42,26,actividad: medios
+91,Amazonas,3260,4.182,14.583,-10.401,1.073,-12.503,-8.299,31,actividad: medios
+94,Guainía,3710,8.711,12.178,-3.467,1.637,-6.675,-0.259,19,actividad: medios
+95,Guaviare,4155,10.041,15.408,-5.367,0.879,-7.09,-3.645,23,actividad: medios
+97,Vaupés,3103,2.726,11.673,-8.947,0.74,-10.397,-7.497,29,actividad: medios
+99,Vichada,3971,0.589,8.047,-7.458,0.251,-7.95,-6.966,25,actividad: medios
+5,Antioquia,6526,45.095,45.545,-0.45,2.257,-4.874,3.975,19,actividad: video y entretenimiento
+8,Atlántico,5541,57.731,44.675,13.056,2.198,8.748,17.363,4,actividad: video y entretenimiento
+11,Bogotá,5197,24.816,53.092,-28.276,1.975,-32.148,-24.405,32,actividad: video y entretenimiento
+13,Bolívar,5838,46.284,41.448,4.836,2.492,-0.049,9.72,15,actividad: video y entretenimiento
+15,Boyacá,5226,38.599,43.43,-4.831,1.683,-8.13,-1.532,23,actividad: video y entretenimiento
+17,Caldas,4323,47.744,44.705,3.04,1.892,-0.668,6.748,16,actividad: video y entretenimiento
+18,Caquetá,4368,31.912,40.395,-8.482,2.323,-13.035,-3.93,25,actividad: video y entretenimiento
+19,Cauca,5398,39.198,39.307,-0.108,2.873,-5.74,5.523,17,actividad: video y entretenimiento
+20,Cesar,4380,34.969,41.746,-6.777,3.113,-12.88,-0.675,24,actividad: video y entretenimiento
+23,Córdoba,5078,45.702,39.385,6.317,2.362,1.688,10.947,12,actividad: video y entretenimiento
+25,Cundinamarca,5985,44.094,44.338,-0.244,2.428,-5.003,4.516,18,actividad: video y entretenimiento
+27,Chocó,4322,33.939,38.037,-4.098,3.305,-10.577,2.38,22,actividad: video y entretenimiento
+41,Huila,4578,54.317,41.741,12.576,2.235,8.195,16.956,5,actividad: video y entretenimiento
+44,La Guajira,4909,25.516,37.438,-11.922,1.965,-15.774,-8.07,26,actividad: video y entretenimiento
+47,Magdalena,4580,59.093,40.866,18.227,3.402,11.559,24.894,2,actividad: video y entretenimiento
+50,Meta,4974,53.616,44.579,9.037,2.163,4.797,13.276,9,actividad: video y entretenimiento
+52,Nariño,5095,47.197,40.072,7.124,1.907,3.386,10.863,11,actividad: video y entretenimiento
+54,Norte de Santander,4721,52.951,42.248,10.703,2.359,6.079,15.326,8,actividad: video y entretenimiento
+63,Quindío,4373,49.212,43.377,5.835,2.05,1.817,9.852,13,actividad: video y entretenimiento
+66,Risaralda,4747,52.305,43.78,8.526,1.506,5.573,11.478,10,actividad: video y entretenimiento
+68,Santander,5741,49.252,44.41,4.842,1.581,1.743,7.942,14,actividad: video y entretenimiento
+70,Sucre,4879,36.292,39.722,-3.43,2.251,-7.843,0.982,21,actividad: video y entretenimiento
+73,Tolima,4832,54.04,42.292,11.748,2.859,6.145,17.351,6,actividad: video y entretenimiento
+76,Valle del Cauca,5411,57.358,43.199,14.159,1.948,10.34,17.978,3,actividad: video y entretenimiento
+81,Arauca,4013,37.709,40.336,-2.627,1.66,-5.881,0.627,20,actividad: video y entretenimiento
+85,Casanare,3950,30.47,42.433,-11.963,1.732,-15.357,-8.569,27,actividad: video y entretenimiento
+86,Putumayo,4632,59.489,41.058,18.431,1.417,15.655,21.208,1,actividad: video y entretenimiento
+88,San Andrés,1423,30.336,46.124,-15.788,1.761,-19.24,-12.336,28,actividad: video y entretenimiento
+91,Amazonas,3260,15.803,42.426,-26.624,1.934,-30.414,-22.834,31,actividad: video y entretenimiento
+94,Guainía,3710,16.74,38.254,-21.514,1.644,-24.736,-18.291,29,actividad: video y entretenimiento
+95,Guaviare,4155,53.84,42.398,11.442,1.449,8.602,14.282,7,actividad: video y entretenimiento
+97,Vaupés,3103,9.433,37.717,-28.284,1.292,-30.817,-25.751,33,actividad: video y entretenimiento
+99,Vichada,3971,7.452,33.761,-26.309,0.984,-28.238,-24.379,30,actividad: video y entretenimiento
+5,Antioquia,6526,11.383,6.649,4.734,0.91,2.951,6.517,1,actividad: buscar trabajo
+8,Atlántico,5541,6.496,8.298,-1.802,0.55,-2.88,-0.725,20,actividad: buscar trabajo
+11,Bogotá,5197,8.727,9.49,-0.763,0.819,-2.369,0.843,16,actividad: buscar trabajo
+13,Bolívar,5838,6.213,5.935,0.277,0.55,-0.8,1.355,8,actividad: buscar trabajo
+15,Boyacá,5226,6.17,6.195,-0.024,0.514,-1.032,0.983,10,actividad: buscar trabajo
+17,Caldas,4323,6.881,6.51,0.371,0.526,-0.66,1.402,7,actividad: buscar trabajo
+18,Caquetá,4368,2.025,5.952,-3.928,0.347,-4.608,-3.247,32,actividad: buscar trabajo
+19,Cauca,5398,5.205,4.407,0.798,0.336,0.14,1.456,4,actividad: buscar trabajo
+20,Cesar,4380,4.124,6.745,-2.621,0.423,-3.45,-1.792,27,actividad: buscar trabajo
+23,Córdoba,5078,3.82,5.49,-1.67,0.275,-2.21,-1.13,19,actividad: buscar trabajo
+25,Cundinamarca,5985,7.088,7.155,-0.067,0.549,-1.144,1.01,11,actividad: buscar trabajo
+27,Chocó,4322,2.912,4.792,-1.879,0.378,-2.621,-1.138,21,actividad: buscar trabajo
+41,Huila,4578,4.88,5.251,-0.372,0.684,-1.713,0.969,14,actividad: buscar trabajo
+44,La Guajira,4909,2.811,5.014,-2.203,0.448,-3.08,-1.325,26,actividad: buscar trabajo
+47,Magdalena,4580,3.846,5.388,-1.542,0.459,-2.441,-0.643,18,actividad: buscar trabajo
+50,Meta,4974,7.646,6.715,0.93,0.778,-0.594,2.455,3,actividad: buscar trabajo
+52,Nariño,5095,4.358,4.744,-0.387,0.309,-0.992,0.218,15,actividad: buscar trabajo
+54,Norte de Santander,4721,4.388,6.342,-1.953,0.424,-2.784,-1.123,22,actividad: buscar trabajo
+63,Quindío,4373,3.179,7.529,-4.35,0.419,-5.171,-3.529,33,actividad: buscar trabajo
+66,Risaralda,4747,5.317,7.344,-2.028,0.453,-2.915,-1.14,25,actividad: buscar trabajo
+68,Santander,5741,5.938,6.885,-0.948,0.538,-2.002,0.107,17,actividad: buscar trabajo
+70,Sucre,4879,5.465,5.579,-0.114,0.492,-1.079,0.852,12,actividad: buscar trabajo
+73,Tolima,4832,6.425,5.916,0.509,0.504,-0.478,1.496,5,actividad: buscar trabajo
+76,Valle del Cauca,5411,7.65,7.167,0.482,0.542,-0.579,1.544,6,actividad: buscar trabajo
+81,Arauca,4013,8.174,5.537,2.636,0.555,1.549,3.723,2,actividad: buscar trabajo
+85,Casanare,3950,3.241,6.348,-3.107,0.333,-3.759,-2.454,31,actividad: buscar trabajo
+86,Putumayo,4632,4.799,5.006,-0.208,0.417,-1.025,0.61,13,actividad: buscar trabajo
+88,San Andrés,1423,4.803,7.791,-2.989,0.535,-4.037,-1.941,30,actividad: buscar trabajo
+91,Amazonas,3260,2.716,5.373,-2.657,0.84,-4.303,-1.011,28,actividad: buscar trabajo
+94,Guainía,3710,2.408,4.401,-1.993,0.342,-2.663,-1.322,24,actividad: buscar trabajo
+95,Guaviare,4155,5.029,4.906,0.122,0.437,-0.734,0.979,9,actividad: buscar trabajo
+97,Vaupés,3103,1.929,3.912,-1.982,0.482,-2.926,-1.038,23,actividad: buscar trabajo
+99,Vichada,3971,0.284,3.066,-2.782,0.125,-3.026,-2.537,29,actividad: buscar trabajo
+5,Antioquia,6526,21.327,15.788,5.539,1.631,2.342,8.737,4,actividad: nube
+8,Atlántico,5541,11.372,16.135,-4.762,0.903,-6.533,-2.992,28,actividad: nube
+11,Bogotá,5197,20.724,22.632,-1.908,1.403,-4.657,0.842,17,actividad: nube
+13,Bolívar,5838,11.374,10.713,0.662,1.087,-1.47,2.793,8,actividad: nube
+15,Boyacá,5226,10.219,13.089,-2.87,0.639,-4.124,-1.617,21,actividad: nube
+17,Caldas,4323,13.206,15.562,-2.356,1.34,-4.983,0.271,18,actividad: nube
+18,Caquetá,4368,5.195,8.572,-3.377,0.526,-4.407,-2.347,22,actividad: nube
+19,Cauca,5398,8.357,7.693,0.665,1.011,-1.317,2.646,7,actividad: nube
+20,Cesar,4380,10.852,10.984,-0.131,1.685,-3.433,3.17,10,actividad: nube
+23,Córdoba,5078,3.686,9.046,-5.36,0.424,-6.192,-4.528,30,actividad: nube
+25,Cundinamarca,5985,10.769,14.236,-3.467,0.722,-4.883,-2.051,24,actividad: nube
+27,Chocó,4322,3.893,8.573,-4.68,0.575,-5.807,-3.553,27,actividad: nube
+41,Huila,4578,10.19,10.408,-0.218,0.731,-1.65,1.214,12,actividad: nube
+44,La Guajira,4909,2.707,7.303,-4.596,0.351,-5.285,-3.907,26,actividad: nube
+47,Magdalena,4580,3.54,9.744,-6.205,0.767,-7.708,-4.701,32,actividad: nube
+50,Meta,4974,15.37,13.16,2.21,1.257,-0.253,4.673,6,actividad: nube
+52,Nariño,5095,8.893,9.295,-0.402,0.491,-1.365,0.561,13,actividad: nube
+54,Norte de Santander,4721,9.183,11.656,-2.473,0.842,-4.123,-0.823,19,actividad: nube
+63,Quindío,4373,5.72,14.21,-8.489,0.599,-9.664,-7.315,33,actividad: nube
+66,Risaralda,4747,23.926,14.368,9.558,1.077,7.447,11.668,1,actividad: nube
+68,Santander,5741,21.278,15.192,6.086,1.683,2.787,9.385,2,actividad: nube
+70,Sucre,4879,6.838,9.527,-2.689,0.548,-3.764,-1.614,20,actividad: nube
+73,Tolima,4832,11.201,11.817,-0.615,0.605,-1.801,0.57,14,actividad: nube
+76,Valle del Cauca,5411,19.543,13.923,5.62,1.48,2.718,8.521,3,actividad: nube
+81,Arauca,4013,6.578,7.982,-1.404,0.488,-2.361,-0.447,15,actividad: nube
+85,Casanare,3950,10.802,10.969,-0.168,1.361,-2.835,2.5,11,actividad: nube
+86,Putumayo,4632,12.229,8.879,3.35,0.793,1.796,4.904,5,actividad: nube
+88,San Andrés,1423,16.969,16.486,0.483,1.443,-2.345,3.31,9,actividad: nube
+91,Amazonas,3260,3.574,9.418,-5.845,1.138,-8.075,-3.615,31,actividad: nube
+94,Guainía,3710,3.183,7.559,-4.376,0.5,-5.356,-3.396,25,actividad: nube
+95,Guaviare,4155,8.955,10.63,-1.675,0.605,-2.861,-0.488,16,actividad: nube
+97,Vaupés,3103,2.326,7.595,-5.268,0.68,-6.602,-3.935,29,actividad: nube
+99,Vichada,3971,0.534,3.995,-3.461,0.201,-3.854,-3.067,23,actividad: nube
+5,Antioquia,6526,9.01,6.613,2.397,0.561,1.297,3.497,5,actividad: vender
+8,Atlántico,5541,9.314,7.159,2.155,0.725,0.734,3.577,7,actividad: vender
+11,Bogotá,5197,6.829,8.133,-1.305,0.754,-2.782,0.173,19,actividad: vender
+13,Bolívar,5838,5.753,5.552,0.2,0.474,-0.728,1.128,13,actividad: vender
+15,Boyacá,5226,2.622,5.793,-3.171,0.365,-3.886,-2.456,32,actividad: vender
+17,Caldas,4323,3.995,6.35,-2.355,0.469,-3.273,-1.436,27,actividad: vender
+18,Caquetá,4368,2.895,4.142,-1.247,0.413,-2.056,-0.437,17,actividad: vender
+19,Cauca,5398,2.809,4.134,-1.325,0.361,-2.033,-0.617,20,actividad: vender
+20,Cesar,4380,3.539,5.293,-1.754,0.49,-2.714,-0.793,24,actividad: vender
+23,Córdoba,5078,4.739,4.126,0.613,0.371,-0.115,1.34,10,actividad: vender
+25,Cundinamarca,5985,4.603,6.01,-1.407,0.463,-2.316,-0.499,21,actividad: vender
+27,Chocó,4322,1.135,3.882,-2.747,0.243,-3.224,-2.27,31,actividad: vender
+41,Huila,4578,4.155,5.153,-0.997,0.456,-1.891,-0.104,16,actividad: vender
+44,La Guajira,4909,2.524,3.965,-1.441,0.273,-1.975,-0.907,23,actividad: vender
+47,Magdalena,4580,2.277,4.857,-2.58,0.383,-3.331,-1.828,30,actividad: vender
+50,Meta,4974,4.423,6.438,-2.015,0.61,-3.21,-0.819,25,actividad: vender
+52,Nariño,5095,2.512,5.014,-2.501,0.278,-3.046,-1.957,28,actividad: vender
+54,Norte de Santander,4721,8.458,5.936,2.522,0.856,0.844,4.199,3,actividad: vender
+63,Quindío,4373,4.021,6.528,-2.507,0.593,-3.67,-1.344,29,actividad: vender
+66,Risaralda,4747,8.595,5.888,2.707,1.064,0.622,4.792,2,actividad: vender
+68,Santander,5741,8.122,6.681,1.441,0.704,0.061,2.822,9,actividad: vender
+70,Sucre,4879,3.136,4.403,-1.267,0.439,-2.127,-0.408,18,actividad: vender
+73,Tolima,4832,5.64,5.298,0.341,0.478,-0.596,1.279,12,actividad: vender
+76,Valle del Cauca,5411,8.323,6.498,1.824,0.701,0.451,3.197,8,actividad: vender
+81,Arauca,4013,6.394,3.959,2.434,0.497,1.461,3.408,4,actividad: vender
+85,Casanare,3950,5.899,5.539,0.36,0.588,-0.793,1.513,11,actividad: vender
+86,Putumayo,4632,7.17,4.803,2.367,0.543,1.303,3.431,6,actividad: vender
+88,San Andrés,1423,13.463,7.906,5.557,1.069,3.462,7.651,1,actividad: vender
+91,Amazonas,3260,3.211,5.352,-2.141,0.517,-3.154,-1.129,26,actividad: vender
+94,Guainía,3710,3.238,4.207,-0.969,0.369,-1.692,-0.245,15,actividad: vender
+95,Guaviare,4155,4.614,4.67,-0.056,0.435,-0.909,0.797,14,actividad: vender
+97,Vaupés,3103,0.251,4.084,-3.832,0.355,-4.529,-3.136,33,actividad: vender
+99,Vichada,3971,0.667,2.089,-1.422,0.163,-1.742,-1.103,22,actividad: vender
+5,Antioquia,6526,16.928,12.531,4.396,0.941,2.552,6.241,3,actividad: trabajar en línea por requisito
+8,Atlántico,5541,8.442,12.546,-4.104,0.913,-5.894,-2.315,30,actividad: trabajar en línea por requisito
+11,Bogotá,5197,18.387,17.314,1.073,1.249,-1.376,3.521,8,actividad: trabajar en línea por requisito
+13,Bolívar,5838,10.688,8.349,2.338,0.832,0.707,3.969,5,actividad: trabajar en línea por requisito
+15,Boyacá,5226,6.674,10.151,-3.477,0.62,-4.692,-2.262,26,actividad: trabajar en línea por requisito
+17,Caldas,4323,11.533,12.279,-0.747,0.738,-2.193,0.7,17,actividad: trabajar en línea por requisito
+18,Caquetá,4368,6.244,6.953,-0.709,0.639,-1.962,0.543,16,actividad: trabajar en línea por requisito
+19,Cauca,5398,5.133,6.124,-0.991,0.549,-2.066,0.084,18,actividad: trabajar en línea por requisito
+20,Cesar,4380,4.657,8.632,-3.976,0.599,-5.15,-2.801,29,actividad: trabajar en línea por requisito
+23,Córdoba,5078,3.907,6.718,-2.811,0.392,-3.579,-2.043,24,actividad: trabajar en línea por requisito
+25,Cundinamarca,5985,11.379,11.198,0.181,0.807,-1.4,1.762,11,actividad: trabajar en línea por requisito
+27,Chocó,4322,1.859,6.091,-4.231,0.368,-4.952,-3.51,31,actividad: trabajar en línea por requisito
+41,Huila,4578,6.003,8.627,-2.624,0.661,-3.92,-1.327,23,actividad: trabajar en línea por requisito
+44,La Guajira,4909,3.979,5.634,-1.655,0.469,-2.574,-0.736,19,actividad: trabajar en línea por requisito
+47,Magdalena,4580,6.844,7.436,-0.593,0.733,-2.029,0.843,14,actividad: trabajar en línea por requisito
+50,Meta,4974,12.07,10.899,1.172,0.914,-0.619,2.962,7,actividad: trabajar en línea por requisito
+52,Nariño,5095,4.191,7.842,-3.651,0.51,-4.651,-2.651,27,actividad: trabajar en línea por requisito
+54,Norte de Santander,4721,12.122,9.639,2.484,0.9,0.719,4.248,4,actividad: trabajar en línea por requisito
+63,Quindío,4373,9.459,11.826,-2.367,0.617,-3.576,-1.159,22,actividad: trabajar en línea por requisito
+66,Risaralda,4747,11.273,11.453,-0.18,0.985,-2.11,1.75,13,actividad: trabajar en línea por requisito
+68,Santander,5741,17.828,12.236,5.592,1.423,2.802,8.382,2,actividad: trabajar en línea por requisito
+70,Sucre,4879,3.424,7.153,-3.729,0.436,-4.583,-2.875,28,actividad: trabajar en línea por requisito
+73,Tolima,4832,11.458,9.345,2.112,0.822,0.5,3.724,6,actividad: trabajar en línea por requisito
+76,Valle del Cauca,5411,9.872,12.024,-2.152,0.718,-3.558,-0.745,20,actividad: trabajar en línea por requisito
+81,Arauca,4013,7.099,6.503,0.596,0.604,-0.589,1.78,9,actividad: trabajar en línea por requisito
+85,Casanare,3950,8.327,9.019,-0.691,0.862,-2.382,0.999,15,actividad: trabajar en línea por requisito
+86,Putumayo,4632,8.041,7.646,0.395,0.557,-0.696,1.487,10,actividad: trabajar en línea por requisito
+88,San Andrés,1423,22.791,14.749,8.042,1.456,5.189,10.895,1,actividad: trabajar en línea por requisito
+91,Amazonas,3260,2.649,8.228,-5.578,0.844,-7.231,-3.925,33,actividad: trabajar en línea por requisito
+94,Guainía,3710,2.34,6.611,-4.272,0.382,-5.02,-3.523,32,actividad: trabajar en línea por requisito
+95,Guaviare,4155,8.597,8.713,-0.115,0.548,-1.189,0.958,12,actividad: trabajar en línea por requisito
+97,Vaupés,3103,3.124,6.153,-3.029,0.481,-3.972,-2.087,25,actividad: trabajar en línea por requisito
+99,Vichada,3971,0.875,3.104,-2.228,0.182,-2.584,-1.872,21,actividad: trabajar en línea por requisito
+5,Antioquia,6526,65.939,62.954,2.985,2.669,-2.246,8.216,15,actividad: llamadas
+8,Atlántico,5541,70.764,63.396,7.367,1.77,3.898,10.837,11,actividad: llamadas
+11,Bogotá,5197,39.754,71.487,-31.732,1.991,-35.635,-27.83,29,actividad: llamadas
+13,Bolívar,5838,63.044,59.941,3.103,1.898,-0.618,6.824,14,actividad: llamadas
+15,Boyacá,5226,59.739,62.447,-2.708,2.341,-7.297,1.881,23,actividad: llamadas
+17,Caldas,4323,63.146,63.548,-0.402,1.793,-3.916,3.113,20,actividad: llamadas
+18,Caquetá,4368,57.706,59.374,-1.668,3.95,-9.41,6.074,21,actividad: llamadas
+19,Cauca,5398,67.724,58.369,9.355,2.806,3.856,14.854,9,actividad: llamadas
+20,Cesar,4380,61.669,59.789,1.88,2.444,-2.91,6.67,17,actividad: llamadas
+23,Córdoba,5078,52.669,58.502,-5.833,1.789,-9.34,-2.326,26,actividad: llamadas
+25,Cundinamarca,5985,60.97,63.515,-2.545,3.137,-8.693,3.603,22,actividad: llamadas
+27,Chocó,4322,49.668,55.898,-6.23,3.417,-12.928,0.468,27,actividad: llamadas
+41,Huila,4578,77.184,60.771,16.413,1.799,12.886,19.939,3,actividad: llamadas
+44,La Guajira,4909,49.621,55.082,-5.461,1.343,-8.092,-2.829,25,actividad: llamadas
+47,Magdalena,4580,72.309,59.602,12.707,3.331,6.178,19.235,5,actividad: llamadas
+50,Meta,4974,65.102,63.544,1.558,1.757,-1.886,5.002,19,actividad: llamadas
+52,Nariño,5095,63.573,60.083,3.49,2.436,-1.285,8.265,13,actividad: llamadas
+54,Norte de Santander,4721,81.795,60.864,20.93,1.116,18.744,23.117,1,actividad: llamadas
+63,Quindío,4373,74.411,62.146,12.264,1.323,9.672,14.857,6,actividad: llamadas
+66,Risaralda,4747,76.506,62.423,14.083,2.558,9.069,19.097,4,actividad: llamadas
+68,Santander,5741,81.003,62.68,18.324,1.083,16.201,20.447,2,actividad: llamadas
+70,Sucre,4879,59.559,57.821,1.738,1.546,-1.292,4.768,18,actividad: llamadas
+73,Tolima,4832,72.346,61.336,11.01,1.869,7.347,14.674,7,actividad: llamadas
+76,Valle del Cauca,5411,71.807,62.43,9.377,1.77,5.908,12.847,8,actividad: llamadas
+81,Arauca,4013,63.986,59.288,4.698,1.499,1.76,7.635,12,actividad: llamadas
+85,Casanare,3950,56.347,61.118,-4.771,2.584,-9.836,0.294,24,actividad: llamadas
+86,Putumayo,4632,70.046,60.737,9.309,1.304,6.752,11.865,10,actividad: llamadas
+88,San Andrés,1423,42.146,65.165,-23.019,2.553,-28.024,-18.014,28,actividad: llamadas
+91,Amazonas,3260,24.925,61.38,-36.454,2.637,-41.623,-31.286,31,actividad: llamadas
+94,Guainía,3710,18.328,56.494,-38.166,2.179,-42.436,-33.896,33,actividad: llamadas
+95,Guaviare,4155,64.018,61.389,2.629,1.633,-0.571,5.83,16,actividad: llamadas
+97,Vaupés,3103,21.374,56.147,-34.773,1.751,-38.204,-31.342,30,actividad: llamadas
+99,Vichada,3971,13.802,51.66,-37.858,1.179,-40.168,-35.548,32,actividad: llamadas
+5,Antioquia,6526,9.414,7.342,2.072,0.914,0.281,3.862,5,actividad: opinar sobre productos
+8,Atlántico,5541,6.311,7.042,-0.731,0.746,-2.192,0.73,15,actividad: opinar sobre productos
+11,Bogotá,5197,13.613,8.466,5.147,1.584,2.042,8.253,1,actividad: opinar sobre productos
+13,Bolívar,5838,5.723,4.807,0.916,0.807,-0.666,2.499,9,actividad: opinar sobre productos
+15,Boyacá,5226,3.924,5.853,-1.929,0.504,-2.916,-0.941,20,actividad: opinar sobre productos
+17,Caldas,4323,4.0,7.152,-3.152,0.535,-4.202,-2.103,26,actividad: opinar sobre productos
+18,Caquetá,4368,0.648,3.852,-3.204,0.239,-3.672,-2.736,28,actividad: opinar sobre productos
+19,Cauca,5398,2.307,3.504,-1.196,0.398,-1.977,-0.415,17,actividad: opinar sobre productos
+20,Cesar,4380,3.53,4.866,-1.336,0.773,-2.852,0.18,18,actividad: opinar sobre productos
+23,Córdoba,5078,0.645,3.994,-3.349,0.272,-3.883,-2.815,30,actividad: opinar sobre productos
+25,Cundinamarca,5985,2.366,6.484,-4.118,0.327,-4.759,-3.477,33,actividad: opinar sobre productos
+27,Chocó,4322,0.655,3.613,-2.958,0.227,-3.404,-2.512,23,actividad: opinar sobre productos
+41,Huila,4578,4.682,4.698,-0.015,0.852,-1.685,1.654,12,actividad: opinar sobre productos
+44,La Guajira,4909,2.964,3.158,-0.194,1.363,-2.865,2.478,13,actividad: opinar sobre productos
+47,Magdalena,4580,0.561,4.407,-3.846,0.325,-4.484,-3.208,31,actividad: opinar sobre productos
+50,Meta,4974,7.547,6.018,1.529,0.718,0.123,2.936,6,actividad: opinar sobre productos
+52,Nariño,5095,1.291,4.353,-3.062,0.264,-3.58,-2.545,25,actividad: opinar sobre productos
+54,Norte de Santander,4721,7.826,5.238,2.589,1.139,0.356,4.822,4,actividad: opinar sobre productos
+63,Quindío,4373,2.407,6.505,-4.098,0.389,-4.86,-3.336,32,actividad: opinar sobre productos
+66,Risaralda,4747,9.114,6.474,2.64,0.891,0.893,4.387,2,actividad: opinar sobre productos
+68,Santander,5741,9.454,6.833,2.62,1.269,0.133,5.108,3,actividad: opinar sobre productos
+70,Sucre,4879,1.19,4.152,-2.961,0.26,-3.471,-2.452,24,actividad: opinar sobre productos
+73,Tolima,4832,5.762,5.36,0.402,0.6,-0.774,1.579,11,actividad: opinar sobre productos
+76,Valle del Cauca,5411,4.745,6.841,-2.095,0.466,-3.009,-1.181,21,actividad: opinar sobre productos
+81,Arauca,4013,4.17,3.57,0.6,0.496,-0.372,1.572,10,actividad: opinar sobre productos
+85,Casanare,3950,1.68,4.89,-3.21,0.283,-3.764,-2.655,29,actividad: opinar sobre productos
+86,Putumayo,4632,3.601,4.047,-0.446,0.409,-1.247,0.355,14,actividad: opinar sobre productos
+88,San Andrés,1423,8.409,7.374,1.035,0.889,-0.707,2.777,7,actividad: opinar sobre productos
+91,Amazonas,3260,1.015,4.21,-3.195,0.611,-4.394,-1.997,27,actividad: opinar sobre productos
+94,Guainía,3710,0.668,3.435,-2.767,0.198,-3.155,-2.38,22,actividad: opinar sobre productos
+95,Guaviare,4155,5.592,4.621,0.972,0.64,-0.284,2.227,8,actividad: opinar sobre productos
+97,Vaupés,3103,2.482,3.419,-0.937,0.507,-1.932,0.057,16,actividad: opinar sobre productos
+99,Vichada,3971,0.395,1.881,-1.486,0.131,-1.744,-1.229,19,actividad: opinar sobre productos
+5,Antioquia,6526,22.227,14.888,7.339,1.205,4.978,9.701,5,actividad: subir contenido
+8,Atlántico,5541,16.001,15.535,0.465,1.245,-1.976,2.907,11,actividad: subir contenido
+11,Bogotá,5197,15.216,19.003,-3.788,1.435,-6.6,-0.975,21,actividad: subir contenido
+13,Bolívar,5838,16.12,12.023,4.097,1.523,1.112,7.081,7,actividad: subir contenido
+15,Boyacá,5226,11.328,13.473,-2.145,1.067,-4.236,-0.054,18,actividad: subir contenido
+17,Caldas,4323,13.2,14.954,-1.754,1.026,-3.765,0.256,16,actividad: subir contenido
+18,Caquetá,4368,2.122,10.707,-8.585,0.393,-9.355,-7.814,31,actividad: subir contenido
+19,Cauca,5398,6.019,10.115,-4.096,0.944,-5.946,-2.245,23,actividad: subir contenido
+20,Cesar,4380,7.517,12.22,-4.703,1.334,-7.317,-2.089,25,actividad: subir contenido
+23,Córdoba,5078,3.015,10.8,-7.785,0.52,-8.805,-6.765,30,actividad: subir contenido
+25,Cundinamarca,5985,6.249,14.91,-8.661,0.766,-10.161,-7.16,32,actividad: subir contenido
+27,Chocó,4322,8.459,10.112,-1.652,1.188,-3.98,0.676,15,actividad: subir contenido
+41,Huila,4578,12.041,11.961,0.08,1.347,-2.56,2.719,13,actividad: subir contenido
+44,La Guajira,4909,5.238,9.391,-4.153,0.647,-5.421,-2.885,24,actividad: subir contenido
+47,Magdalena,4580,19.159,11.235,7.924,2.242,3.531,12.318,3,actividad: subir contenido
+50,Meta,4974,18.731,14.003,4.729,1.153,2.469,6.988,6,actividad: subir contenido
+52,Nariño,5095,4.246,11.18,-6.934,0.635,-8.179,-5.69,29,actividad: subir contenido
+54,Norte de Santander,4721,14.841,12.665,2.176,1.529,-0.821,5.173,8,actividad: subir contenido
+63,Quindío,4373,13.55,14.155,-0.605,1.046,-2.655,1.446,14,actividad: subir contenido
+66,Risaralda,4747,16.046,14.297,1.749,1.122,-0.45,3.949,9,actividad: subir contenido
+68,Santander,5741,26.928,14.335,12.593,2.592,7.513,17.672,1,actividad: subir contenido
+70,Sucre,4879,7.788,10.896,-3.108,1.212,-5.483,-0.733,20,actividad: subir contenido
+73,Tolima,4832,13.062,12.676,0.386,1.327,-2.215,2.987,12,actividad: subir contenido
+76,Valle del Cauca,5411,15.205,14.61,0.595,1.24,-1.835,3.025,10,actividad: subir contenido
+81,Arauca,4013,8.37,10.276,-1.906,0.714,-3.306,-0.506,17,actividad: subir contenido
+85,Casanare,3950,5.905,12.49,-6.585,0.831,-8.214,-4.956,28,actividad: subir contenido
+86,Putumayo,4632,18.39,10.815,7.575,1.069,5.48,9.67,4,actividad: subir contenido
+88,San Andrés,1423,27.489,16.194,11.295,2.943,5.526,17.063,2,actividad: subir contenido
+91,Amazonas,3260,1.683,11.624,-9.941,0.866,-11.638,-8.244,33,actividad: subir contenido
+94,Guainía,3710,3.616,9.84,-6.224,0.607,-7.414,-5.033,27,actividad: subir contenido
+95,Guaviare,4155,8.318,12.142,-3.824,0.696,-5.187,-2.461,22,actividad: subir contenido
+97,Vaupés,3103,7.339,9.754,-2.415,1.351,-5.063,0.233,19,actividad: subir contenido
+99,Vichada,3971,1.458,6.671,-5.213,0.308,-5.817,-4.609,26,actividad: subir contenido
+5,Antioquia,6526,17.736,13.388,4.349,1.278,1.843,6.854,2,actividad: consultas educativas
+8,Atlántico,5541,11.617,14.877,-3.26,0.916,-5.056,-1.464,25,actividad: consultas educativas
+11,Bogotá,5197,17.055,17.088,-0.033,1.406,-2.788,2.722,14,actividad: consultas educativas
+13,Bolívar,5838,14.723,11.37,3.353,1.094,1.208,5.498,6,actividad: consultas educativas
+15,Boyacá,5226,16.318,12.904,3.414,0.698,2.046,4.782,5,actividad: consultas educativas
+17,Caldas,4323,16.068,13.541,2.527,1.055,0.46,4.594,8,actividad: consultas educativas
+18,Caquetá,4368,4.855,9.474,-4.619,0.57,-5.737,-3.501,28,actividad: consultas educativas
+19,Cauca,5398,11.141,9.004,2.137,1.049,0.082,4.193,10,actividad: consultas educativas
+20,Cesar,4380,6.512,11.774,-5.262,0.855,-6.938,-3.587,30,actividad: consultas educativas
+23,Córdoba,5078,5.072,10.444,-5.372,0.398,-6.152,-4.592,32,actividad: consultas educativas
+25,Cundinamarca,5985,7.746,13.098,-5.352,0.576,-6.48,-4.223,31,actividad: consultas educativas
+27,Chocó,4322,14.317,10.803,3.514,1.218,1.127,5.902,4,actividad: consultas educativas
+41,Huila,4578,7.411,10.443,-3.032,0.714,-4.432,-1.632,24,actividad: consultas educativas
+44,La Guajira,4909,7.59,9.766,-2.176,0.696,-3.541,-0.812,21,actividad: consultas educativas
+47,Magdalena,4580,12.025,10.766,1.259,0.972,-0.647,3.165,11,actividad: consultas educativas
+50,Meta,4974,9.618,12.06,-2.442,0.716,-3.845,-1.038,23,actividad: consultas educativas
+52,Nariño,5095,10.481,9.929,0.552,0.732,-0.882,1.986,13,actividad: consultas educativas
+54,Norte de Santander,4721,15.141,11.212,3.929,1.167,1.642,6.215,3,actividad: consultas educativas
+63,Quindío,4373,11.235,12.46,-1.225,0.83,-2.852,0.403,17,actividad: consultas educativas
+66,Risaralda,4747,15.322,12.805,2.517,0.721,1.103,3.93,9,actividad: consultas educativas
+68,Santander,5741,17.901,13.277,4.624,0.799,3.058,6.19,1,actividad: consultas educativas
+70,Sucre,4879,8.987,10.894,-1.907,0.642,-3.165,-0.649,18,actividad: consultas educativas
+73,Tolima,4832,9.578,11.532,-1.953,0.662,-3.251,-0.656,19,actividad: consultas educativas
+76,Valle del Cauca,5411,12.798,13.104,-0.306,0.748,-1.772,1.161,15,actividad: consultas educativas
+81,Arauca,4013,11.563,8.568,2.995,0.808,1.411,4.58,7,actividad: consultas educativas
+85,Casanare,3950,3.182,11.342,-8.16,0.45,-9.041,-7.278,33,actividad: consultas educativas
+86,Putumayo,4632,8.862,9.186,-0.324,0.588,-1.477,0.828,16,actividad: consultas educativas
+88,San Andrés,1423,10.108,12.351,-2.243,1.023,-4.249,-0.237,22,actividad: consultas educativas
+91,Amazonas,3260,4.923,10.098,-5.175,0.731,-6.607,-3.743,29,actividad: consultas educativas
+94,Guainía,3710,4.857,9.036,-4.178,0.539,-5.234,-3.122,27,actividad: consultas educativas
+95,Guaviare,4155,11.234,10.333,0.901,0.726,-0.521,2.323,12,actividad: consultas educativas
+97,Vaupés,3103,6.639,8.655,-2.016,1.028,-4.03,-0.002,20,actividad: consultas educativas
+99,Vichada,3971,2.079,6.256,-4.177,0.47,-5.098,-3.256,26,actividad: consultas educativas
+5,Antioquia,6526,25.629,21.174,4.455,1.945,0.642,8.268,4,actividad: gestiones médicas
+8,Atlántico,5541,18.421,21.357,-2.936,1.587,-6.046,0.174,17,actividad: gestiones médicas
+11,Bogotá,5197,30.514,24.449,6.065,1.9,2.341,9.79,3,actividad: gestiones médicas
+13,Bolívar,5838,16.471,16.107,0.363,0.896,-1.393,2.12,8,actividad: gestiones médicas
+15,Boyacá,5226,16.599,17.708,-1.109,0.877,-2.828,0.61,9,actividad: gestiones médicas
+17,Caldas,4323,23.297,20.996,2.301,1.31,-0.267,4.869,6,actividad: gestiones médicas
+18,Caquetá,4368,1.565,14.073,-12.508,0.399,-13.29,-11.727,31,actividad: gestiones médicas
+19,Cauca,5398,10.883,12.817,-1.933,1.084,-4.058,0.191,13,actividad: gestiones médicas
+20,Cesar,4380,6.431,16.223,-9.791,0.961,-11.674,-7.908,29,actividad: gestiones médicas
+23,Córdoba,5078,6.507,14.07,-7.563,0.979,-9.482,-5.643,24,actividad: gestiones médicas
+25,Cundinamarca,5985,16.828,19.868,-3.04,1.023,-5.045,-1.035,18,actividad: gestiones médicas
+27,Chocó,4322,2.776,12.452,-9.676,0.569,-10.791,-8.56,28,actividad: gestiones médicas
+41,Huila,4578,18.94,15.528,3.411,1.406,0.656,6.167,5,actividad: gestiones médicas
+44,La Guajira,4909,2.268,11.81,-9.543,0.346,-10.221,-8.864,27,actividad: gestiones médicas
+47,Magdalena,4580,12.737,15.031,-2.294,1.62,-5.469,0.881,15,actividad: gestiones médicas
+50,Meta,4974,17.612,18.848,-1.236,1.378,-3.937,1.465,10,actividad: gestiones médicas
+52,Nariño,5095,11.781,14.111,-2.33,1.119,-4.522,-0.137,16,actividad: gestiones médicas
+54,Norte de Santander,4721,15.132,17.252,-2.12,1.149,-4.373,0.132,14,actividad: gestiones médicas
+63,Quindío,4373,15.743,19.946,-4.203,0.935,-6.036,-2.37,20,actividad: gestiones médicas
+66,Risaralda,4747,27.652,20.054,7.599,2.596,2.511,12.687,2,actividad: gestiones médicas
+68,Santander,5741,29.146,20.101,9.045,2.234,4.665,13.424,1,actividad: gestiones médicas
+70,Sucre,4879,12.883,14.27,-1.387,1.009,-3.364,0.591,11,actividad: gestiones médicas
+73,Tolima,4832,18.18,17.267,0.914,1.189,-1.417,3.244,7,actividad: gestiones médicas
+76,Valle del Cauca,5411,19.309,20.85,-1.541,1.137,-3.77,0.688,12,actividad: gestiones médicas
+81,Arauca,4013,10.257,13.652,-3.395,0.835,-5.032,-1.759,19,actividad: gestiones médicas
+85,Casanare,3950,8.902,16.355,-7.453,0.754,-8.931,-5.975,23,actividad: gestiones médicas
+86,Putumayo,4632,7.428,13.819,-6.391,0.509,-7.39,-5.393,21,actividad: gestiones médicas
+88,San Andrés,1423,5.155,23.192,-18.037,0.77,-19.546,-16.528,33,actividad: gestiones médicas
+91,Amazonas,3260,1.71,14.6,-12.889,1.028,-14.904,-10.874,32,actividad: gestiones médicas
+94,Guainía,3710,3.296,11.887,-8.591,0.495,-9.562,-7.621,26,actividad: gestiones médicas
+95,Guaviare,4155,8.894,15.611,-6.717,0.638,-7.967,-5.466,22,actividad: gestiones médicas
+97,Vaupés,3103,1.368,11.913,-10.545,0.651,-11.822,-9.269,30,actividad: gestiones médicas
+99,Vichada,3971,0.415,8.078,-7.663,0.206,-8.067,-7.258,25,actividad: gestiones médicas
+5,Antioquia,1101,9.46,14.535,-5.076,1.25,-7.527,-2.625,24,"exploratorio: solo capitales, uso de IA"
+8,Atlántico,1461,8.364,11.641,-3.278,1.123,-5.479,-1.077,19,"exploratorio: solo capitales, uso de IA"
+11,Bogotá,5197,14.438,13.997,0.442,1.288,-2.082,2.965,13,"exploratorio: solo capitales, uso de IA"
+13,Bolívar,1976,14.254,9.874,4.38,1.539,1.364,7.396,4,"exploratorio: solo capitales, uso de IA"
+15,Boyacá,1039,17.549,14.997,2.552,1.54,-0.466,5.569,7,"exploratorio: solo capitales, uso de IA"
+17,Caldas,1368,18.433,14.228,4.205,1.781,0.714,7.695,5,"exploratorio: solo capitales, uso de IA"
+18,Caquetá,1583,3.319,8.452,-5.133,0.659,-6.425,-3.841,25,"exploratorio: solo capitales, uso de IA"
+19,Cauca,1131,7.164,9.286,-2.122,0.976,-4.036,-0.209,17,"exploratorio: solo capitales, uso de IA"
+20,Cesar,1420,2.016,9.921,-7.905,0.866,-9.603,-6.208,31,"exploratorio: solo capitales, uso de IA"
+23,Córdoba,1498,3.902,9.633,-5.731,0.943,-7.579,-3.883,27,"exploratorio: solo capitales, uso de IA"
+27,Chocó,1047,14.792,10.962,3.83,1.904,0.098,7.561,6,"exploratorio: solo capitales, uso de IA"
+41,Huila,1068,4.424,12.172,-7.748,1.142,-9.986,-5.509,30,"exploratorio: solo capitales, uso de IA"
+44,La Guajira,1327,1.208,6.907,-5.698,0.582,-6.84,-4.557,26,"exploratorio: solo capitales, uso de IA"
+47,Magdalena,1422,5.825,9.775,-3.95,1.018,-5.944,-1.955,21,"exploratorio: solo capitales, uso de IA"
+50,Meta,1730,10.315,10.65,-0.336,0.92,-2.139,1.468,15,"exploratorio: solo capitales, uso de IA"
+52,Nariño,1262,17.68,12.364,5.316,1.747,1.893,8.74,2,"exploratorio: solo capitales, uso de IA"
+54,Norte de Santander,1413,8.208,8.498,-0.29,1.21,-2.662,2.081,14,"exploratorio: solo capitales, uso de IA"
+63,Quindío,1443,12.304,10.853,1.451,1.218,-0.935,3.838,11,"exploratorio: solo capitales, uso de IA"
+66,Risaralda,1891,15.257,10.666,4.592,1.566,1.522,7.662,3,"exploratorio: solo capitales, uso de IA"
+68,Santander,936,15.163,14.375,0.788,1.576,-2.302,3.878,12,"exploratorio: solo capitales, uso de IA"
+70,Sucre,1335,7.222,9.312,-2.09,0.933,-3.918,-0.261,16,"exploratorio: solo capitales, uso de IA"
+73,Tolima,1382,12.888,10.928,1.96,1.144,-0.281,4.202,8,"exploratorio: solo capitales, uso de IA"
+76,Valle del Cauca,1504,19.473,9.761,9.712,1.86,6.066,13.359,1,"exploratorio: solo capitales, uso de IA"
+81,Arauca,1210,3.968,6.684,-2.716,0.792,-4.267,-1.164,18,"exploratorio: solo capitales, uso de IA"
+85,Casanare,1414,0.302,9.098,-8.796,0.605,-9.982,-7.61,32,"exploratorio: solo capitales, uso de IA"
+86,Putumayo,1170,9.977,8.227,1.75,1.844,-1.865,5.365,10,"exploratorio: solo capitales, uso de IA"
+88,San Andrés,1423,3.041,9.565,-6.524,0.521,-7.545,-5.503,29,"exploratorio: solo capitales, uso de IA"
+91,Amazonas,2497,0.528,6.458,-5.93,0.437,-6.786,-5.074,28,"exploratorio: solo capitales, uso de IA"
+94,Guainía,2857,1.577,5.532,-3.954,0.365,-4.67,-3.239,22,"exploratorio: solo capitales, uso de IA"
+95,Guaviare,2755,9.336,7.481,1.855,0.699,0.484,3.225,9,"exploratorio: solo capitales, uso de IA"
+97,Vaupés,2547,1.172,4.75,-3.578,0.423,-4.407,-2.749,20,"exploratorio: solo capitales, uso de IA"
+99,Vichada,1357,0.861,5.638,-4.778,0.532,-5.821,-3.734,23,"exploratorio: solo capitales, uso de IA"

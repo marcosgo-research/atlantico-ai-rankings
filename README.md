@@ -17,6 +17,8 @@ de Barranquilla?
 - `src/huella.py`: cambio en las ocupaciones expuestas de Barranquilla (H4)
 - `src/secop/`, `docs/datos_secop.md`: contratos públicos de IA
 
-Estado: todo auditado (`results/auditoria/`, `results/auditoria2/`). El Atlántico usa IA más de lo esperado, no
-menos. No se detecta huella en el empleo, aunque solo se verían efectos de unos 14 puntos. El sector público compra
-poca IA y queda hacia la mitad de la tabla. Sigue el plan de escritura.
+- `src/replica_ecv.py`, `src/diagnostico_encuestas.py`: réplica con la ECV 2025 (`src/descargar_ecv.sh` baja los datos)
+
+Estado: **la ventaja del Atlántico en uso de IA (ENTIC 2024) no se replica en la ECV 2025, donde sale por debajo de lo
+esperado.** Lo que coincide en ambas encuestas es un uso menor de herramientas digitales ligadas al trabajo: nube,
+correo y trabajo en línea. No se detecta huella en el empleo. En auditoría.
