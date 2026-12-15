@@ -82,11 +82,23 @@ fechar y describir programas, nunca como medida de impacto.
 
 ## 7. Fases
 
-1. Comprobar cobertura de cada fuente, sin mirar resultados.
+1. Comprobar cobertura de cada fuente, sin mirar resultados. Hecho para ENTIC, Anthropic y SECOP; falta GEIH.
 2. Pasos 1 a 3: brecha de uso. **Es el núcleo; si no se sostiene, no se sigue con el resto.**
 3. Pasos 4 y 5.
 4. Plan de escritura (`docs/plan_escritura.md`), artículo y revisión final.
 
 ## 8. Cambios al plan
 
-Ninguno todavía.
+**2026-12-15, tras comprobar la cobertura** (sin ver ningún valor nuevo del Atlántico):
+
+- Paso 1 hecho: los microdatos de ENTIC reproducen las cinco cifras publicadas que se probaron (18,0
+  nacional; 25,2 Bogotá; 25,0 Santander; 24,7 Quindío; 23,8 Atlántico). `src/reproduce_entic.py`.
+- ENTIC tiene 5.500 personas del Atlántico; 4.061 respondieron a la pregunta de IA.
+- ENTIC **no trae la ocupación concreta**, solo actividad principal y posición en el empleo. El "tipo de
+  empleo" del modelo usa esas dos. Sí trae el ingreso del hogar, que se añade como predictor.
+- ENTIC **no muestra estrato ni conglomerado** con ese nombre. Si se confirma en el diccionario, se
+  remuestrean hogares y se avisa de que el intervalo puede quedar corto.
+- Anthropic publica regiones de Colombia desde noviembre de 2025, no desde septiembre: cuatro periodos
+  (nov. 2025, feb., abr. y may. 2026) y entre 18 y 23 departamentos. Los que faltan son los de poco uso,
+  así que la comparación solo vale entre los publicados.
+- SECOP II: 193.186 contratos del Atlántico, de 2016 a diciembre de 2026.

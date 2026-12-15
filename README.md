@@ -9,5 +9,6 @@ de Barranquilla?
 - `docs/tangentes.md`: ideas aparcadas
 - `data/raw/SOURCES.md`: origen y estado de cada fuente
 - `src/cobertura.py`: comprueba la cobertura de las fuentes sin mostrar resultados
+- `src/reproduce_entic.py`: reproduce cifras publicadas por el DANE
 
-Estado: montaje. Todavía no hay resultados propios.
+Estado: fuentes comprobadas. Todavía no hay resultados propios.
