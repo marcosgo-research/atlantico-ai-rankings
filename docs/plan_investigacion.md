@@ -208,3 +208,42 @@ escrito arriba:
 - *Distrito:* ningún contrato de 2023 a 2026 nombra la IA como objeto, pero en 2023 siguió pagando la
   plataforma que aloja a ALBA (826 millones de pesos, CO1.PCCNTR.4900622). No se puede decir "no compró IA".
 - *Cámara de Comercio:* se confirma, con 300 a 321 contratos de formación según el criterio.
+
+## 9. Segunda ronda: réplica y conversión (fijada el 2026-12-15, antes de abrir los datos)
+
+Pregunta: ¿es real la ventaja del Atlántico en uso de IA, y ese uso llega al trabajo y a los negocios?
+Del archivo de 2025 solo se ha leído el diccionario; no se ha descargado aún el módulo con la pregunta de IA.
+
+**9.1 Réplica en la ECV 2025** (DANE, catálogo 905; pregunta P1083S21, "usar herramientas de IA"). Otra
+encuesta, otro año y otro diseño.
+
+- *Principal, uno solo:* misma brecha de la sección 8: 15 a 64 años, quien no usa internet cuenta como
+  "no", logístico ponderado ajustado sin el departamento. Predictores: sexo × 5 años de edad, nivel educativo
+  (P8587), zona, actividad (P6240), posición (P6435) e ingreso del hogar en deciles nacionales.
+- *Error:* ahora con el diseño real: estratos (ESTRATO2020) y conglomerados (municipio si el estrato tiene
+  varios; segmento si tiene uno). Los estratos con un solo conglomerado se centran en la media general.
+- *Se replica* si la brecha supera 2 puntos, el intervalo excluye cero y el puesto es 11 o mejor. *No se
+  replica* si es menor de 2 puntos. En otro caso, réplica parcial. Se informa salga lo que salga.
+- *Estabilidad de la medición:* correlación de Spearman entre las 33 brechas de 2024 y 2025. Cercana a cero
+  indicaría que buena parte es ruido de aplicación. Se mira aparte Huila, sospechosa en 2024.
+- *Control:* añadir asistencia escolar (P8586), que ENTIC no tenía, y repetir solo con quienes no estudian.
+
+**9.2 Conversión en las personas (H3), ECV 2025.** Ocupados de 15 a 64 años que **no estudian**.
+
+- *Principal:* entre los que usan IA, proporción que además vende por internet (P1083S14) o trabaja en línea
+  como requisito de su empleo o actividad (P1083S15), observada menos esperada. **H3 se apoya** si es
+  negativa y su intervalo excluye cero. Es coincidencia en la misma persona, no prueba de que use la IA
+  para eso.
+- *Secundarios:* uso de IA entre estos ocupados; lo mismo en ocupaciones expuestas y no expuestas (grupos A de
+  la OIT, por P6370S2); y cada actividad económica por separado en todos los ocupados.
+
+**9.3 Conversión en los negocios, EMICRON** (micronegocios de hasta 9 personas, 24 ciudades, 2025).
+
+- *Principal:* vende por internet mediante plataforma (P1006_7), Barranquilla A. M. frente a lo esperado por rama
+  (12 grupos), tamaño y sexo, edad y educación del propietario, si están en el archivo. Ajuste sin Barranquilla.
+- *Secundarios:* internet (P2524), página web (P2532), redes sociales (P1559), compra en línea (P1006_6); y los años
+  2022 a 2024 para ver si es estable.
+- *Apoya* la pista de ENTIC si es negativa y Barranquilla queda en el tercio inferior de las 24 ciudades.
+  La encuesta **no pregunta por IA**: mide digitalización, no uso de IA.
+
+Con varias pruebas, solo las tres "principales" deciden; el resto describe.
