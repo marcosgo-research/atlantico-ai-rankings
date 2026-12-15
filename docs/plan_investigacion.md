@@ -311,3 +311,17 @@ literatura quién ha medido el error no muestral de estas encuestas. **No se ha 
 brecha departamental que cambia de un año a otro sin ser muestral es de 2 a 4 veces el error muestral, y el orden de
 los departamentos se parece poco entre años seguidos (Spearman de 0,18 a 0,73; mediana 0,45). Límite: parte de ese
 cambio puede ser real o venir de cambios del cuestionario, y hay que separarlo antes de publicar.
+
+**10.1 ¿Cambio real, cambio de cuestionario o ruido de aplicación?** (fijado el 2026-12-15, antes de calcularlo). El autor
+aprobó la reformulación. Tres pruebas sobre las brechas departamentales:
+
+1. *Mismo año, dos encuestas.* En 2024 hay ENTIC y ECV. Entre ellas no cabe cambio real apreciable. Se compara la
+   discrepancia entre ambas con el error muestral conjunto y con el cambio de la ECV entre años seguidos.
+2. *Mismo cuestionario, años seguidos.* Se separan los pares de años según si la pregunta, la lista de opciones y su orden
+   son idénticos. Si la variación anual no muestral es similar en ambos grupos, el cuestionario no la explica.
+3. *Control negativo.* El mismo cálculo con características que casi no cambian de un año a otro: educación superior
+   terminada y sexo en personas de 35 a 64 años, y bienes duraderos del hogar. Si ahí la variación no muestral es cercana
+   a cero, el error de diseño está bien calculado y el exceso es propio de las preguntas digitales.
+
+*Lectura:* si (1) es mucho mayor que el error conjunto y (3) sale limpio, domina la medición. Si (3) también falla, el error
+muestral está subestimado y hay que corregir la afirmación central. Si (1) es pequeño, parte del cambio es real.

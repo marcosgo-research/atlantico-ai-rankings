@@ -1,4 +1,4 @@
-# Plan de escritura (v1, 2026-12-15; pendiente de confirmar por el autor)
+# Plan de escritura (v1, 2026-12-15; confirmado por el autor el 2026-12-15)
 
 - **Intención.** Que nadie decida ni presuma con un puesto departamental de uso de IA que otra encuesta oficial contradice, y
   decir qué haría falta para medirlo bien.
