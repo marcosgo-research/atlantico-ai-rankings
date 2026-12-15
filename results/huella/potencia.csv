@@ -1,0 +1,5 @@
+grupo,resultado,placebo_efecto,placebo_ee,placebo_p,tau_previo,ee_muestreo_previsto,emd_sin_tau,emd
+grupo_a,empleo,0.02228,0.05054,0.56522,0.02727,0.02308,0.06462,0.10003
+grupo_a,horas_normales,0.01262,0.01904,0.56522,0.01238,0.00784,0.02196,0.04103
+grupo_b,empleo,0.05001,0.07365,0.43478,0.02551,0.03769,0.10554,0.12743
+grupo_b,horas_normales,0.00579,0.02031,0.78261,0.01332,0.00827,0.02315,0.04389

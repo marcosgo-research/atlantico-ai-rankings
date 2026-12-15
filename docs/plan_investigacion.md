@@ -154,3 +154,27 @@ brecha sale idéntica. Lo que cambia en la lectura:
 - *Desviación del plan no avisada:* "ocupados que no estudian" (paso 3) no era posible, porque ENTIC no
   pregunta asistencia escolar. Se usó la actividad principal.
 - Corregido en `src/brecha.py`: denominador del puesto en uso para trabajo (15 de 20 y 19 de 19).
+
+**2026-12-15, especificación de H4** (fijada con datos anteriores a noviembre de 2022; nadie ha tabulado
+todavía ningún resultado posterior por grupo de exposición). Código: `src/huella.py`.
+
+- *Datos:* GEIH, 23 ciudades (`docs/datos_geih.md`), ocupados. Antes: 2021T1 a 2022T3. Después: 2023T1 a
+  2026T3. Se omite 2022T4, que mezcla ambos y estrena una pregunta de remuneración.
+- *Grupos:* altas = gradientes 1 a 4 de la OIT; bajas = "no expuestas" (A). Versión estricta: gradientes
+  3 y 4 (B).
+- *Medida:* cambio en el logaritmo del cociente altas/bajas, Barranquilla A. M. menos la media simple de las
+  otras 22 ciudades. Es un efecto **diferencial**: no detecta lo que la IA cambie por igual en todas.
+- *Resultado principal, uno solo:* empleo, grupo A. *Secundario:* horas habituales, grupo A. Lo demás
+  (grupo B, 15 a 28 años, por año, otras bases) es sensibilidad. El ingreso se informa pero **no se
+  interpreta**: el DANE cambió su tratamiento en 2022 y solo quedan dos trimestres previos comparables.
+- *Error:* muestral por vivienda más la dispersión real entre ciudades; valor p por permutación entre las 23
+  (el mínimo posible es 0,043). El segmento no es público, así que el error muestral puede quedar corto.
+- *Efecto mínimo detectable* (80 % de potencia, `results/huella/potencia.csv`): **unos 10 puntos
+  logarítmicos en empleo y 4 en horas**. Es optimista: usa la dispersión de un año para un periodo de
+  cuatro. Efectos de pocos puntos no se verían.
+- *Placebo 2021 a 2022:* sin señal (empleo +0,022, p = 0,57; horas +0,013, p = 0,57).
+- *Regla:* apoya H4 solo si en el resultado principal el intervalo excluye cero, p ≤ 0,05 y el signo es el
+  mismo en 2023, 2024, 2025 y 2026. Si no, se informa "sin huella detectable con estos datos" y la cota,
+  **nunca** "la IA no tuvo efecto".
+- *Exploratorio:* entre las 23 capitales, correlación de Spearman entre la brecha de uso de IA
+  (`results/capitales_ia.csv`) y el cambio en empleo y horas. Con 23 puntos solo se vería una relación fuerte.
