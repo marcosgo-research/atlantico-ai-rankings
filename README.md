@@ -19,6 +19,6 @@ de Barranquilla?
 
 - `src/replica_ecv.py`, `src/diagnostico_encuestas.py`: réplica con la ECV 2025 (`src/descargar_ecv.sh` baja los datos)
 
-Estado: **la ventaja del Atlántico en uso de IA (ENTIC 2024) no se replica en la ECV 2025, donde sale por debajo de lo
-esperado.** Lo que coincide en ambas encuestas es un uso menor de herramientas digitales ligadas al trabajo: nube,
-correo y trabajo en línea. No se detecta huella en el empleo. En auditoría.
+Estado: con los datos oficiales no se puede saber si el Atlántico usa la IA más o menos de lo esperado: +5,7 puntos en la ENTIC
+2024 y −2,7 en la ECV 2025. Los puestos departamentales de una sola encuesta no son fiables. No se detecta huella en el
+empleo. Tres auditorías en `results/auditoria*/`. Plan del artículo en `docs/plan_escritura.md`.

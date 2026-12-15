@@ -1,0 +1,6 @@
+prueba,n_total,n_atl,segmentos_atl,observado,esperado,brecha,ee,ic_inf,ic_sup,puesto,deps,mde80
+H3 principal: vende o trabaja en línea | usa IA,4024,115,61,66.473,66.352,0.121,6.017,-11.672,11.913,15,33,16.847
+"uso de IA, ocupados que no estudian",91896,3197,273,5.969,9.413,-3.444,0.8,-5.012,-1.876,29,33,2.241
+"uso de IA, exposición alta",18968,752,224,6.906,13.158,-6.253,1.181,-8.568,-3.937,28,33,3.308
+"uso de IA, exposición media",11369,515,221,9.184,13.981,-4.796,2.289,-9.283,-0.31,23,33,6.409
+"uso de IA, exposición baja",61496,1929,270,4.198,5.532,-1.334,0.783,-2.87,0.201,21,33,2.193

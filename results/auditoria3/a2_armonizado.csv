@@ -1,0 +1,23 @@
+encuesta,tipo,medida,atlantico_u_obs,pais_u_esp,razon,brecha,ee_hogar
+ENTIC 2024,bruto IA,15-64,23.931,17.56,1.363,,
+ENTIC 2024,bruto IA,internautas,26.932,20.386,1.321,,
+ENTIC 2024,bruto IA,uso diario,31.727,23.417,1.355,,
+ENTIC 2024,brecha armonizada,ia,23.931,18.329,,5.602,0.868
+ENTIC 2024,brecha armonizada,info,22.442,30.23,,-7.788,1.142
+ENTIC 2024,brecha armonizada,correo,60.181,64.224,,-4.044,1.041
+ENTIC 2024,brecha armonizada,nube,23.965,35.803,,-11.838,0.973
+ENTIC 2024,brecha armonizada,buscar_trabajo,14.588,20.318,,-5.73,0.939
+ENTIC 2024,brecha armonizada,tramites,15.33,18.03,,-2.7,0.791
+ENTIC 2024,brecha armonizada,trabajar,19.304,21.827,,-2.523,0.839
+ENTIC 2024,brecha armonizada,video,62.706,56.563,,6.143,1.248
+ECV 2025,bruto IA,15-64,6.767,8.486,0.797,,
+ECV 2025,bruto IA,internautas,7.181,9.441,0.761,,
+ECV 2025,bruto IA,uso diario,7.454,10.767,0.692,,
+ECV 2025,brecha armonizada,ia,6.767,9.542,,-2.776,0.573
+ECV 2025,brecha armonizada,info,21.174,41.6,,-20.426,0.977
+ECV 2025,brecha armonizada,correo,51.027,55.899,,-4.873,1.066
+ECV 2025,brecha armonizada,nube,11.372,16.147,,-4.774,0.691
+ECV 2025,brecha armonizada,buscar_trabajo,6.496,8.305,,-1.809,0.467
+ECV 2025,brecha armonizada,tramites,9.062,11.171,,-2.109,0.565
+ECV 2025,brecha armonizada,trabajar,8.442,12.559,,-4.117,0.657
+ECV 2025,brecha armonizada,video,57.731,44.568,,13.163,1.308

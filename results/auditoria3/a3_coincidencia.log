@@ -1,0 +1,55 @@
+ENTIC comprar                  repo (15-64, 15-17 como no):  -4.3 (1.3) | corregido 18-64:  -4.6 (1.4)
+ENTIC vender                   repo (15-64, 15-17 como no):  -3.6 (0.6) | corregido 18-64:  -3.8 (0.6)
+ENTIC banca                    repo (15-64, 15-17 como no):  -4.6 (1.4) | corregido 18-64:  -4.9 (1.5)
+ENTIC buscar trabajo           repo (15-64, 15-17 como no):  -5.4 (1.3) | corregido 18-64:  -5.7 (1.4)
+ENTIC trámites con el Estado   repo (15-64, 15-17 como no):  -2.5 (1.1) | corregido 18-64:  -2.6 (1.1)
+
+[repositorio] Atlántico: debajo en ambas 6, encima en ambas 1, se contradicen 3
+  33 departamentos: coincidencias media 6.2, mediana 6, máx 16; Atlántico supera o iguala a 21 de 33; contradicciones media 1.7
+  Nulo cruzado (ENTIC del Atlántico frente a ECV de otro departamento): coincidencias media 5.9, p(>= 7) = 0.47
+  Coincidencias propias − cruzadas (33 deptos): media +1.80; Atlántico +1.12 (puesto 19 de 33)
+  Estilo del Atlántico (brecha media de 15 actividades): ENTIC -3.1, ECV -1.1; correlación del estilo entre encuestas (33 deptos): 0.46
+  Sin estilo, Atlántico: debajo 2, encima 1, contra 0; deptos con ≥ esas coincidencias: 27
+  Correlación del perfil de 15 actividades entre encuestas: Atlántico 0.39; mediana 33 deptos 0.43; puesto 19 de 33
+                      actividad  brecha_24  ee_24  brecha_25  ee_25  clase
+            obtener información       -7.7    1.7      -20.4    1.9 debajo
+                         correo       -4.0    1.5       -4.8    1.9 debajo
+                           nube      -11.7    1.4       -4.8    0.9 debajo
+                 redes sociales       -1.0    1.3        4.2    0.6       
+                        comprar       -4.3    1.3        0.9    1.2       
+                         vender       -3.6    0.6        2.2    0.7 contra
+                          banca       -4.6    1.4        7.3    2.0 contra
+                      educación       -1.5    1.7       -3.0    1.0       
+                 buscar trabajo       -5.4    1.3       -1.8    0.6 debajo
+         trámites con el Estado       -2.5    1.1       -2.1    0.7 debajo
+        video y entretenimiento        6.1    1.8       13.1    2.2 encima
+         opinar sobre productos       -4.9    0.6       -0.7    0.7       
+              gestiones médicas       -0.0    1.8       -2.9    1.6       
+                subir contenido        0.9    1.8        0.5    1.2       
+                             IA        5.7    1.2       -2.8    0.7 contra
+trabajar en línea por requisito       -2.4    1.2       -4.1    0.9 debajo
+
+[corregida_18] Atlántico: debajo en ambas 6, encima en ambas 1, se contradicen 3
+  33 departamentos: coincidencias media 6.2, mediana 6, máx 16; Atlántico supera o iguala a 21 de 33; contradicciones media 1.7
+  Nulo cruzado (ENTIC del Atlántico frente a ECV de otro departamento): coincidencias media 5.9, p(>= 7) = 0.47
+  Coincidencias propias − cruzadas (33 deptos): media +1.80; Atlántico +1.12 (puesto 19 de 33)
+  Estilo del Atlántico (brecha media de 15 actividades): ENTIC -3.2, ECV -1.1; correlación del estilo entre encuestas (33 deptos): 0.46
+  Sin estilo, Atlántico: debajo 2, encima 1, contra 0; deptos con ≥ esas coincidencias: 27
+  Correlación del perfil de 15 actividades entre encuestas: Atlántico 0.37; mediana 33 deptos 0.44; puesto 20 de 33
+                      actividad  brecha_24  ee_24  brecha_25  ee_25  clase
+            obtener información       -7.7    1.7      -20.4    1.9 debajo
+                         correo       -4.0    1.5       -4.8    1.9 debajo
+                           nube      -11.7    1.4       -4.8    0.9 debajo
+                 redes sociales       -1.0    1.3        4.2    0.6       
+                        comprar       -4.6    1.4        0.9    1.2       
+                         vender       -3.8    0.6        2.2    0.7 contra
+                          banca       -4.9    1.5        7.3    2.0 contra
+                      educación       -1.5    1.7       -3.0    1.0       
+                 buscar trabajo       -5.7    1.4       -1.8    0.6 debajo
+         trámites con el Estado       -2.6    1.1       -2.1    0.7 debajo
+        video y entretenimiento        6.1    1.8       13.1    2.2 encima
+         opinar sobre productos       -4.9    0.6       -0.7    0.7       
+              gestiones médicas       -0.0    1.8       -2.9    1.6       
+                subir contenido        0.9    1.8        0.5    1.2       
+                             IA        5.7    1.2       -2.8    0.7 contra
+trabajar en línea por requisito       -2.4    1.2       -4.1    0.9 debajo

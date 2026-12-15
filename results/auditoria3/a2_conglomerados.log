@@ -1,0 +1,19 @@
+ECV 2025, segmento ia hecho
+ECV 2025, segmento info hecho
+ECV 2025, segmento nube hecho
+ECV 2025, segmento correo hecho
+ECV 2025, segmento video hecho
+ECV 2025, segmento ninguna hecho
+ECV 2025, hogar ia hecho
+ECV 2025, hogar info hecho
+ENTIC 2024, municipio ia hecho
+ENTIC 2024, municipio info hecho
+ENTIC 2024, municipio nube hecho
+ENTIC 2024, municipio correo hecho
+ENTIC 2024, hogar ia hecho
+ENTIC 2024, hogar info hecho
+ECV 2025, hogar          ia       ATL pct=  7.2 icc=0.173 nulo=-0.050 p=0.000 | exceso puesto 28/33 | mediana exceso 0.289 | deps p<0.01: 30 | ceros ATL 62 vs 56.1 (p=0.070)
+ECV 2025, hogar          info     ATL pct= 22.5 icc=0.433 nulo=0.001 p=0.000 | exceso puesto 29/33 | mediana exceso 0.525 | deps p<0.01: 33 | ceros ATL 33 vs 23.8 (p=0.015)
+ECV 2025, segmento       correo   ATL pct= 54.2 icc=0.174 nulo=0.091 p=0.000 | exceso puesto 25/33 | mediana exceso 0.113 | deps p<0.01: 31 | ceros ATL 9 vs 3.6 (p=0.000)
+ECV 2025, segmento       ia       ATL pct=  7.2 icc=0.093 nulo=0.030 p=0.000 | exceso puesto 18/33 | mediana exceso 0.065 | deps p<0.01: 31 | ceros ATL 168 vs 131.8 (p=0.000)
+ECV 2025, segmento       info     ATL pct= 22.5 icc=0.190 nulo=0.024 p=0.000 | exceso puesto 17/33 | mediana exceso 0.166 | deps p<0.01: 33 | ceros ATL 35 vs 22.1 (p=0.000)

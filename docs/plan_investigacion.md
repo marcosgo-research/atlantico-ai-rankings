@@ -286,3 +286,28 @@ evidencia es débil**: contando la dispersión normal entre ciudades el interval
 parece aplicarse de forma muy distinta según la ciudad ("atención al cliente por internet": 0,9 % en Barranquilla y
 98,9 % en Santa Marta). La encuesta no pregunta por IA. Además, la ECV 2025 da lo contrario para "vender" en personas.
 Desviación: la educación del propietario no está en el archivo y no entra en el modelo.
+
+**2026-12-15, tercera auditoría y resultado de 9.4: ninguna de las seis actividades se confirma**
+(`results/auditoria3/INFORME_AUDITORIA3.md`). **Se retira "lo que coincide en ambas encuestas"**: 12 de los 33
+departamentos tienen más coincidencias que el Atlántico, y emparejarlo con otros departamentos al azar da lo mismo
+(p = 0,47). Otras correcciones a lo escrito arriba:
+
+- El 95 % que "contestó por sí mismo" corresponde al capítulo de trabajo. El de TIC no registra quién informa,
+  así que esa explicación **no queda descartada con datos**.
+- H3 es **indecidible**, no "no apoyada": con n = 115 solo se vería una diferencia de unos 17 puntos.
+- El −6,3 en ocupaciones expuestas es el mismo déficit general de la ECV, no un hallazgo sobre conversión.
+- Uso de IA en el Atlántico: +5,7 (ENTIC), −2,7 (ECV) y Claude 0,80 a 0,91 de su peso, compatible con 1. No se
+  puede afirmar ventaja ni rezago.
+
+## 10. Reformulación (2026-12-15): las tres respuestas
+
+**La idea.** Una sola ronda de encuesta no permite saber si un departamento usa la IA, u otra herramienta digital,
+más o menos de lo que le corresponde. El Atlántico es el caso: 3.º de 33 en una encuesta y 24.º en otra.
+
+**El borde.** Las cifras departamentales se publican y se citan con su margen muestral. Falta comprobar en la
+literatura quién ha medido el error no muestral de estas encuestas. **No se ha hecho aún: no afirmar novedad.**
+
+**El resultado que lo mueve.** En nueve actividades preguntadas en cinco rondas de la ECV (2021 a 2025), la parte de la
+brecha departamental que cambia de un año a otro sin ser muestral es de 2 a 4 veces el error muestral, y el orden de
+los departamentos se parece poco entre años seguidos (Spearman de 0,18 a 0,73; mediana 0,45). Límite: parte de ese
+cambio puede ser real o venir de cambios del cuestionario, y hay que separarlo antes de publicar.

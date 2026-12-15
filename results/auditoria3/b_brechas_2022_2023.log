@@ -1,0 +1,20 @@
+2022 n 15-64 164489 | diseño faltante: {'ESTRATO2020': 0.0, 'MPIO': 0.0, 'SEGMENTO': 0.0}
+  info            obs  52.2 esp  47.1 brecha  +5.1 ee 1.79/1.15 puesto 5
+  correo          obs  45.1 esp  50.7 brecha  -5.6 ee 1.47/0.95 puesto 18
+  nube            obs   3.9 esp  10.0 brecha  -6.1 ee 0.50/0.40 puesto 33
+  buscar_trabajo  obs   5.9 esp   7.9 brecha  -2.0 ee 0.56/0.43 puesto 14
+  tramites        obs   8.0 esp  10.1 brecha  -2.1 ee 0.86/0.57 puesto 20
+  trabajar        obs   5.5 esp   7.8 brecha  -2.2 ee 0.44/0.41 puesto 23
+  video           obs  25.2 esp  27.0 brecha  -1.8 ee 1.64/1.06 puesto 16
+  vender          obs   2.8 esp   3.7 brecha  -0.8 ee 0.35/0.30 puesto 22
+  banca           obs  18.1 esp  19.5 brecha  -1.5 ee 0.99/0.70 puesto 9
+2023 n 15-64 157185 | diseño faltante: {'ESTRATO2020': 0.0, 'MPIO': 0.0, 'SEGMENTO': 0.0}
+  info            obs  31.2 esp  45.8 brecha -14.6 ee 1.93/1.14 puesto 31
+  correo          obs  51.7 esp  55.2 brecha  -3.5 ee 1.52/0.97 puesto 13
+  nube            obs  12.7 esp  15.5 brecha  -2.8 ee 0.94/0.71 puesto 19
+  buscar_trabajo  obs   6.9 esp   8.1 brecha  -1.2 ee 0.47/0.45 puesto 20
+  tramites        obs   7.3 esp  11.8 brecha  -4.4 ee 0.82/0.59 puesto 32
+  trabajar        obs  10.9 esp   8.9 brecha  +2.1 ee 0.86/0.58 puesto 3
+  video           obs  35.5 esp  40.8 brecha  -5.3 ee 1.70/1.17 puesto 19
+  vender          obs   5.6 esp   4.9 brecha  +0.7 ee 0.48/0.43 puesto 6
+  banca           obs  24.0 esp  26.4 brecha  -2.5 ee 1.11/0.80 puesto 12

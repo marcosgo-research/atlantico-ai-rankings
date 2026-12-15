@@ -1,0 +1,82 @@
+     actividad  anio  nacional  observado  esperado  brecha  ee  ic_inf  ic_sup  puesto
+         banca  2021      13.9       13.4      14.6    -1.2 0.8    -2.7     0.3      13
+         banca  2022      18.2       18.1      19.5    -1.5 1.0    -3.4     0.5       9
+         banca  2023      23.0       24.0      26.4    -2.5 1.1    -4.7    -0.3      12
+         banca  2024      25.7       40.7      27.2    13.5 1.2    11.1    15.9       1
+         banca  2025      33.2       42.9      35.7     7.3 2.0     3.2    11.3       3
+buscar_trabajo  2021       6.1        6.7       7.6    -0.9 0.5    -2.0     0.2      12
+buscar_trabajo  2022       6.3        5.9       7.9    -2.0 0.6    -3.1    -0.9      14
+buscar_trabajo  2023       6.6        6.9       8.1    -1.2 0.5    -2.1    -0.3      20
+buscar_trabajo  2024       7.5       11.3       9.3     2.0 0.8     0.3     3.6       4
+buscar_trabajo  2025       7.0        6.5       8.3    -1.8 0.5    -2.9    -0.7      20
+        correo  2021      41.3       47.2      45.7     1.5 1.4    -1.2     4.2       5
+        correo  2022      44.7       45.1      50.7    -5.6 1.5    -8.5    -2.7      18
+        correo  2023      47.7       51.7      55.2    -3.5 1.5    -6.4    -0.5      13
+        correo  2024      46.7       48.3      52.4    -4.1 1.3    -6.7    -1.5      16
+        correo  2025      50.2       51.0      55.9    -4.8 1.9    -8.5    -1.2      16
+            ia  2025       8.5        6.8       9.5    -2.7 0.7    -4.1    -1.4      24
+          info  2021      42.9       46.6      46.5     0.2 1.9    -3.6     3.9      14
+          info  2022      42.9       52.2      47.1     5.1 1.8     1.6     8.6       5
+          info  2023      40.5       31.2      45.8   -14.6 1.9   -18.4   -10.8      31
+          info  2024      42.6       28.9      48.0   -19.1 2.8   -24.6   -13.6      33
+          info  2025      37.0       21.2      41.6   -20.4 1.9   -24.1   -16.8      33
+          nube  2021       7.9        5.1       8.6    -3.5 0.6    -4.8    -2.3      27
+          nube  2022       8.8        3.9      10.0    -6.1 0.5    -7.1    -5.2      33
+          nube  2023      13.0       12.7      15.5    -2.8 0.9    -4.7    -1.0      19
+          nube  2024      12.8       13.0      14.5    -1.5 1.2    -3.8     0.8      12
+          nube  2025      14.5       11.4      16.1    -4.8 0.9    -6.5    -3.0      28
+      trabajar  2021      13.2       11.8      14.0    -2.3 0.6    -3.5    -1.0      17
+      trabajar  2022       7.3        5.5       7.8    -2.2 0.4    -3.1    -1.4      23
+      trabajar  2023       8.0       10.9       8.9     2.1 0.9     0.4     3.8       3
+      trabajar  2024      10.7       15.4      11.5     3.9 0.8     2.3     5.5       2
+      trabajar  2025      11.6        8.4      12.5    -4.1 0.9    -5.9    -2.3      30
+      tramites  2021       6.9        6.2       7.0    -0.8 0.6    -2.0     0.3      16
+      tramites  2022       9.5        8.0      10.1    -2.1 0.9    -3.8    -0.4      20
+      tramites  2023      10.1        7.3      11.8    -4.4 0.8    -6.0    -2.8      32
+      tramites  2024       9.4        9.8       9.9    -0.0 0.8    -1.6     1.5      14
+      tramites  2025      10.6        9.1      11.2    -2.1 0.7    -3.5    -0.7      20
+        vender  2021       2.7        2.2       3.2    -1.0 0.3    -1.6    -0.4      27
+        vender  2022       3.2        2.8       3.7    -0.8 0.3    -1.5    -0.2      22
+        vender  2023       4.5        5.6       4.9     0.7 0.5    -0.2     1.7       6
+        vender  2024       5.2        9.3       5.9     3.4 0.7     2.0     4.9       1
+        vender  2025       6.2        9.3       7.1     2.2 0.7     0.7     3.6       7
+         video  2021      23.4       24.1      25.2    -1.2 1.5    -4.0     1.7      15
+         video  2022      24.5       25.2      27.0    -1.8 1.6    -5.0     1.5      16
+         video  2023      36.7       35.5      40.8    -5.3 1.7    -8.6    -2.0      19
+         video  2024      39.3       55.5      41.5    14.1 1.4    11.3    16.9       3
+         video  2025      43.7       57.7      44.7    13.1 2.2     8.7    17.4       4
+
+Regla 9.4 (negativa e IC que excluye cero en todos los años de prueba):
+  info            años [2021, 2022, 2023, 2024]: IC bajo cero en 2 de 4 -> no se confirma
+  correo          años [2021, 2022, 2023, 2024]: IC bajo cero en 3 de 4 -> no se confirma
+  nube            años [2021, 2022, 2023, 2024]: IC bajo cero en 3 de 4 -> no se confirma
+  buscar_trabajo  años [2021, 2022, 2023, 2024]: IC bajo cero en 2 de 4 -> no se confirma
+  tramites        años [2021, 2022, 2023, 2024]: IC bajo cero en 2 de 4 -> no se confirma
+  trabajar        años [2022, 2023, 2024]: IC bajo cero en 1 de 3 -> no se confirma
+
+Fiabilidad de las brechas departamentales (33 departamentos):
+                mean   min   max  media_todos_pares  fiabilidad_media
+actividad                                                            
+banca           0.35  0.18  0.51               0.29              0.94
+buscar_trabajo  0.42  0.25  0.57               0.38              0.93
+correo          0.57  0.49  0.73               0.58              0.96
+info            0.56  0.54  0.60               0.48              0.96
+nube            0.38  0.22  0.47               0.23              0.95
+trabajar        0.36  0.30  0.40               0.28              0.93
+tramites        0.38  0.20  0.52               0.23              0.93
+vender          0.48  0.35  0.60               0.35              0.89
+video           0.53  0.37  0.59               0.48              0.96
+
+Puesto del Atlántico por año:
+anio            2021  2022  2023  2024  2025
+actividad                                   
+banca           13.0   9.0  12.0   1.0   3.0
+buscar_trabajo  12.0  14.0  20.0   4.0  20.0
+correo           5.0  18.0  13.0  16.0  16.0
+ia               NaN   NaN   NaN   NaN  24.0
+info            14.0   5.0  31.0  33.0  33.0
+nube            27.0  33.0  19.0  12.0  28.0
+trabajar        17.0  23.0   3.0   2.0  30.0
+tramites        16.0  20.0  32.0  14.0  20.0
+vender          27.0  22.0   6.0   1.0   7.0
+video           15.0  16.0  19.0   3.0   4.0
