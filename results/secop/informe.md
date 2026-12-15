@@ -16,7 +16,7 @@ departamentos, sale 1,73 por 10.000 y puesto 5 (2–9), pero la lectura manual m
 infla al Atlántico (25 automáticos frente a 11 reales).
 
 La Cámara de Comercio de Barranquilla, que no es entidad pública, sí destaca: en 2025 y 2026 registró en
-SECOP I 343 contratos relacionados con IA, casi todos de formación, eventos y promoción de sus programas
+SECOP I 342 contratos relacionados con IA, casi todos de formación, eventos y promoción de sus programas
 Máster IA y BIZ IA. La cifra de 77 contratos de IA que circula no coincide con ningún conteo del registro.
 
 ## Datos
