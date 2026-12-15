@@ -102,3 +102,20 @@ fechar y describir programas, nunca como medida de impacto.
   (nov. 2025, feb., abr. y may. 2026) y entre 18 y 23 departamentos. Los que faltan son los de poco uso,
   así que la comparación solo vale entre los publicados.
 - SECOP II: 193.186 contratos del Atlántico, de 2016 a diciembre de 2026.
+
+**2026-12-15, especificación exacta de los pasos 2 y 3** (fijada antes de calcular ninguna brecha):
+
+- *Población:* 15 a 64 años. Quien no usa internet cuenta como "no usó IA".
+- *Modelo:* logístico ponderado, ajustado sin el departamento evaluado y aplicado a él, para los 33.
+  Predictores: sexo × tramo de edad de 5 años, nivel educativo, zona, actividad principal, posición en el
+  empleo e ingreso del hogar. Variante B: lo mismo más "usó internet".
+- *Uso laboral:* "usó IA para tareas académicas, profesionales o laborales", solo en personas cuya
+  actividad principal fue trabajar. Mismos predictores.
+- *Error muestral:* por hogares, multiplicado por la razón entre el margen que publica el DANE para el
+  Atlántico y el que sale por hogares para la misma cifra. Corrige la falta del segmento en el archivo.
+- *Referencia:* la brecha del Atlántico se sitúa entre las 33. "Tercio inferior" = puesto 23 o peor.
+  "Cercana a cero" = menos de 2 puntos porcentuales.
+- *Anthropic:* (parte del uso nacional) / (parte de la población de 15 a 64), por periodo. Lo esperado sale
+  de una recta en logaritmos sobre el PIB por habitante de 2025, ajustada sin el Atlántico; segunda
+  versión con la proporción de adultos con título superior (técnico profesional o más). El uso para
+  trabajo se compara por puesto.
