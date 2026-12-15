@@ -119,3 +119,18 @@ fechar y describir programas, nunca como medida de impacto.
   de una recta en logaritmos sobre el PIB por habitante de 2025, ajustada sin el Atlántico; segunda
   versión con la proporción de adultos con título superior (técnico profesional o más). El uso para
   trabajo se compara por puesto.
+
+**2026-12-15, resultado de los pasos 2 y 3: contradice H1 y no apoya H3** (`results/brecha_entic.csv`).
+Uso general: 23,9 % observado, 18,3 % esperado, brecha de +5,7 puntos (IC 95 %: 3,2 a 8,1), puesto 3 de
+33. Uso en tareas, ocupados: +3,8 puntos (0,8 a 6,7), puesto 2 de 33. Pendiente de auditoría independiente.
+
+**2026-12-15, ampliación posterior al resultado (exploratoria, no fijada de antemano).** Si la gente ya usa
+IA más de lo esperado, la pregunta pasa a ser si ese uso llega a la economía. `src/robustez.py` aplica el
+mismo modelo a las 31 actividades en internet de la encuesta. El Atlántico queda por debajo de lo esperado
+en 23, con puesto mediano 20 de 33; la IA es de las pocas excepciones. Lo más bajo es lo económico: vender en
+línea (puesto 31), redes profesionales (32), pagar seguridad social (33). Los intervalos usan la razón de
+diseño de la pregunta de IA y no corrigen por comparar 31 actividades. Es una pista, no una prueba:
+no dice si la IA ya usada se convierte en ventas, horas o ingreso.
+
+Cautela: en Neiva (1,4 %) y Tunja (11,5 %) el uso es tan inferior al esperado (22,9 % y 31,7 %) que
+puede haber diferencias de aplicación de la encuesta entre departamentos, y eso afectaría a cualquier puesto.

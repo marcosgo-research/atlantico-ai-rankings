@@ -7,6 +7,7 @@
 | SECOP II, contratos | https://www.datos.gov.co/resource/jbjy-vk9h | consulta probada; sin descargar |
 | GEIH | https://microdatos.dane.gov.co | por localizar |
 | Exposición por ocupación | Gmyrek et al., OIT | por localizar |
-| PIB y población departamental | DANE | por localizar |
+| PIB por departamento | DANE, anex-PIBDep-TotalDep-2025pr.xlsx, en `dane/pib_dep.xlsx` | descargado 2026-12-15 |
+| Anexo de ENTIC Hogares 2024 | DANE, en `dane/anex-ENTICHogares-2024.xlsx` | descargado 2026-12-15; cifras y márgenes publicados |
 
 SECOP trae nombres, cédulas y cuentas bancarias: se piden solo las columnas necesarias y nunca esas.

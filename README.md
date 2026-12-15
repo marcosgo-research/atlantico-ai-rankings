@@ -10,5 +10,8 @@ de Barranquilla?
 - `data/raw/SOURCES.md`: origen y estado de cada fuente
 - `src/cobertura.py`: comprueba la cobertura de las fuentes sin mostrar resultados
 - `src/reproduce_entic.py`: reproduce cifras publicadas por el DANE
+- `src/brecha.py`: brecha de uso de IA por departamento (resultado principal)
+- `src/robustez.py`: pruebas exploratorias (capitales, 31 actividades, cabeceras, atípicos)
 
-Estado: fuentes comprobadas. Todavía no hay resultados propios.
+Estado: brecha de uso calculada, pendiente de auditoría. El Atlántico usa IA más de lo esperado, no
+menos. Falta medir si ese uso llega a la economía (GEIH, contratos públicos).
