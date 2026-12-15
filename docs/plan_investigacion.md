@@ -247,3 +247,11 @@ encuesta, otro año y otro diseño.
   La encuesta **no pregunta por IA**: mide digitalización, no uso de IA.
 
 Con varias pruebas, solo las tres "principales" deciden; el resto describe.
+
+**Decisión del autor, 2026-12-15:** publicación abierta, en español, útil para la Alcaldía y para cualquiera. Sin
+encuesta propia a empresas: no hay acceso y tratarían el dato como reservado. La evidencia sobre negocios
+saldrá solo de fuentes públicas.
+
+**Antes de estimar 9.1 y 9.2, tras validar** (680 de 680 cifras publicadas coinciden; `results/ecv/validacion.csv`).
+La ECV pregunta el nivel alcanzado solo a quien no estudia; a quien estudia, el nivel que cursa, que se lleva a la
+misma escala como "sin título". El error propio queda igual o por encima del que publica el DANE para totales.
