@@ -13,6 +13,8 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "secop"))
+import anonimo  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data/raw/secop"
@@ -49,7 +51,7 @@ if __name__ == "__main__":
     df = frame()
     if sys.argv[1] == "list":
         OUT.mkdir(parents=True, exist_ok=True)
-        df[["aid", "conjunto", "plataforma", "id_contrato", "anio", "nombre_entidad", "nit_entidad",
+        anonimo.ocultar(df)[["aid", "conjunto", "plataforma", "id_contrato", "anio", "nombre_entidad", "nit_entidad",
             "valor"]].to_csv(OUT / "secop_ciego_ids.csv", index=False)
         print(df.groupby(["conjunto", "plataforma"]).size())
     else:

@@ -77,7 +77,7 @@ def main():
     m = pd.read_csv(E.RAIZ / "results/ecv/coincidencia_por_departamento.csv")
     versiones = {"repositorio": m}
     # Versión corregida: ítems de ENTIC con filtro de edad, solo 18 a 64
-    o = pd.read_pickle(E.RAIZ / "data/raw/ecv_previas/entic.pkl")
+    o = entic.cargar()
     o = o[o["dep"].notna()]
     c = m.copy()
     for act, (k24, _) in PARES.items():

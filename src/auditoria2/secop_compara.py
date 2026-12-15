@@ -9,6 +9,9 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "secop"))
+import anonimo  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 A2 = ROOT / "results/auditoria2"
@@ -26,10 +29,10 @@ def kappa(x, y):
 def main():
     lab = pd.read_csv(A2 / "secop_etiquetas_ciegas_raw.txt", sep="|", header=None,
                       names=["aid", "aud", "aud_alt", "nota"], dtype={"aud_alt": str}, keep_default_na=False)
-    ids = pd.read_csv(A2 / "secop_ciego_ids.csv", dtype=str)
+    ids = anonimo.restituir(pd.read_csv(A2 / "secop_ciego_ids.csv", dtype=str))
     ids["aid"] = ids["aid"].astype(int)
     x = ids.merge(lab, on="aid")
-    man = pd.read_csv(ROOT / "results/secop/etiquetas_manuales.csv", dtype=str)
+    man = anonimo.restituir(pd.read_csv(ROOT / "results/secop/etiquetas_manuales.csv", dtype=str))
     man = man.drop_duplicates("id_contrato")
     x = x.merge(man[["id_contrato", "manual", "motivo"]], on="id_contrato", how="left")
     a2 = pd.read_csv(ROOT / "data/raw/secop/aciertos.csv", dtype=str)[["id_contrato", "auto", "proceso_de_compra"]]
@@ -37,7 +40,7 @@ def main():
     x = x.merge(pd.concat([a2, a1]).drop_duplicates("id_contrato"), on="id_contrato", how="left")
     x["anio"] = x["anio"].astype(int)
     x["valor"] = pd.to_numeric(x["valor"], errors="coerce")
-    x[["aid", "conjunto", "plataforma", "id_contrato", "anio", "nit_entidad", "valor", "aud", "aud_alt",
+    anonimo.ocultar(x)[["aid", "conjunto", "plataforma", "id_contrato", "anio", "nit_entidad", "valor", "aud", "aud_alt",
        "manual", "auto", "nota"]].to_csv(A2 / "secop_comparacion.csv", index=False)
     print("missing repo manual label:", x["manual"].isna().sum())
     for conj, g in x.groupby("conjunto"):

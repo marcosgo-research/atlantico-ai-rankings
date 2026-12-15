@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si usa este trabajo, cítelo así."
+title: "Tercero o vigésimo cuarto: el puesto del Atlántico en uso de inteligencia artificial depende de la encuesta"
+type: software
+authors:
+  - family-names: "Gómez Osorio"
+    given-names: "Marcos Elías"
+    affiliation: "Investigador independiente"
+    orcid: "https://orcid.org/0009-0004-7032-290X"
+version: v1.0
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: https://github.com/marcosgo-research/atlantico-ai-rankings
+keywords:
+  - "inteligencia artificial"
+  - "error no muestral"
+  - "estadísticas oficiales"
+  - "Atlántico"
+  - "Colombia"

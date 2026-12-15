@@ -49,7 +49,7 @@ def brecha_atl(e, y):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    o = pd.read_pickle(E.RAIZ / "data/raw/ecv_previas/entic.pkl")
+    o = entic.cargar()
     o = o[o["edad"].between(15, 64) & o["dep"].notna()].copy()
     o["educ_h"], o["activ_h"], o["posic"] = educ_h(o["educ"]), activ_h(o["activ"]), o["posic"].fillna(0)
     o["ing_h"] = o["ingreso"]

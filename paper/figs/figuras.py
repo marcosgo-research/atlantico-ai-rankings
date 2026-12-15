@@ -28,7 +28,8 @@ def dispersion():
          "Bogotá": (6, 5, "left"), "Tolima": (6, -9, "left")}
     for _, q in d[d["nombre_2024"].isin(n)].iterrows():
         x, y, h = n[q["nombre_2024"]]
-        ax.annotate(q["nombre_2024"], (q["brecha_2024"], q["brecha_2025"]), xytext=(x, y), textcoords="offset points", ha=h,
+        ax.annotate(q["nombre_2024"], (q["brecha_2024"], q["brecha_2025"]), xytext=(x, y), textcoords="offset points", ha=h, zorder=6,
+                    bbox=dict(fc="white", ec="none", pad=.6, alpha=.85),
                     fontsize=7.5, color=PALETTE["red"] if q["dep"] == 8 else "#333333", weight="bold" if q["dep"] == 8 else "normal")
     ax.set_xlabel("Brecha en uso de IA, ENTIC 2024 (puntos porcentuales)")
     ax.set_ylabel("Brecha en uso de IA, ECV 2025 (puntos porcentuales)")
@@ -51,8 +52,8 @@ def control():
             pos.append(y); et.append(nom[q["item"]]); y += 1
         y += .8
     ax.axvline(1, color=BASELINE, lw=.8, ls="--")
-    ax.text(4.62, 4.5, "Características que\ncasi no cambian", color=PALETTE["blue"], ha="right", va="center", fontsize=8)
-    ax.text(1.12, 14.8, "Actividades en internet", color=PALETTE["red"], ha="left", va="center", fontsize=8)
+    ax.text(4.62, 4.5, "Características que\ncasi no cambian", color=PALETTE["blue"], ha="right", va="center", fontsize=8, bbox=dict(fc="white", ec="none", pad=1.5))
+    ax.text(1.12, 14.8, "Actividades en internet", color=PALETTE["red"], ha="left", va="center", fontsize=8, bbox=dict(fc="white", ec="none", pad=1.5))
     ax.set_yticks(pos, et); ax.set_xlim(0, 4.7); ax.xaxis.set_major_formatter(coma)
     ax.set_xlabel("Variación anual no muestral / error muestral")
     print(save(f, str(AQUI / "control_negativo")))

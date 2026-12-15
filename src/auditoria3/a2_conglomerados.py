@@ -14,6 +14,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ecv_anual as E  # noqa: E402
+import entic  # noqa: E402
 
 OUT = E.RAIZ / "results/auditoria3"
 R = 200
@@ -92,7 +93,7 @@ def main():
     t1 = analizar(e, ["ia", "info", "nube", "correo", "video", "ninguna"], "seg", "ECV 2025, segmento")
     e["hog"] = e["hogar"]
     t2 = analizar(e, ["ia", "info"], "hog", "ECV 2025, hogar")
-    o = pd.read_pickle(E.RAIZ / "data/raw/ecv_previas/entic.pkl")
+    o = entic.cargar()
     o = o[o["edad"].between(15, 64)].copy()
     o["info"], o["mpio_s"] = o["info_bienes"], o["mpio"]
     t3 = analizar(o, ["ia", "info", "nube", "correo"], "mpio_s", "ENTIC 2024, municipio", x_entic)

@@ -1,0 +1,12 @@
+cuestionario identico 17 9.47 (7.02 a 11.46) | cambiado 19 7.74 (6.10 a 8.99)
+controles (brechas del repositorio, formula propia): mediana 0.96 (0.68 a 1.16) {'educ_sup': np.float64(0.76), 'nevera': np.float64(1.16), 'lavadora': np.float64(1.73), 'estufa': np.float64(0.9), 'aire_acond': np.float64(2.42), 'carro': np.float64(0.78), 'acueducto': np.float64(1.02), 'alcantarillado': np.float64(-0.06), 'piso_tierra': np.float64(0.76), 'apartamento': np.float64(1.21)}
+otras cinco actividades comunes {'comprar': np.float64(3.0), 'educacion': np.float64(2.86), 'redes': np.float64(3.01), 'descargas': np.float64(3.38), 'medios': np.float64(3.3)} mediana de las 14 3.17
+IA, ENTIC 2024 frente a ECV 2025: exceso/muestral 15.77 (9.22 a 22.24) | DE no muestral de la discrepancia 4.61
+   ENTIC: brecha 5.68, intervalo con la discrepancia propia de la IA -2.1 a 13.4
+   ECV: brecha -2.75, intervalo con la discrepancia propia de la IA -8.2 a 2.7
+2021
+2022
+2023
+2024
+2025
+educacion superior desde microdatos: kappa 0.76 (0.43 a 0.93)

@@ -15,6 +15,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from clasifica import ATL, PERSONA, SERV_PERSONALES, limpia  # noqa: E402
 from clasifica_s1 import departamento as depto_s1, es_persona  # noqa: E402
+import anonimo  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parents[2]
 CRUDOS = RAIZ / "data" / "raw" / "secop"
@@ -312,7 +313,7 @@ def md(df: pd.DataFrame) -> str:
 # ---------------------------------------------------------------- principal
 def main() -> None:
     RES.mkdir(parents=True, exist_ok=True)
-    man = pd.read_csv(RES / "etiquetas_manuales.csv", dtype={"id_contrato": str})
+    man = anonimo.restituir(pd.read_csv(RES / "etiquetas_manuales.csv", dtype={"id_contrato": str}))
     hits = aciertos_todos(man)
     d2, d1 = den_s2(), den_s1()
     dc = den_camaras()

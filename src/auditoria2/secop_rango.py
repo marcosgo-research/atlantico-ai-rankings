@@ -9,6 +9,9 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "secop"))
+import anonimo  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data/raw/secop"
@@ -27,7 +30,7 @@ def load():
     dep = dep[(dep.ventana == "2023-2026") & (dep.version == "principal") & (dep.clase == "a") &
               (dep.etiqueta == "auto") & (dep.camaras == "sin cámaras") & (dep.cobertura == "SECOP I + SECOP II")]
     N = dep.set_index("departamento")["N"]
-    man = pd.read_csv(ROOT / "results/secop/etiquetas_manuales.csv", dtype=str).drop_duplicates("id_contrato")
+    man = anonimo.restituir(pd.read_csv(ROOT / "results/secop/etiquetas_manuales.csv", dtype=str)).drop_duplicates("id_contrato")
     muestra = h2[h2["muestra"] == "True"].merge(man[["id_contrato", "manual"]], on="id_contrato")
     return h, N, muestra
 

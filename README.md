@@ -1,26 +1,51 @@
-# LLM y economía del Atlántico
+# Tercero o vigésimo cuarto: el puesto del Atlántico en uso de inteligencia artificial depende de la encuesta
 
-¿Cuánto usan los modelos de lenguaje la gente y la economía del Atlántico, frente a lo que cabría
-esperar por su ingreso, educación, conectividad y tipo de empleo? ¿Se ve ya alguna huella en el empleo
-de Barranquilla?
+**Autor:** Marcos Elías Gómez Osorio (investigador independiente, Barranquilla, Colombia; Ingeniería de Sistemas)
 
-- `docs/plan_investigacion.md`: pregunta, hipótesis, método y reglas de decisión
-- `docs/literatura.md`: lo que ya se sabe y dónde se detiene
-- `docs/tangentes.md`: ideas aparcadas
-- `data/raw/SOURCES.md`: origen y estado de cada fuente
-- `src/cobertura.py`: comprueba la cobertura de las fuentes sin mostrar resultados
-- `src/reproduce_entic.py`: reproduce cifras publicadas por el DANE
-- `src/brecha.py`: brecha de uso de IA por departamento (resultado principal)
-- `src/robustez.py`: pruebas exploratorias (capitales, 31 actividades, cabeceras, atípicos)
+[Artículo (PDF)](paper/paper.pdf) · [Versión de dos páginas para la Alcaldía y el público](paper/nota_alcaldia.pdf)
 
-- `src/geih/`, `docs/datos_geih.md`: datos de empleo, validados contra el DANE
-- `src/huella.py`: cambio en las ocupaciones expuestas de Barranquilla (H4)
-- `src/secop/`, `docs/datos_secop.md`: contratos públicos de IA
+**Con los datos oficiales disponibles no se puede afirmar que el Atlántico tenga ventaja ni rezago en uso de IA.** Frente a personas
+similares del resto del país, está 5,7 puntos por encima de lo esperado en una encuesta del DANE (ENTIC Hogares 2024, puesto 3 de 33) y
+2,7 puntos por debajo en otra (Calidad de Vida 2025, puesto 24). En cinco rondas y nueve actividades en internet, la parte de las brechas
+departamentales que cambia de un año a otro y no es error muestral equivale a unas 3,3 veces ese error, y la mayor parte parece venir de
+la medición.
 
-- `src/replica_ecv.py`, `src/diagnostico_encuestas.py`: réplica con la ECV 2025 (`src/descargar_ecv.sh` baja los datos)
+## Contenido
 
-- `src/fiabilidad/`, `results/fiabilidad/`: cambio real, cuestionario o ruido (cinco rondas de la ECV)
-- `paper/paper.tex`, `paper/nota_alcaldia.tex`: artículo y versión de dos páginas
+| Ruta | Qué hay |
+|---|---|
+| `paper/` | Artículo, nota de dos páginas y figuras |
+| `docs/plan_investigacion.md` | Preguntas, reglas fijadas antes de mirar los datos, cambios fechados y lecturas retiradas |
+| `docs/literatura.md`, `docs/plan_escritura.md`, `docs/tangentes.md` | Lecturas, plan del texto e ideas aparcadas |
+| `src/brecha.py`, `src/replica_ecv.py` | Brecha de uso de IA en la ENTIC 2024 y en la ECV 2025 |
+| `src/fiabilidad/`, `results/fiabilidad/` | Cambio real, cuestionario o medición |
+| `src/huella.py`, `src/geih/`, `docs/datos_geih.md` | Empleo en ocupaciones expuestas |
+| `src/secop/`, `docs/datos_secop.md` | Contratos públicos de IA |
+| `src/emicron/`, `docs/datos_emicron.md` | Micronegocios (no se usa como evidencia) |
+| `results/auditoria*/`, `results/revision_final/` | Revisiones internas; su código está en `src/` |
+| `data/raw/SOURCES.md` | Origen de cada fuente. Los microdatos no se redistribuyen |
 
-Estado: borrador completo del artículo, en revisión final. Con los datos oficiales no se puede saber si el Atlántico usa la IA más o
-menos de lo esperado: +5,7 puntos en la ENTIC 2024 y −2,7 en la ECV 2025.
+## Reproducir
+
+Hacen falta [uv](https://docs.astral.sh/uv/), `bash`, `curl`, `unzip` y unos 8 GB libres.
+
+```bash
+bash reproducir.sh                  # descarga los datos y rehace las cifras principales y las figuras
+bash reproducir.sh sin-descargas    # si los datos ya están en data/raw/
+```
+
+El empleo, los contratos y los micronegocios se rehacen por separado con las órdenes de `docs/datos_geih.md` (unos 5 GB más),
+`docs/datos_secop.md` y `docs/datos_emicron.md`. Después del empleo, `src/huella.py potencia` y `src/huella.py estimar`. El artículo se
+compila con `tectonic paper/paper.tex`. Las revisiones usan archivos intermedios propios y se conservan como registro.
+
+En las tablas de etiquetas, los contratos aparecen con una clave derivada en lugar de su número, porque algunos corresponden a personas
+naturales (`src/secop/anonimo.py`).
+
+## Licencias y fuentes
+
+Código: MIT (`LICENSE-CODE`). Texto, figuras y resultados: CC BY 4.0 (`LICENSE-TEXT`). `paper/figs/orx_figstyle.py` es de terceros (MIT,
+alphaXiv). Los datos conservan los términos de su fuente: DANE, Colombia Compra Eficiente (Datos Abiertos), Organización Internacional del
+Trabajo (CC BY 4.0) y Anthropic Economic Index (CC BY).
+
+El análisis, la programación, la revisión y la redacción contaron con asistencia de modelos de lenguaje. El autor es responsable del
+contenido. Para citar, ver `CITATION.cff`.

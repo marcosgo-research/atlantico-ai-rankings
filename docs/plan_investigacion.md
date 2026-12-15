@@ -330,3 +330,12 @@ muestral está subestimado y hay que corregir la afirmación central. Si (1) es 
 Mismo año, dos encuestas: varianza no muestral de 19,8 veces la muestral y correlación corregida de 0,13. Mismo cuestionario: 9,5 frente
 a 7,7 veces cuando cambió. Control negativo: kappa mediano de 0,96 frente a 3,29. Error realista de una ronda: 3,4 veces el muestral.
 No identificado: quién causa el error, si el orden de la ENTIC se repetiría en otra ronda y qué parte menor es cambio real.
+
+**2026-12-15, revisión final** (`results/revision_final/INFORME_REVISION_FINAL.md`). Las cifras se reproducen. Se corrige el argumento:
+
+- Se añade una **cuarta prueba, no prevista**: la brecha de la ENTIC 2024 no se asocia con lo que distingue a la ronda 2024 de la ECV
+  (−0,14; −0,33 a 0,07) y sí con la media de las otras rondas (0,43; 0,31 a 0,54). Rehecha aparte en `src/fiabilidad/cuarta_prueba.py`.
+- El intervalo realista de la IA usa ahora la discrepancia de la propia IA entre encuestas: −2,1 a 13,4 (ENTIC) y −8,2 a 2,7 (ECV).
+- El puesto en contratos va de 2 a 23 según el criterio, no de 5 a 20.
+- El detalle de las pruebas de 10.1 (`results/fiabilidad/prerregistro.md`) entró en git junto con los resultados. Su orden solo consta en
+  las fechas de los archivos: 13:15 la regla y 13:28 la primera salida.
