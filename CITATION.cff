@@ -8,6 +8,8 @@ authors:
     affiliation: "Investigador independiente"
     orcid: "https://orcid.org/0009-0004-7032-290X"
 version: v1.0
+doi: 10.5281/zenodo.25292709
+date-released: 2026-12-16
 license:
   - MIT
   - CC-BY-4.0

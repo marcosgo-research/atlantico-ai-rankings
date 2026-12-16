@@ -2,6 +2,8 @@
 
 **Autor:** Marcos Elías Gómez Osorio (investigador independiente, Barranquilla, Colombia; Ingeniería de Sistemas)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25292709.svg)](https://doi.org/10.5281/zenodo.25292709)
+
 [Artículo (PDF)](paper/paper.pdf) · [Versión de dos páginas para la Alcaldía y el público](paper/nota_alcaldia.pdf)
 
 **Con los datos oficiales disponibles no se puede afirmar que el Atlántico tenga ventaja ni rezago en uso de IA.** Frente a personas
@@ -39,7 +41,9 @@ El empleo, los contratos y los micronegocios se rehacen por separado con las ór
 compila con `tectonic paper/paper.tex`. Las revisiones usan archivos intermedios propios y se conservan como registro.
 
 En las tablas de etiquetas, los contratos aparecen con una clave derivada en lugar de su número, porque algunos corresponden a personas
-naturales (`src/secop/anonimo.py`).
+naturales (`src/secop/anonimo.py`). Antes de publicar se aplicó esa sustitución a todo el historial de git y se quitó una ruta local de un
+registro de errores. Por eso cambiaron los identificadores de los commits desde el primero afectado; el orden, las fechas y el resto del
+contenido son los originales.
 
 ## Licencias y fuentes
 
