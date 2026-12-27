@@ -2,7 +2,7 @@
 
 **Autor:** Marcos Elías Gómez Osorio (investigador independiente, Barranquilla, Colombia; Ingeniería de Sistemas)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25292709.svg)](https://doi.org/10.5281/zenodo.25292709)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25678371.svg)](https://doi.org/10.5281/zenodo.25678371)
 
 [Artículo (PDF)](paper/paper.pdf) · [Versión de dos páginas para la Alcaldía y el público](paper/nota_alcaldia.pdf)
 
@@ -11,6 +11,14 @@ similares del resto del país, está 5,7 puntos por encima de lo esperado en una
 2,7 puntos por debajo en otra (Calidad de Vida 2025, puesto 24). En cinco rondas y nueve actividades en internet, la parte de las brechas
 departamentales que cambia de un año a otro y no es error muestral equivale a unas 3,3 veces ese error, y la mayor parte parece venir de
 la medición.
+
+## Cambios
+
+- **v1.1 (2026-12-27).** Ajusta a `results/fiabilidad/rondas.csv` tres cifras de la simulación de rondas: aciertos con una sola ronda (47 a
+  63 %, no 47 a 62 %) y rondas necesarias (unas 26 y entre 7 y 34, no unas 25 y entre 6 y 35). Da el rango completo de contratos de IA
+  (entre 11 y 20, no entre 11 y unos 17). Guarda en `results/fiabilidad/ia_exceso.csv` una cifra que solo salía en pantalla. Ninguna
+  conclusión cambia.
+- **v1.0 (2026-12-16).** Primera versión: [10.5281/zenodo.25292709](https://doi.org/10.5281/zenodo.25292709).
 
 ## Contenido
 

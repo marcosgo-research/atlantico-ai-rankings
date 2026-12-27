@@ -339,3 +339,10 @@ No identificado: quién causa el error, si el orden de la ENTIC se repetiría en
 - El puesto en contratos va de 2 a 23 según el criterio, no de 5 a 20.
 - El detalle de las pruebas de 10.1 (`results/fiabilidad/prerregistro.md`) entró en git junto con los resultados. Su orden solo consta en
   las fechas de los archivos: 13:15 la regla y 13:28 la primera salida.
+
+**2026-12-27, versión 1.1.** Tres cifras de la simulación de rondas pasan a ser las de `results/fiabilidad/rondas.csv` (47 a 63 %; unas 26;
+entre 7 y 34). Las de la v1.0 (47 a 62 %; unas 25; entre 6 y 35) venían de la simulación de la revisión final
+(`src/revision_final/rondas.py`); la diferencia es ruido de simulación. Los contratos pasan de «entre 11 y unos 17» a «entre 11 y 20», el
+rango completo de la relectura (`results/auditoria2/secop_rango.csv`). La correlación de rangos sigue en 0,36 con el ajuste exacto
+(`results/ecv/estabilidad_2024_2025.csv`); el 0,35 de `resumen_apoyo.csv` sale de la aproximación de un paso, que intercambia los puestos
+13 y 14 de Antioquia y Chocó.

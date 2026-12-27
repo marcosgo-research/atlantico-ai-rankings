@@ -1,7 +1,7 @@
 # Campos del depósito en Zenodo
 
-- **DOI:** 10.5281/zenodo.25292709 (v1.0, 2026-12-16)
-- **Archivos:** `atlantico-ai-rankings-preprint.pdf`, `atlantico-ai-rankings-nota.pdf` y `atlantico-ai-rankings-v1.0.zip`
+- **DOI:** 10.5281/zenodo.25678371 (v1.1, 2026-12-27); la v1.0 es 10.5281/zenodo.25292709
+- **Archivos:** `atlantico-ai-rankings-preprint.pdf`, `atlantico-ai-rankings-nota.pdf` y `atlantico-ai-rankings-v1.1.zip`
 - **Tipo:** Publication, Preprint. Vista previa: `paper/paper.pdf`.
 - **Título:** Tercero o vigésimo cuarto: el puesto del Atlántico en uso de inteligencia artificial depende de la encuesta
 - **Creador:** ver `creators.json` (con ORCID)

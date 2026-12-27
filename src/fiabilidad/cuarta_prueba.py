@@ -3,7 +3,7 @@
 Uso: uv run --locked python src/fiabilidad/cuarta_prueba.py
 A) Si lo que distingue a la ronda 2024 de la ECV fuera cambio real, la ENTIC recogida en esos meses lo mostraría.
 B) Discrepancia no muestral de la propia IA entre ENTIC 2024 y ECV 2025, repartida según el error muestral de cada una.
-Escribe results/fiabilidad/cuarta_prueba.csv y results/fiabilidad/ia_intervalo.csv.
+Escribe cuarta_prueba.csv, ia_intervalo.csv e ia_exceso.csv en results/fiabilidad/.
 """
 from pathlib import Path
 
@@ -55,5 +55,7 @@ for n, b, s, p in (("ENTIC 2024", e["brecha"][8], ee_e, parte), ("ECV 2025", c["
     o.append((n, b, s, b - h, b + h, b - hk, b + hk))
 o = pd.DataFrame(o, columns=["fuente", "brecha", "ee", "realista_inf", "realista_sup", "kmin_inf", "kmin_sup"])
 o.round(3).to_csv(R / "fiabilidad/ia_intervalo.csv", index=False)
+pd.DataFrame([dict(medida="IA, ENTIC 2024 frente a ECV 2025: exceso / varianza muestral", valor=raz[0], ic_inf=np.percentile(raz[1:], 2.5),
+                   ic_sup=np.percentile(raz[1:], 97.5))]).round(2).to_csv(R / "fiabilidad/ia_exceso.csv", index=False)
 print(f"IA: exceso / varianza muestral {raz[0]:.1f} ({np.percentile(raz[1:], 2.5):.1f} a {np.percentile(raz[1:], 97.5):.1f})")
 print(o.round(2).to_string(index=False))

@@ -25,7 +25,7 @@ inteligencia artificial depende de la encuesta}
 \small Ingeniería de Sistemas\\
 \small \texttt{marcoseliasgom@gmail.com}\\
 \small ORCID: \href{https://orcid.org/0009-0004-7032-290X}{0009-0004-7032-290X}}
-\date{Diciembre de 2026}
+\date{Diciembre de 2026 (versión 1.1)}
 
 \begin{document}
 \maketitle
@@ -262,8 +262,8 @@ ciudades, entre 2021--2022 y 2023--2026 (intervalo del 95\,\%: $-0{,}116$ a 0,07
 tercero). Por año, la diferencia pasa de $+0{,}011$ en 2023 a $-0{,}085$ en 2026, un descenso que no se distingue del azar (p de 0,22
 para la tendencia). La prueba solo detectaría diferencias de unos
 0,14, así que no permite decir que la IA no tuvo efecto. En contratación \citep{secop}, las entidades públicas del departamento, sin
-contar la Cámara de Comercio, firmaron entre 11 y unos 17 contratos para comprar o desarrollar IA de 2023 a 2026, según cómo se
-clasifiquen los dudosos. En contratos de IA por cada 10.000 firmados quedan hacia el puesto 9 de 33, pero según el criterio de
+contar la Cámara de Comercio, firmaron entre 11 y 20 contratos para comprar o desarrollar IA de 2023 a 2026, según cuántos de los
+dudosos se cuenten. En contratos de IA por cada 10.000 firmados quedan hacia el puesto 9 de 33, pero según el criterio de
 clasificación y el denominador el puesto va de 2 a 23.
 
 \section{Qué haría falta para saberlo}
@@ -272,11 +272,11 @@ clasificación y el denominador el puesto va de 2 a 23.
 una evaluación. Antes de usarlo conviene comprobar si otra encuesta del DANE pregunta lo mismo y si coincide. Cuando solo hay una ronda, multiplicar por tres el margen
 publicado de una proporción da una idea más realista de la incertidumbre. El factor se comprobó también en proporciones sin ajustar (de
 2,9 a 3,4). En una simulación con los parámetros estimados, una ronda sitúa a un departamento en su tercio correcto en torno a la mitad
-de las veces (47 a 62\,\% según la actividad). Al azar sería un tercio.
+de las veces (47 a 63\,\% según la actividad). Al azar sería un tercio.
 
 \paragraph{Para quien la produce.} Acumular rondas ayuda despacio. En la misma
-simulación, con los parámetros medianos, harían falta unas 25 para acertar el tercio de un departamento típico con probabilidad de 0,8, y
-entre 6 y 35 según la actividad. Reducir el error de medición parece más eficaz que esperar. Tres cambios
+simulación, con los parámetros medianos, harían falta unas 26 para acertar el tercio de un departamento típico con probabilidad de 0,8, y
+entre 7 y 34 según la actividad. Reducir el error de medición parece más eficaz que esperar. Tres cambios
 permitirían al menos conocer su origen: publicar un identificador anónimo del encuestador, la fecha de la entrevista y quién
 respondió el módulo; usar el mismo enunciado de IA en las dos encuestas; y volver a entrevistar a una submuestra.
 
@@ -293,14 +293,15 @@ los cuadros publicados de 2020 y 2021, en cinco actividades con el mismo enuncia
 (correlación corregida de 0,59) tanto como con la ECV de 2024 (0,55). Eso no apunta a un orden estable propio de cada encuesta, aunque son
 proporciones sin ajustar. Hay 33 unidades, pocas para intervalos finos. Las rondas de la ECV de 2023 a 2025 visitan casi los mismos
 segmentos, lo que correlaciona sus errores y hace que el exceso de variación de esos años esté, si acaso, subestimado. El cálculo
-de las 25 rondas supone que son independientes, por lo que es una cota inferior. El análisis empezó con otra hipótesis y varias
+de las 26 rondas supone que son independientes, por lo que es una cota inferior. El análisis empezó con otra hipótesis y varias
 lecturas intermedias se descartaron; el Apéndice~\ref{app:registro} las enumera.
 
 \section*{Disponibilidad de datos y código}
 Todos los datos son públicos. El repositorio del artículo
-(\url{https://github.com/marcosgo-research/atlantico-ai-rankings}, archivado en \url{https://doi.org/10.5281/zenodo.25292709}) contiene el código de descarga y estimación, las tablas de resultados, el
+(\url{https://github.com/marcosgo-research/atlantico-ai-rankings}, archivado en \url{https://doi.org/10.5281/zenodo.25678371}) contiene el código de descarga y estimación, las tablas de resultados, el
 plan con sus cambios fechados y las revisiones internas. Los microdatos no se redistribuyen; se obtienen del DANE, de Datos Abiertos
-de Colombia y de Anthropic.
+de Colombia y de Anthropic. La versión 1.1 toma de las tablas de resultados tres cifras de la simulación de rondas (47 a 63\,\%, unas 26,
+entre 7 y 34) y da el rango completo de contratos (11 a 20). Las conclusiones no cambian.
 
 \section*{Agradecimientos}
 El trabajo se realizó con OpenResearch~\citep{openresearch}, con asistencia de modelos de lenguaje para la programación, el
